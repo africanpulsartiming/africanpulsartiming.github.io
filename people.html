@@ -108,7 +108,8 @@ MathJax = {
     .then(response => response.json())
     .then(data => {
       const container = document.getElementById('two');
-      data.forEach(person => {
+      // Set "active": false in people.json to hide a former member
+      data.filter(person => person.active !== false).forEach(person => {
         const section = document.createElement('section');
         section.innerHTML = `
           <a href="${person.imageLink}" class="image">

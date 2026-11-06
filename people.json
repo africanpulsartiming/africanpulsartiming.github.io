@@ -51,6 +51,7 @@
   },
   {
     "name": "Surajit Kalita",
+    "active": false,
     "title":"",
     "image": "images/Surajit_BG1.png",
     "institution": "Post-doctoral fellow, University of Cape Town"

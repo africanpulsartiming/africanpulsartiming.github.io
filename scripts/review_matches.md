@@ -63,7 +63,7 @@ APT authorship here rests only on initials + affiliation (e.g. 'Ma, Y.' at a Sou
   `2026A&A...708A...6A`
 
 - [ ] **2026-03** [A MeerKAT search for persistent radio sources towards twenty-five localized fast radio bursts](https://ui.adsabs.harvard.edu/abs/2026MNRAS.546ag166M/abstract)  
-  Mfulwane, L. L. et al. (20 authors) — APT: Thulo Letsele (aff), Trevor Nyambe (aff), Christo Venter (aff), Surajit Kalita (aff), Amanda Weltman (aff) — group  
+  Mfulwane, L. L. et al. (20 authors) — APT: Thulo Letsele (aff), Trevor Nyambe (aff), Christo Venter (aff), Amanda Weltman (aff) — group  
   `2026MNRAS.546ag166M`
 
 - [ ] **2025-07** [H.E.S.S. programme searching for VHE gamma rays associated with FRBs](https://ui.adsabs.harvard.edu/abs/2025JCAP...07..086A/abstract)  
@@ -118,6 +118,10 @@ APT authorship here rests only on initials + affiliation (e.g. 'Ma, Y.' at a Sou
   Burgay, M. et al. (21 authors) — APT: Sarah Buchner (aff) — group  
   `2024A&A...691A.315B`
 
+- [ ] **2024-11** [Triple trouble with PSR J1618‑3921: Mass measurements and orbital dynamics of an eccentric millisecond pulsar](https://ui.adsabs.harvard.edu/abs/2024A&A...691A..22G/abstract)  
+  Grunthal, K. et al. (14 authors) — APT: Sarah Buchner (aff) — group  
+  `2024A&A...691A..22G`
+
 - [ ] **2024-11** [MeerKAT observations of pair-plasma induced birefringence in the double pulsar eclipses](https://ui.adsabs.harvard.edu/abs/2024MNRAS.534.3936L/abstract)  
   Lower, M. E. et al. (13 authors) — APT: Sarah Buchner (aff), Fernando Camilo (aff) — group  
   `2024MNRAS.534.3936L`
@@ -125,10 +129,6 @@ APT authorship here rests only on initials + affiliation (e.g. 'Ma, Y.' at a Sou
 - [ ] **2024-11** [TRAPUM pulsar and transient search in the Sextans A and B galaxies and discovery of background FRB 20210924D](https://ui.adsabs.harvard.edu/abs/2024MNRAS.534.3377C/abstract)  
   Carli, E. et al. (13 authors) — APT: Sarah Buchner (aff) — group  
   `2024MNRAS.534.3377C`
-
-- [ ] **2024-11** [Triple trouble with PSR J1618‑3921: Mass measurements and orbital dynamics of an eccentric millisecond pulsar](https://ui.adsabs.harvard.edu/abs/2024A&A...691A..22G/abstract)  
-  Grunthal, K. et al. (14 authors) — APT: Sarah Buchner (aff) — group  
-  `2024A&A...691A..22G`
 
 - [ ] **2024-09** [Timing and scintillation studies of PSR J1439−5501](https://ui.adsabs.harvard.edu/abs/2024A&A...689A.296J/abstract)  
   Jang, J. et al. (10 authors) — APT: Sarah Buchner (aff) — group  
@@ -146,21 +146,21 @@ APT authorship here rests only on initials + affiliation (e.g. 'Ma, Y.' at a Sou
   Thongmeearkom, T. et al. (21 authors) — APT: Sarah Buchner (aff) — group  
   `2024MNRAS.530.4676T`
 
-- [ ] **2024-05** [Discoveries and timing of pulsars in M62](https://ui.adsabs.harvard.edu/abs/2024MNRAS.530.1436V/abstract)  
-  Vleeschower, L. et al. (17 authors) — APT: Sarah Buchner (aff) — collaboration  
-  `2024MNRAS.530.1436V`
-
 - [ ] **2024-05** [The Thousand-Pulsar-Array programme on MeerKAT ─ XIII. Timing, flux density, rotation measure, and dispersion measure time series of 597 pulsars](https://ui.adsabs.harvard.edu/abs/2024MNRAS.530.1581K/abstract)  
   Keith, M. J. et al. (12 authors) — APT: Sarah Buchner (aff) — collaboration  
   `2024MNRAS.530.1581K`
 
-- [ ] **2024-03** [Mass estimates from optical modelling of the new TRAPUM redback PSR J1910-5320](https://ui.adsabs.harvard.edu/abs/2024MNRAS.528.4337D/abstract)  
-  Dodge, O. G. et al. (20 authors) — APT: Sarah Buchner (aff) — group  
-  `2024MNRAS.528.4337D`
+- [ ] **2024-05** [Discoveries and timing of pulsars in M62](https://ui.adsabs.harvard.edu/abs/2024MNRAS.530.1436V/abstract)  
+  Vleeschower, L. et al. (17 authors) — APT: Sarah Buchner (aff) — collaboration  
+  `2024MNRAS.530.1436V`
 
 - [ ] **2024-03** [The RATT PARROT: serendipitous discovery of a peculiarly scintillating pulsar in MeerKAT imaging observations of the Great Saturn - Jupiter Conjunction of 2020. I. Dynamic imaging and data analysis](https://ui.adsabs.harvard.edu/abs/2024MNRAS.528.6517S/abstract)  
   Smirnov, O. M. et al. (14 authors) — APT: Sarah Buchner (aff), Fernando Camilo (aff) — group  
   `2024MNRAS.528.6517S`
+
+- [ ] **2024-03** [Mass estimates from optical modelling of the new TRAPUM redback PSR J1910-5320](https://ui.adsabs.harvard.edu/abs/2024MNRAS.528.4337D/abstract)  
+  Dodge, O. G. et al. (20 authors) — APT: Sarah Buchner (aff) — group  
+  `2024MNRAS.528.4337D`
 
 - [ ] **2026-04** [PSR J0024─7204ai: A massive eccentric binary system in the globular cluster 47 Tucanae](https://ui.adsabs.harvard.edu/abs/2026A&A...708A.158R/abstract)  
   Risbud, D. et al. (12 authors) — APT: Fernando Camilo (aff) — group  

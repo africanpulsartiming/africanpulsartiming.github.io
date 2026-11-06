@@ -172,6 +172,8 @@ def main():
 
     members = []
     for p in people:
+        if p.get("active", True) is False:
+            continue  # former member: not queried, not highlighted
         names = extra_names.get(p["name"], [ads_name(p["name"])])
         members.append({
             "name": p["name"],

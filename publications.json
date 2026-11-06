@@ -394,32 +394,6 @@
    "arxiv": "https://arxiv.org/abs/2608.04108"
   },
   {
-   "bibcode": "2026arXiv260802824M",
-   "title": "Structural quasi-universality in highly magnetized differentially rotating neutron stars",
-   "authors": [
-    {
-     "name": "Manna, Pratul",
-     "apt": false
-    },
-    {
-     "name": "Kalita, Surajit",
-     "apt": true
-    }
-   ],
-   "author_count": 2,
-   "apt_members": [
-    "Surajit Kalita"
-   ],
-   "journal": "",
-   "pubdate": "2026-08",
-   "year": 2026,
-   "refereed": false,
-   "section": "group",
-   "ads": "https://ui.adsabs.harvard.edu/abs/2026arXiv260802824M/abstract",
-   "doi": "https://doi.org/10.48550/arXiv.2608.02824",
-   "arxiv": "https://arxiv.org/abs/2608.02824"
-  },
-  {
    "bibcode": "2026arXiv260802808T",
    "title": "The Indian Pulsar Timing Array Data Release 2: III. Search for a Stochastic Gravitational Wave Background",
    "authors": [
@@ -526,7 +500,7 @@
    "authors": [
     {
      "name": "Kalita, Surajit",
-     "apt": true
+     "apt": false
     },
     {
      "name": "Bhatporia, Shruti",
@@ -539,7 +513,6 @@
    ],
    "author_count": 3,
    "apt_members": [
-    "Surajit Kalita",
     "Amanda Weltman"
    ],
    "journal": "Transactions of the International Astronomical Union, Series A, 20, 436",
@@ -550,74 +523,6 @@
    "ads": "https://ui.adsabs.harvard.edu/abs/2026IAUTA..32..436K/abstract",
    "doi": "https://doi.org/10.1017/S1743921324003260",
    "arxiv": "https://arxiv.org/abs/2607.28704"
-  },
-  {
-   "bibcode": "2026arXiv260717787R",
-   "title": "Binary White Dwarfs as Gravitational Wave Sources for LISA",
-   "authors": [
-    {
-     "name": "Roy, Sreeta",
-     "apt": false
-    },
-    {
-     "name": "Kalita, Surajit",
-     "apt": true
-    },
-    {
-     "name": "Bulik, Tomasz",
-     "apt": false
-    },
-    {
-     "name": "Gondek-Rosińska, Dorota",
-     "apt": false
-    }
-   ],
-   "author_count": 4,
-   "apt_members": [
-    "Surajit Kalita"
-   ],
-   "journal": "",
-   "pubdate": "2026-07",
-   "year": 2026,
-   "refereed": false,
-   "section": "group",
-   "ads": "https://ui.adsabs.harvard.edu/abs/2026arXiv260717787R/abstract",
-   "doi": "https://doi.org/10.48550/arXiv.2607.17787",
-   "arxiv": "https://arxiv.org/abs/2607.17787"
-  },
-  {
-   "bibcode": "2026JHEAp..5300598K",
-   "title": "Identifying highly magnetized white dwarfs: A dimensionality reduction framework for estimating magnetic fields",
-   "authors": [
-    {
-     "name": "Kalita, Surajit",
-     "apt": true
-    },
-    {
-     "name": "Uniyal, Akhil",
-     "apt": false
-    },
-    {
-     "name": "Bulik, Tomasz",
-     "apt": false
-    },
-    {
-     "name": "Mizuno, Yosuke",
-     "apt": false
-    }
-   ],
-   "author_count": 4,
-   "apt_members": [
-    "Surajit Kalita"
-   ],
-   "journal": "Journal of High Energy Astrophysics, 53, 100598",
-   "pubdate": "2026-07",
-   "year": 2026,
-   "refereed": true,
-   "section": "group",
-   "ads": "https://ui.adsabs.harvard.edu/abs/2026JHEAp..5300598K/abstract",
-   "doi": "https://doi.org/10.1016/j.jheap.2026.100598",
-   "arxiv": "https://arxiv.org/abs/2603.11945"
   },
   {
    "bibcode": "2026JHEAp..5300594N",
@@ -866,48 +771,6 @@
    "ads": "https://ui.adsabs.harvard.edu/abs/2026arXiv260529106S/abstract",
    "doi": "https://doi.org/10.48550/arXiv.2605.29106",
    "arxiv": "https://arxiv.org/abs/2605.29106"
-  },
-  {
-   "bibcode": "2026Univ...12..130Z",
-   "title": "Anisotropic Compact Stars: Theory and Simulation from Microphysical Models to Macroscopic Structure and Observables",
-   "authors": [
-    {
-     "name": "Zuraiq, Zenia",
-     "apt": false
-    },
-    {
-     "name": "Das, Mayusree",
-     "apt": false
-    },
-    {
-     "name": "Deb, Debabrata",
-     "apt": false
-    },
-    {
-     "name": "Kalita, Surajit",
-     "apt": true
-    },
-    {
-     "name": "Weber, Fridolin",
-     "apt": false
-    },
-    {
-     "name": "Mukhopadhyay, Banibrata",
-     "apt": false
-    }
-   ],
-   "author_count": 6,
-   "apt_members": [
-    "Surajit Kalita"
-   ],
-   "journal": "Universe, 12, 130",
-   "pubdate": "2026-04",
-   "year": 2026,
-   "refereed": true,
-   "section": "group",
-   "ads": "https://ui.adsabs.harvard.edu/abs/2026Univ...12..130Z/abstract",
-   "doi": "https://doi.org/10.3390/universe12050130",
-   "arxiv": null
   },
   {
    "bibcode": "2026MNRAS.547ag406T",
@@ -1204,7 +1067,6 @@
     "Thulo Letsele",
     "Trevor Nyambe",
     "Christo Venter",
-    "Surajit Kalita",
     "Amanda Weltman"
    ],
    "journal": "Monthly Notices of the Royal Astronomical Society, 546, stag166",
@@ -1276,7 +1138,7 @@
     },
     {
      "name": "Kalita, Surajit",
-     "apt": true
+     "apt": false
     },
     {
      "name": "Weltman, Amanda",
@@ -1285,7 +1147,6 @@
    ],
    "author_count": 3,
    "apt_members": [
-    "Surajit Kalita",
     "Amanda Weltman"
    ],
    "journal": "",
@@ -1334,32 +1195,6 @@
    "ads": "https://ui.adsabs.harvard.edu/abs/2026arXiv260210213V/abstract",
    "doi": "https://doi.org/10.48550/arXiv.2602.10213",
    "arxiv": "https://arxiv.org/abs/2602.10213"
-  },
-  {
-   "bibcode": "2026PASA...43...45R",
-   "title": "Population synthesis of double white dwarfs: Evolutionary effects on system properties",
-   "authors": [
-    {
-     "name": "Roy, Sreeta",
-     "apt": false
-    },
-    {
-     "name": "Kalita, Surajit",
-     "apt": true
-    }
-   ],
-   "author_count": 2,
-   "apt_members": [
-    "Surajit Kalita"
-   ],
-   "journal": "Publications of the Astronomical Society of Australia, 43, e045",
-   "pubdate": "2026-02",
-   "year": 2026,
-   "refereed": true,
-   "section": "group",
-   "ads": "https://ui.adsabs.harvard.edu/abs/2026PASA...43...45R/abstract",
-   "doi": "https://doi.org/10.1017/pasa.2026.10156",
-   "arxiv": "https://arxiv.org/abs/2602.00724"
   },
   {
    "bibcode": "2026MNRAS.545f2193P",
@@ -1555,40 +1390,6 @@
    "ads": "https://ui.adsabs.harvard.edu/abs/2026PhRvD.113b4020N/abstract",
    "doi": "https://doi.org/10.1103/2md2-pjv5",
    "arxiv": "https://arxiv.org/abs/2504.12243"
-  },
-  {
-   "bibcode": "2026ApJ...996...50K",
-   "title": "Revealing Limitation in the Standard Cosmological Model: A Redshift-dependent Hubble Constant from Fast Radio Bursts",
-   "authors": [
-    {
-     "name": "Kalita, Surajit",
-     "apt": true
-    },
-    {
-     "name": "Uniyal, Akhil",
-     "apt": false
-    },
-    {
-     "name": "Bulik, Tomasz",
-     "apt": false
-    },
-    {
-     "name": "Mizuno, Yosuke",
-     "apt": false
-    }
-   ],
-   "author_count": 4,
-   "apt_members": [
-    "Surajit Kalita"
-   ],
-   "journal": "The Astrophysical Journal, 996, 50",
-   "pubdate": "2026-01",
-   "year": 2026,
-   "refereed": true,
-   "section": "group",
-   "ads": "https://ui.adsabs.harvard.edu/abs/2026ApJ...996...50K/abstract",
-   "doi": "https://doi.org/10.3847/1538-4357/ae261b",
-   "arxiv": "https://arxiv.org/abs/2506.14947"
   },
   {
    "bibcode": "2025arXiv251221151N",
@@ -2429,7 +2230,7 @@
    "authors": [
     {
      "name": "Kalita, Surajit",
-     "apt": true
+     "apt": false
     },
     {
      "name": "Bhatporia, Shruti",
@@ -2442,7 +2243,6 @@
    ],
    "author_count": 3,
    "apt_members": [
-    "Surajit Kalita",
     "Amanda Weltman"
    ],
    "journal": "Physics of the Dark Universe, 48, 101926",
@@ -3024,7 +2824,7 @@
    "authors": [
     {
      "name": "Kalita, Surajit",
-     "apt": true
+     "apt": false
     },
     {
      "name": "Bhatporia, Shruti",
@@ -3037,7 +2837,6 @@
    ],
    "author_count": 3,
    "apt_members": [
-    "Surajit Kalita",
     "Amanda Weltman"
    ],
    "journal": "The Relativistic Universe: From Classical to Quantum, 61, 459",
@@ -3673,7 +3472,7 @@
    "authors": [
     {
      "name": "Kalita, Surajit",
-     "apt": true
+     "apt": false
     },
     {
      "name": "Bhatporia, Shruti",
@@ -3686,7 +3485,6 @@
    ],
    "author_count": 3,
    "apt_members": [
-    "Surajit Kalita",
     "Amanda Weltman"
    ],
    "journal": "",
@@ -3747,28 +3545,6 @@
    "ads": "https://ui.adsabs.harvard.edu/abs/2024NatAs...8.1159C/abstract",
    "doi": "https://doi.org/10.1038/s41550-024-02277-w",
    "arxiv": "https://arxiv.org/abs/2407.12266"
-  },
-  {
-   "bibcode": "2024MNRAS.533L..57K",
-   "title": "Constraining fundamental constants with fast radio bursts: unveiling the role of energy scale",
-   "authors": [
-    {
-     "name": "Kalita, Surajit",
-     "apt": true
-    }
-   ],
-   "author_count": 1,
-   "apt_members": [
-    "Surajit Kalita"
-   ],
-   "journal": "Monthly Notices of the Royal Astronomical Society, 533, L57",
-   "pubdate": "2024-09",
-   "year": 2024,
-   "refereed": true,
-   "section": "group",
-   "ads": "https://ui.adsabs.harvard.edu/abs/2024MNRAS.533L..57K/abstract",
-   "doi": "https://doi.org/10.1093/mnrasl/slae062",
-   "arxiv": "https://arxiv.org/abs/2407.01736"
   },
   {
    "bibcode": "2024MNRAS.533.2570P",

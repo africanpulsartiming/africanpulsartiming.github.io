@@ -23,13 +23,13 @@ Not shown on the website. To include one, add its bibcode to `include` in script
   `2023arXiv231103456B`
 
 - [ ] **2023-11** [Gravitational lensing in modified gravity: a case study for Fast Radio Bursts](https://ui.adsabs.harvard.edu/abs/2023JCAP...11..059K/abstract)  
-  Kalita, Surajit et al. (3 authors) — APT: Surajit Kalita (name), Amanda Weltman (name) — group  
+  Kalita, Surajit et al. (3 authors) — APT: Amanda Weltman (name) — group  
   `2023JCAP...11..059K`
-
-- [ ] **2023-10** [Rotational and radio emission properties of PSR J0738-4042 over half a century](https://ui.adsabs.harvard.edu/abs/2023MNRAS.524.5904L/abstract)  
-  Lower, M. E. et al. (17 authors) — APT: Sarah Buchner (aff) — group  
-  `2023MNRAS.524.5904L`
 
 - [ ] **2023-10** [The MPIfR-MeerKAT Galactic Plane Survey. II. The eccentric double neutron star system PSR J1208‒5936 and a neutron star merger rate update](https://ui.adsabs.harvard.edu/abs/2023A&A...678A.187C/abstract)  
   Colom i Bernadich, M. et al. (19 authors) — APT: Sarah Buchner (aff), Denisha Pillay (aff), Isabella Rammala (aff) — group  
   `2023A&A...678A.187C`
+
+- [ ] **2023-10** [Rotational and radio emission properties of PSR J0738-4042 over half a century](https://ui.adsabs.harvard.edu/abs/2023MNRAS.524.5904L/abstract)  
+  Lower, M. E. et al. (17 authors) — APT: Sarah Buchner (aff) — group  
+  `2023MNRAS.524.5904L`

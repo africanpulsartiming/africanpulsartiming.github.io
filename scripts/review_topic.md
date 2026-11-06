@@ -146,12 +146,8 @@ No mention of pulsars, PTAs, FRBs, gravitational waves or compact objects in the
   Zhou, Meng et al. (5 authors) — APT: Yin-Zhe Ma (orcid) — group  
   `2025ApJ...991..195Z`
 
-- [ ] **2025-10** [Refining fundamental constants with white dwarfs: machine learning informed constraints on fine-structure constant and proton-to-electron mass ratio](https://ui.adsabs.harvard.edu/abs/2025MNRAS.542.3395U/abstract)  
-  Uniyal, Akhil et al. (5 authors) — APT: Surajit Kalita (name) — group  
-  `2025MNRAS.542.3395U`
-
 - [ ] **2025-09** [The CosmoVerse White Paper: Addressing observational tensions in cosmology with systematics and fundamental physics](https://ui.adsabs.harvard.edu/abs/2025PDU....4901965D/abstract)  
-  Di Valentino, Eleonora et al. (540 authors) — APT: Amanda Weltman (name), Christo Venter (name), Surajit Kalita (name) — group  
+  Di Valentino, Eleonora et al. (540 authors) — APT: Amanda Weltman (name), Christo Venter (name) — group  
   `2025PDU....4901965D`
 
 - [ ] **2025-09** [Solar observation with MeerKAT: demonstration of technical readiness and initial science highlights](https://ui.adsabs.harvard.edu/abs/2025FrASS..1266743K/abstract)  
@@ -205,10 +201,6 @@ No mention of pulsars, PTAs, FRBs, gravitational waves or compact objects in the
 - [ ] **2025-03** [The SARAO MeerKAT Galactic Plane Survey extended source catalogue](https://ui.adsabs.harvard.edu/abs/2025A&A...695A.144B/abstract)  
   Bordiu, C. et al. (21 authors) — APT: Fernando Camilo (aff) — group  
   `2025A&A...695A.144B`
-
-- [ ] **2025-03** [Over-Luminous Type Ia Supernovae and Standard Candle Cosmology](https://ui.adsabs.harvard.edu/abs/2025arXiv250313904R/abstract)  
-  Ravi, Abhinandan et al. (3 authors) — APT: Surajit Kalita (name) — group  
-  `2025arXiv250313904R`
 
 - [ ] **2025-03** [Reevaluating the Friedmann Model: New Redshift Relations for Galaxy Formation and Cosmic Evolution](https://ui.adsabs.harvard.edu/abs/2025afas.confE..86K/abstract)  
   Konga, Kennedy et al. (2 authors) — APT: Kennedy Konga (name) — group  
@@ -282,10 +274,6 @@ No mention of pulsars, PTAs, FRBs, gravitational waves or compact objects in the
   Charles, N. et al. (83 authors) — APT: Yin-Zhe Ma (aff) — collaboration  
   `2024MNRAS.534.3349C`
 
-- [ ] **2024-11** [Mechanism of a novel metal-free carbonic anhydrase](https://ui.adsabs.harvard.edu/abs/2024PCCP...2628124Y/abstract)  
-  Yadav, Shalini et al. (3 authors) — APT: Surajit Kalita (name) — group  
-  `2024PCCP...2628124Y`
-
 - [ ] **2024-10** [MeerKAT reveals a ghostly thermal radio ring towards the Galactic Centre](https://ui.adsabs.harvard.edu/abs/2024A&A...690A..53B/abstract)  
   Bordiu, C. et al. (29 authors) — APT: Fernando Camilo (aff) — group  
   `2024A&A...690A..53B`
@@ -355,12 +343,8 @@ No mention of pulsars, PTAs, FRBs, gravitational waves or compact objects in the
   `2024MNRAS.529L..88S`
 
 - [ ] **2024-03** [The Hydrogen Intensity Real-Time Analysis eXperiment: Overview and Status Update](https://ui.adsabs.harvard.edu/abs/2024euca.conf..628W/abstract)  
-  Walters, Anthony et al. (28 authors) — APT: Surajit Kalita (name), Amanda Weltman (name) — collaboration  
+  Walters, Anthony et al. (28 authors) — APT: Amanda Weltman (name) — collaboration  
   `2024euca.conf..628W`
-
-- [ ] **2024-03** [Effects of modified gravity on microscopic properties and cooling timescale of white dwarfs](https://ui.adsabs.harvard.edu/abs/2024PhLB..85038494W/abstract)  
-  Wojnar, Aneta et al. (3 authors) — APT: Surajit Kalita (name) — group  
-  `2024PhLB..85038494W`
 
 - [ ] **2024-02** [MeerKAT 1.3 GHz Observations of Supernova Remnants](https://ui.adsabs.harvard.edu/abs/2024ApJS..270...21C/abstract)  
   Cotton, W. D. et al. (6 authors) — APT: Fernando Camilo (aff), Sarah Buchner (aff) — group  
@@ -385,7 +369,3 @@ No mention of pulsars, PTAs, FRBs, gravitational waves or compact objects in the
 - [ ] **2024-01** [Cross-correlation of cosmic voids with thermal Sunyaev-Zel'dovich data](https://ui.adsabs.harvard.edu/abs/2024MNRAS.527.2663L/abstract)  
   Li, Gang et al. (4 authors) — APT: Yin-Zhe Ma (orcid) — group  
   `2024MNRAS.527.2663L`
-
-- [ ] **2024-01** [Effect of temperature on measurement of fundamental constants using white dwarfs in Gaia-EDR3 survey](https://ui.adsabs.harvard.edu/abs/2024MNRAS.527..232U/abstract)  
-  Uniyal, Akhil et al. (3 authors) — APT: Surajit Kalita (name) — group  
-  `2024MNRAS.527..232U`

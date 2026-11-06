@@ -114,6 +114,7 @@
   },
   {
     "name": "Zi Yan Yuwen",
+    "active": false,
     "title":"",
     "image": "images/Zi_BG1.png",
     "institution": "PhD Candidate, Stellenbosch University"

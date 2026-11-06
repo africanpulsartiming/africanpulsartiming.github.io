@@ -54,56 +54,6 @@
    "arxiv": "https://arxiv.org/abs/2609.07528"
   },
   {
-   "bibcode": "2026arXiv260924085L",
-   "title": "Constraints on Axion-like Dark Matter from Cosmic Birefringence with a Polarization Array of Repeating Fast Radio Bursts",
-   "authors": [
-    {
-     "name": "Liu, Xiaohui",
-     "apt": false
-    },
-    {
-     "name": "Yuwen, Zi-Yan",
-     "apt": true
-    },
-    {
-     "name": "Zhang, Yun-Long",
-     "apt": false
-    },
-    {
-     "name": "Liu, Zerui",
-     "apt": false
-    },
-    {
-     "name": "Zhao, Shiqian",
-     "apt": false
-    },
-    {
-     "name": "Feng, Shuai",
-     "apt": false
-    },
-    {
-     "name": "Wang, Wei-Yang",
-     "apt": false
-    },
-    {
-     "name": "Chen, Xuelei",
-     "apt": false
-    }
-   ],
-   "author_count": 8,
-   "apt_members": [
-    "Zi Yan Yuwen"
-   ],
-   "journal": "",
-   "pubdate": "2026-09",
-   "year": 2026,
-   "refereed": false,
-   "section": "group",
-   "ads": "https://ui.adsabs.harvard.edu/abs/2026arXiv260924085L/abstract",
-   "doi": "https://doi.org/10.48550/arXiv.2609.24085",
-   "arxiv": "https://arxiv.org/abs/2609.24085"
-  },
-  {
    "bibcode": "2026NatAs..10.1345Z",
    "title": "Pulsed radio emission from a central compact object",
    "authors": [
@@ -682,58 +632,10 @@
    "authors": [
     {
      "name": "Yuwen, Zi-Yan",
-     "apt": true
+     "apt": false
     },
     {
      "name": "Sarkis, Michael",
-     "apt": true
-    },
-    {
-     "name": "Ma, Yin-Zhe",
-     "apt": true
-    },
-    {
-     "name": "Liu, Tao",
-     "apt": false
-    },
-    {
-     "name": "Ren, Jing",
-     "apt": false
-    },
-    {
-     "name": "Weltevrede, Patrick",
-     "apt": false
-    },
-    {
-     "name": "Xue, Xiao",
-     "apt": false
-    }
-   ],
-   "author_count": 7,
-   "apt_members": [
-    "Zi Yan Yuwen",
-    "Michael Sarkis",
-    "Yin-Zhe Ma"
-   ],
-   "journal": "",
-   "pubdate": "2026-05",
-   "year": 2026,
-   "refereed": false,
-   "section": "group",
-   "ads": "https://ui.adsabs.harvard.edu/abs/2026arXiv260531024Y/abstract",
-   "doi": "https://doi.org/10.48550/arXiv.2605.31024",
-   "arxiv": "https://arxiv.org/abs/2605.31024"
-  },
-  {
-   "bibcode": "2026arXiv260529106S",
-   "title": "The MeerKAT Thousand-Pulsar Polarization Array I: Properties of the Polarization and Rotation Measure Time Series Data",
-   "authors": [
-    {
-     "name": "Sarkis, Michael",
-     "apt": true
-    },
-    {
-     "name": "Yuwen, Zi-Yan",
      "apt": true
     },
     {
@@ -760,7 +662,53 @@
    "author_count": 7,
    "apt_members": [
     "Michael Sarkis",
-    "Zi Yan Yuwen",
+    "Yin-Zhe Ma"
+   ],
+   "journal": "",
+   "pubdate": "2026-05",
+   "year": 2026,
+   "refereed": false,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026arXiv260531024Y/abstract",
+   "doi": "https://doi.org/10.48550/arXiv.2605.31024",
+   "arxiv": "https://arxiv.org/abs/2605.31024"
+  },
+  {
+   "bibcode": "2026arXiv260529106S",
+   "title": "The MeerKAT Thousand-Pulsar Polarization Array I: Properties of the Polarization and Rotation Measure Time Series Data",
+   "authors": [
+    {
+     "name": "Sarkis, Michael",
+     "apt": true
+    },
+    {
+     "name": "Yuwen, Zi-Yan",
+     "apt": false
+    },
+    {
+     "name": "Ma, Yin-Zhe",
+     "apt": true
+    },
+    {
+     "name": "Liu, Tao",
+     "apt": false
+    },
+    {
+     "name": "Ren, Jing",
+     "apt": false
+    },
+    {
+     "name": "Weltevrede, Patrick",
+     "apt": false
+    },
+    {
+     "name": "Xue, Xiao",
+     "apt": false
+    }
+   ],
+   "author_count": 7,
+   "apt_members": [
+    "Michael Sarkis",
     "Yin-Zhe Ma"
    ],
    "journal": "",
@@ -1350,86 +1298,6 @@
    "arxiv": "https://arxiv.org/abs/2507.05982"
   },
   {
-   "bibcode": "2026PhRvD.113b4020N",
-   "title": "Sound waves from primordial black hole formations",
-   "authors": [
-    {
-     "name": "Ning, Zhuan",
-     "apt": false
-    },
-    {
-     "name": "Zeng, Xiang-Xi",
-     "apt": false
-    },
-    {
-     "name": "Yuwen, Zi-Yan",
-     "apt": true
-    },
-    {
-     "name": "Wang, Shao-Jiang",
-     "apt": false
-    },
-    {
-     "name": "Deng, Heling",
-     "apt": false
-    },
-    {
-     "name": "Cai, Rong-Gen",
-     "apt": false
-    }
-   ],
-   "author_count": 6,
-   "apt_members": [
-    "Zi Yan Yuwen"
-   ],
-   "journal": "Physical Review D, 113, 024020",
-   "pubdate": "2026-01",
-   "year": 2026,
-   "refereed": true,
-   "section": "group",
-   "ads": "https://ui.adsabs.harvard.edu/abs/2026PhRvD.113b4020N/abstract",
-   "doi": "https://doi.org/10.1103/2md2-pjv5",
-   "arxiv": "https://arxiv.org/abs/2504.12243"
-  },
-  {
-   "bibcode": "2025arXiv251221151N",
-   "title": "Acoustic gravitational waves from primordial curvature perturbations",
-   "authors": [
-    {
-     "name": "Ning, Zhuan",
-     "apt": false
-    },
-    {
-     "name": "Yuwen, Zi-Yan",
-     "apt": true
-    },
-    {
-     "name": "Zeng, Xiang-Xi",
-     "apt": false
-    },
-    {
-     "name": "Cai, Rong-Gen",
-     "apt": false
-    },
-    {
-     "name": "Wang, Shao-Jiang",
-     "apt": false
-    }
-   ],
-   "author_count": 5,
-   "apt_members": [
-    "Zi Yan Yuwen"
-   ],
-   "journal": "",
-   "pubdate": "2025-12",
-   "year": 2025,
-   "refereed": false,
-   "section": "group",
-   "ads": "https://ui.adsabs.harvard.edu/abs/2025arXiv251221151N/abstract",
-   "doi": "https://doi.org/10.48550/arXiv.2512.21151",
-   "arxiv": "https://arxiv.org/abs/2512.21151"
-  },
-  {
    "bibcode": "2025arXiv251202693L",
    "title": "Search for persistent radio emission towards selected localised Fast Radio Burst positions using the MeerKAT Telescope",
    "authors": [
@@ -1871,36 +1739,6 @@
    "arxiv": "https://arxiv.org/abs/2503.20949"
   },
   {
-   "bibcode": "2025PhRvD.112a6022W",
-   "title": "Gravitational waves from vacuum bubbles: Ultraviolet dependence on wall thickness",
-   "authors": [
-    {
-     "name": "Wang, Jun-Chen",
-     "apt": false
-    },
-    {
-     "name": "Wang, Shao-Jiang",
-     "apt": false
-    },
-    {
-     "name": "Yuwen, Zi-Yan",
-     "apt": true
-    }
-   ],
-   "author_count": 3,
-   "apt_members": [
-    "Zi Yan Yuwen"
-   ],
-   "journal": "Physical Review D, 112, 016022",
-   "pubdate": "2025-07",
-   "year": 2025,
-   "refereed": true,
-   "section": "group",
-   "ads": "https://ui.adsabs.harvard.edu/abs/2025PhRvD.112a6022W/abstract",
-   "doi": "https://doi.org/10.1103/k47l-75v4",
-   "arxiv": "https://arxiv.org/abs/2503.00939"
-  },
-  {
    "bibcode": "2025PASA...42..108R",
    "title": "The Indian Pulsar Timing Array data release 2: I. Dataset and timing analysis",
    "authors": [
@@ -2191,40 +2029,6 @@
    "arxiv": "https://arxiv.org/abs/2505.02524"
   },
   {
-   "bibcode": "2025PhRvR...7b3180Y",
-   "title": "Bubbles kick off primordial black holes to form more binaries",
-   "authors": [
-    {
-     "name": "Yuwen, Zi-Yan",
-     "apt": true
-    },
-    {
-     "name": "Joana, Cristian",
-     "apt": false
-    },
-    {
-     "name": "Wang, Shao-Jiang",
-     "apt": false
-    },
-    {
-     "name": "Cai, Rong-Gen",
-     "apt": false
-    }
-   ],
-   "author_count": 4,
-   "apt_members": [
-    "Zi Yan Yuwen"
-   ],
-   "journal": "Physical Review Research, 7, 023180",
-   "pubdate": "2025-05",
-   "year": 2025,
-   "refereed": true,
-   "section": "group",
-   "ads": "https://ui.adsabs.harvard.edu/abs/2025PhRvR...7b3180Y/abstract",
-   "doi": "https://doi.org/10.1103/PhysRevResearch.7.023180",
-   "arxiv": "https://arxiv.org/abs/2406.05838"
-  },
-  {
    "bibcode": "2025PDU....4801926K",
    "title": "Fast Radio Bursts as probes of the late-time universe: A new insight on the Hubble tension",
    "authors": [
@@ -2303,48 +2107,6 @@
    "ads": "https://ui.adsabs.harvard.edu/abs/2025ApJ...984..180K/abstract",
    "doi": "https://doi.org/10.3847/1538-4357/adc7a6",
    "arxiv": "https://arxiv.org/abs/2503.12636"
-  },
-  {
-   "bibcode": "2025arXiv250411275Z",
-   "title": "Relic gravitational waves from primordial gravitational collapses",
-   "authors": [
-    {
-     "name": "Zeng, Xiang-Xi",
-     "apt": false
-    },
-    {
-     "name": "Ning, Zhuan",
-     "apt": false
-    },
-    {
-     "name": "Yuwen, Zi-Yan",
-     "apt": true
-    },
-    {
-     "name": "Wang, Shao-Jiang",
-     "apt": false
-    },
-    {
-     "name": "Deng, Heling",
-     "apt": false
-    },
-    {
-     "name": "Cai, Rong-Gen",
-     "apt": false
-    }
-   ],
-   "author_count": 6,
-   "apt_members": [
-    "Zi Yan Yuwen"
-   ],
-   "journal": "",
-   "pubdate": "2025-04",
-   "year": 2025,
-   "refereed": false,
-   "section": "group",
-   "ads": "https://ui.adsabs.harvard.edu/abs/2025arXiv250411275Z/abstract",
-   "doi": "https://doi.org/10.48550/arXiv.2504.11275",
-   "arxiv": "https://arxiv.org/abs/2504.11275"
   },
   {
    "bibcode": "2025MNRAS.538.1800H",
@@ -2783,40 +2545,6 @@
    "ads": "https://ui.adsabs.harvard.edu/abs/2025MNRAS.536.1467M/abstract",
    "doi": "https://doi.org/10.1093/mnras/stae2572",
    "arxiv": "https://arxiv.org/abs/2412.01148"
-  },
-  {
-   "bibcode": "2025JCAP...01..011C",
-   "title": "Anisotropies of cosmological gravitational wave backgrounds in non-flat spacetime",
-   "authors": [
-    {
-     "name": "Cai, Rong-Gen",
-     "apt": false
-    },
-    {
-     "name": "Wang, Shao-Jiang",
-     "apt": false
-    },
-    {
-     "name": "Yuwen, Zi-Yan",
-     "apt": true
-    },
-    {
-     "name": "Zeng, Xiang-Xi",
-     "apt": false
-    }
-   ],
-   "author_count": 4,
-   "apt_members": [
-    "Zi Yan Yuwen"
-   ],
-   "journal": "Journal of Cosmology and Astroparticle Physics, 2025, 011",
-   "pubdate": "2025-01",
-   "year": 2025,
-   "refereed": true,
-   "section": "group",
-   "ads": "https://ui.adsabs.harvard.edu/abs/2025JCAP...01..011C/abstract",
-   "doi": "https://doi.org/10.1088/1475-7516/2025/01/011",
-   "arxiv": "https://arxiv.org/abs/2410.17721"
   },
   {
    "bibcode": "2025ASSP...61..459K",
@@ -3437,36 +3165,6 @@
    "arxiv": "https://arxiv.org/abs/2408.01965"
   },
   {
-   "bibcode": "2024arXiv240920045Y",
-   "title": "Bubble wall velocity from number density current in (non)equilibrium",
-   "authors": [
-    {
-     "name": "Yuwen, Zi-Yan",
-     "apt": true
-    },
-    {
-     "name": "Wang, Jun-Chen",
-     "apt": false
-    },
-    {
-     "name": "Wang, Shao-Jiang",
-     "apt": false
-    }
-   ],
-   "author_count": 3,
-   "apt_members": [
-    "Zi Yan Yuwen"
-   ],
-   "journal": "",
-   "pubdate": "2024-09",
-   "year": 2024,
-   "refereed": false,
-   "section": "group",
-   "ads": "https://ui.adsabs.harvard.edu/abs/2024arXiv240920045Y/abstract",
-   "doi": "https://doi.org/10.48550/arXiv.2409.20045",
-   "arxiv": "https://arxiv.org/abs/2409.20045"
-  },
-  {
    "bibcode": "2024arXiv240915526K",
    "title": "Novel understanding of Cosmological Phenomena using Fast Radio Bursts",
    "authors": [
@@ -3836,40 +3534,6 @@
    "ads": "https://ui.adsabs.harvard.edu/abs/2024ApJ...971L..13D/abstract",
    "doi": "https://doi.org/10.3847/2041-8213/ad5550",
    "arxiv": "https://arxiv.org/abs/2406.04674"
-  },
-  {
-   "bibcode": "2024PhRvD.110a6031W",
-   "title": "General backreaction force of cosmological bubble expansion",
-   "authors": [
-    {
-     "name": "Wang, Jun-Chen",
-     "apt": false
-    },
-    {
-     "name": "Yuwen, Zi-Yan",
-     "apt": true
-    },
-    {
-     "name": "Hao, Yu-Shi",
-     "apt": false
-    },
-    {
-     "name": "Wang, Shao-Jiang",
-     "apt": false
-    }
-   ],
-   "author_count": 4,
-   "apt_members": [
-    "Zi Yan Yuwen"
-   ],
-   "journal": "Physical Review D, 110, 016031",
-   "pubdate": "2024-07",
-   "year": 2024,
-   "refereed": true,
-   "section": "group",
-   "ads": "https://ui.adsabs.harvard.edu/abs/2024PhRvD.110a6031W/abstract",
-   "doi": "https://doi.org/10.1103/PhysRevD.110.016031",
-   "arxiv": "https://arxiv.org/abs/2310.07691"
   },
   {
    "bibcode": "2024MNRAS.531.3579T",

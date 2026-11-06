@@ -6,29 +6,25 @@ No mention of pulsars, PTAs, FRBs, gravitational waves or compact objects in the
   Feathers, Colton R et al. (5 authors) — APT: Yin-Zhe Ma (orcid) — group  
   `2026MNRAS.552g1833F`
 
-- [ ] **2026-10** [Dwarf Galaxy Reticulum II's MeerKAT L-Band Observation: Constraining WIMP Dark Matter](https://ui.adsabs.harvard.edu/abs/2026arXiv261039752B/abstract)  
-  Badenhorst, Phillip et al. (8 authors) — APT: Michael Sarkis (name), Yin-Zhe Ma (name) — group  
-  `2026arXiv261039752B`
-
 - [ ] **2026-10** [Probing Early Phases of the Epoch of Reionization with the $\mathrm{kSZ}^{2}\times21\,\mathrm{cm}^{2}$ Cross-Correlation](https://ui.adsabs.harvard.edu/abs/2026arXiv261003527G/abstract)  
   Guo, Wen-Qing et al. (5 authors) — APT: Yin-Zhe Ma (name) — group  
   `2026arXiv261003527G`
 
-- [ ] **2026-10** [Primordial black hole formation in bulk-viscous cosmology](https://ui.adsabs.harvard.edu/abs/2026PhRvD.114h1309Y/abstract)  
-  Yuwen, Zi-Yan et al. (4 authors) — APT: Zi Yan Yuwen (name) — group  
-  `2026PhRvD.114h1309Y`
+- [ ] **2026-10** [Dwarf Galaxy Reticulum II's MeerKAT L-Band Observation: Constraining WIMP Dark Matter](https://ui.adsabs.harvard.edu/abs/2026arXiv261039752B/abstract)  
+  Badenhorst, Phillip et al. (8 authors) — APT: Michael Sarkis (name), Yin-Zhe Ma (name) — group  
+  `2026arXiv261039752B`
 
 - [ ] **2026-09** [Long-term Optical/Infrared Variability and Color Behavior of the Blazar OJ 287](https://ui.adsabs.harvard.edu/abs/2026PASP..138i4101I/abstract)  
   Iyida, E. U. et al. (7 authors) — APT: Innocent O. Eya (aff) — group  
   `2026PASP..138i4101I`
 
-- [ ] **2026-09** [Cross-correlating Squared kSZ and HI Intensity Fields: A Map-level ACT--MeerKAT Forecast](https://ui.adsabs.harvard.edu/abs/2026arXiv260936863J/abstract)  
-  Jiang, Yu-Er et al. (8 authors) — APT: Zi Yan Yuwen (name), Yin-Zhe Ma (name) — group  
-  `2026arXiv260936863J`
-
 - [ ] **2026-09** [Sensitivity of the Hongmeng 21 cm experiment to scattering dark matter](https://ui.adsabs.harvard.edu/abs/2026A&A...714A..40C/abstract)  
   Cang, Junsong et al. (3 authors) — APT: Yin-Zhe Ma (orcid) — group  
   `2026A&A...714A..40C`
+
+- [ ] **2026-09** [Cross-correlating Squared kSZ and HI Intensity Fields: A Map-level ACT--MeerKAT Forecast](https://ui.adsabs.harvard.edu/abs/2026arXiv260936863J/abstract)  
+  Jiang, Yu-Er et al. (8 authors) — APT: Yin-Zhe Ma (name) — group  
+  `2026arXiv260936863J`
 
 - [ ] **2026-08** [Search for Gamma-Ray Spectral Lines from Dark Matter Annihilation with the H.E.S.S. Inner Galaxy Survey](https://ui.adsabs.harvard.edu/abs/2026PhRvL.137i1002A/abstract)  
   Aharonian, F. et al. (118 authors) — APT: Christo Venter (aff) — collaboration  
@@ -41,10 +37,6 @@ No mention of pulsars, PTAs, FRBs, gravitational waves or compact objects in the
 - [ ] **2026-08** [Constraining primordial non-Gaussianity and energy injection with the thermal Sunyaev-Zeldovich effect and integrated Sachs-Wolfe effect cross-correlation](https://ui.adsabs.harvard.edu/abs/2026arXiv260825809I/abstract)  
   Ibitoye, Ayodeji et al. (3 authors) — APT: Yin-Zhe Ma (name) — group  
   `2026arXiv260825809I`
-
-- [ ] **2026-08** [Cosmological Vacuum Decays from Schwinger-Keldysh Formalism](https://ui.adsabs.harvard.edu/abs/2026arXiv260812736Y/abstract)  
-  Yuwen, Zi-Yan (1 authors) — APT: Zi Yan Yuwen (name) — group  
-  `2026arXiv260812736Y`
 
 - [ ] **2026-07** [Breakthrough Listen's Automated Commensal Technosignature Survey with MeerKAT](https://ui.adsabs.harvard.edu/abs/2026arXiv260723651C/abstract)  
   Czech, Daniel J. et al. (23 authors) — APT: Sarah Buchner (name), Fernando Camilo (name) — group  
@@ -61,10 +53,6 @@ No mention of pulsars, PTAs, FRBs, gravitational waves or compact objects in the
 - [ ] **2026-07** [FAST-MeerKAT Synergy: A Deep Extragalactic HI Survey](https://ui.adsabs.harvard.edu/abs/2026IAUS..392..295P/abstract)  
   Pan, Hengxing et al. (12 authors) — APT: Yin-Zhe Ma (name) — group  
   `2026IAUS..392..295P`
-
-- [ ] **2026-07** [Vacuum bubbles from cosmic ripples](https://ui.adsabs.harvard.edu/abs/2026JHEP...07..263Y/abstract)  
-  Yuwen, Zi-Yan et al. (3 authors) — APT: Zi Yan Yuwen (name) — group  
-  `2026JHEP...07..263Y`
 
 - [ ] **2026-06** [Testing the rigidity dependence of galactic cosmic ray intensity variations using the algorithm-selected forbush decreases](https://ui.adsabs.harvard.edu/abs/2026Ap&SS.371...66S/abstract)  
   Samuneti, S. et al. (5 authors) — APT: Innocent O. Eya (aff) — group  
@@ -99,7 +87,7 @@ No mention of pulsars, PTAs, FRBs, gravitational waves or compact objects in the
   `2026RAA....26c5001A`
 
 - [ ] **2026-03** [Cosmological Prediction from the Joint Observation of MeerKAT and CSST at z = 0.4 ─ 1.2](https://ui.adsabs.harvard.edu/abs/2026ApJ...999..211J/abstract)  
-  Jiang, Yu-Er et al. (13 authors) — APT: Zi Yan Yuwen (name), Yin-Zhe Ma (orcid) — group  
+  Jiang, Yu-Er et al. (13 authors) — APT: Yin-Zhe Ma (orcid) — collaboration  
   `2026ApJ...999..211J`
 
 - [ ] **2026-02** [First Detailed MeerKAT Imaging Spectroscopy of a Solar Flare](https://ui.adsabs.harvard.edu/abs/2026ApJ...998L..46L/abstract)  
@@ -119,12 +107,8 @@ No mention of pulsars, PTAs, FRBs, gravitational waves or compact objects in the
   `2026A&A...706A...8A`
 
 - [ ] **2026-01** [Squared-field cross-correlation between kinetic Sunyaev-Zel'dovich effect and 21-cm intensity mapping](https://ui.adsabs.harvard.edu/abs/2026PhRvD.113b3503Y/abstract)  
-  Yuwen, Zi-Yan et al. (6 authors) — APT: Zi Yan Yuwen (name), Yin-Zhe Ma (orcid) — group  
+  Yuwen, Zi-Yan et al. (6 authors) — APT: Yin-Zhe Ma (orcid) — group  
   `2026PhRvD.113b3503Y`
-
-- [ ] **2026-01** [Primordial black holes from primordial voids](https://ui.adsabs.harvard.edu/abs/2026PhRvD.113b3518J/abstract)  
-  Joana, Cristian et al. (2 authors) — APT: Zi Yan Yuwen (name) — group  
-  `2026PhRvD.113b3518J`
 
 - [ ] **2026-00** [Results from the investigation of temporal discontinuity in the Hydrogen Epoch of Reionization Array data](https://ui.adsabs.harvard.edu/abs/2026RASTI...5ag030H/abstract)  
   Hailemariam, Mekuanint K. et al. (81 authors) — APT: Yin-Zhe Ma (name) — collaboration  
@@ -162,13 +146,13 @@ No mention of pulsars, PTAs, FRBs, gravitational waves or compact objects in the
   Rath, E. et al. (81 authors) — APT: Yin-Zhe Ma (aff) — collaboration  
   `2025MNRAS.541.1125R`
 
-- [ ] **2025-07** [An independent estimate of H(z) at z = 0.5 from the stellar ages of brightest cluster galaxies](https://ui.adsabs.harvard.edu/abs/2025MNRAS.540.3135L/abstract)  
-  Loubser, S. Ilani et al. (9 authors) — APT: Yin-Zhe Ma (orcid) — group  
-  `2025MNRAS.540.3135L`
-
 - [ ] **2025-07** [In search of an interaction in the dark sector through Gaussian process and ANN approaches](https://ui.adsabs.harvard.edu/abs/2025MNRAS.540.2253A/abstract)  
   Abedin, Mazaharul et al. (4 authors) — APT: Yin-Zhe Ma (orcid) — group  
   `2025MNRAS.540.2253A`
+
+- [ ] **2025-07** [An independent estimate of H(z) at z = 0.5 from the stellar ages of brightest cluster galaxies](https://ui.adsabs.harvard.edu/abs/2025MNRAS.540.3135L/abstract)  
+  Loubser, S. Ilani et al. (9 authors) — APT: Yin-Zhe Ma (orcid) — group  
+  `2025MNRAS.540.3135L`
 
 - [ ] **2025-06** [Multiwavelength study of OT 081: broadband modelling of a transitional blazar](https://ui.adsabs.harvard.edu/abs/2025MNRAS.540..364A/abstract)  
   Abe, H. et al. (269 authors) — APT: Christo Venter (aff) — collaboration  
@@ -230,21 +214,21 @@ No mention of pulsars, PTAs, FRBs, gravitational waves or compact objects in the
   Sarkis, Michael et al. (2 authors) — APT: Michael Sarkis (name) — group  
   `2025PDU....4701745S`
 
-- [ ] **2025-01** [The SARAO MeerKAT Galactic Plane Survey filamentary source catalogue](https://ui.adsabs.harvard.edu/abs/2025MNRAS.536.1428W/abstract)  
-  Williams, G. M. et al. (14 authors) — APT: Fernando Camilo (aff) — group  
-  `2025MNRAS.536.1428W`
-
 - [ ] **2025-01** [Supernova remnant candidates discovered by the SARAO MeerKAT Galactic Plane Survey](https://ui.adsabs.harvard.edu/abs/2025A&A...693A.247A/abstract)  
   Anderson, L. D. et al. (16 authors) — APT: Fernando Camilo (aff) — group  
   `2025A&A...693A.247A`
 
-- [ ] **2025-01** [Effect of solar wind disturbances on small-amplitude simultaneous Forbush events during solar cycle 23](https://ui.adsabs.harvard.edu/abs/2025AdSpR..75.1354U/abstract)  
-  Ugwu, Chukwuebuka J. et al. (12 authors) — APT: Innocent O. Eya (name) — group  
-  `2025AdSpR..75.1354U`
+- [ ] **2025-01** [The SARAO MeerKAT Galactic Plane Survey filamentary source catalogue](https://ui.adsabs.harvard.edu/abs/2025MNRAS.536.1428W/abstract)  
+  Williams, G. M. et al. (14 authors) — APT: Fernando Camilo (aff) — group  
+  `2025MNRAS.536.1428W`
 
 - [ ] **2025-01** [On the simultaneity of Forbush decreases: The simultaneous effects of interplanetary parameters and geomagnetic activity indices](https://ui.adsabs.harvard.edu/abs/2025JApA...46....8E/abstract)  
   Eya, I. O. et al. (13 authors) — APT: Innocent O. Eya (aff) — group  
   `2025JApA...46....8E`
+
+- [ ] **2025-01** [Effect of solar wind disturbances on small-amplitude simultaneous Forbush events during solar cycle 23](https://ui.adsabs.harvard.edu/abs/2025AdSpR..75.1354U/abstract)  
+  Ugwu, Chukwuebuka J. et al. (12 authors) — APT: Innocent O. Eya (name) — group  
+  `2025AdSpR..75.1354U`
 
 - [ ] **2025-01** [H I Intensity Mapping Cross-correlation with Thermal Sunyaev─Zel'dovich Fluctuations: Forecasted Cosmological Parameter Estimation for FAST and Planck](https://ui.adsabs.harvard.edu/abs/2025ApJ...978..159I/abstract)  
   Ibitoye, Ayodeji et al. (6 authors) — APT: Yin-Zhe Ma (orcid) — group  
@@ -254,10 +238,6 @@ No mention of pulsars, PTAs, FRBs, gravitational waves or compact objects in the
   Kittiwisit, Piyanat et al. (81 authors) — APT: Yin-Zhe Ma (name) — collaboration  
   `2025RASTI...4....1K`
 
-- [ ] **2024-12** [FAST H I 21 cm Study of Blueberry Galaxies](https://ui.adsabs.harvard.edu/abs/2024ApJ...977L...8C/abstract)  
-  Chandola, Yogesh et al. (6 authors) — APT: Yin-Zhe Ma (orcid) — group  
-  `2024ApJ...977L...8C`
-
 - [ ] **2024-12** [A demonstration of the effect of fringe-rate filtering in the hydrogen epoch of reionization array delay power spectrum pipeline](https://ui.adsabs.harvard.edu/abs/2024MNRAS.535.3218G/abstract)  
   Garsden, Hugh et al. (97 authors) — APT: Yin-Zhe Ma (orcid) — collaboration  
   `2024MNRAS.535.3218G`
@@ -265,6 +245,10 @@ No mention of pulsars, PTAs, FRBs, gravitational waves or compact objects in the
 - [ ] **2024-12** [Constraining holographic dark energy and analyzing cosmological tensions](https://ui.adsabs.harvard.edu/abs/2024PDU....4601568T/abstract)  
   Tang, Xin et al. (4 authors) — APT: Yin-Zhe Ma (orcid) — group  
   `2024PDU....4601568T`
+
+- [ ] **2024-12** [FAST H I 21 cm Study of Blueberry Galaxies](https://ui.adsabs.harvard.edu/abs/2024ApJ...977L...8C/abstract)  
+  Chandola, Yogesh et al. (6 authors) — APT: Yin-Zhe Ma (orcid) — group  
+  `2024ApJ...977L...8C`
 
 - [ ] **2024-11** [High-Statistics Measurement of the Cosmic-Ray Electron Spectrum with H.E.S.S.](https://ui.adsabs.harvard.edu/abs/2024PhRvL.133v1001A/abstract)  
   Aharonian, F. et al. (149 authors) — APT: Christo Venter (aff) — collaboration  
@@ -310,21 +294,17 @@ No mention of pulsars, PTAs, FRBs, gravitational waves or compact objects in the
   H. E. S. S. Collaboration et al. (136 authors) — APT: Christo Venter (aff) — collaboration  
   `2024A&A...685A..96H`
 
-- [ ] **2024-05** [Confirmation of a Substantial Discrepancy between Radio and UV─IR Measures of the Star Formation Rate Density at 0.2 &lt; z &lt; 1.3](https://ui.adsabs.harvard.edu/abs/2024ApJ...966..194M/abstract)  
-  Matthews, A. M. et al. (9 authors) — APT: Fernando Camilo (aff) — group  
-  `2024ApJ...966..194M`
-
 - [ ] **2024-05** [Tracing the Local Void and its substructure with MeerKAT](https://ui.adsabs.harvard.edu/abs/2024atra.conf..181K/abstract)  
   Kurapati, Sushma et al. (10 authors) — APT: Fernando Camilo (name) — group  
   `2024atra.conf..181K`
 
+- [ ] **2024-05** [Confirmation of a Substantial Discrepancy between Radio and UV─IR Measures of the Star Formation Rate Density at 0.2 &lt; z &lt; 1.3](https://ui.adsabs.harvard.edu/abs/2024ApJ...966..194M/abstract)  
+  Matthews, A. M. et al. (9 authors) — APT: Fernando Camilo (aff) — group  
+  `2024ApJ...966..194M`
+
 - [ ] **2024-05** [On the variation of small-amplitude Forbush decreases with solar-geomagnetic parameters](https://ui.adsabs.harvard.edu/abs/2024Ap&SS.369...45U/abstract)  
   Ugwu, Chukwuebuka J. et al. (11 authors) — APT: Innocent O. Eya (name) — group  
   `2024Ap&SS.369...45U`
-
-- [ ] **2024-05** [General bubble expansion at strong coupling](https://ui.adsabs.harvard.edu/abs/2024PhRvD.109i6012W/abstract)  
-  Wang, Jun-Chen et al. (4 authors) — APT: Zi Yan Yuwen (name) — group  
-  `2024PhRvD.109i6012W`
 
 - [ ] **2024-04** [Constraining primordial non-Gaussianity using neural networks](https://ui.adsabs.harvard.edu/abs/2024MNRAS.529.3289N/abstract)  
   Nagarajappa, Chandan G. et al. (2 authors) — APT: Yin-Zhe Ma (orcid) — group  

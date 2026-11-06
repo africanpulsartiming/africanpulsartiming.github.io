@@ -1,0 +1,5139 @@
+{
+ "generated": "2026-11-06",
+ "papers": [
+  {
+   "bibcode": "2026MNRAS.552g1704B",
+   "title": "Mining the time axis with TRON - III. Discovery of a nulling pulsar towards the SMC with MeerKAT",
+   "authors": [
+    {
+     "name": "Blecher, T.",
+     "apt": false
+    },
+    {
+     "name": "Geyer, M.",
+     "apt": true
+    },
+    {
+     "name": "Smirnov, O. M.",
+     "apt": false
+    },
+    {
+     "name": "Coelen, A.",
+     "apt": true
+    },
+    {
+     "name": "Heywood, I.",
+     "apt": false
+    },
+    {
+     "name": "Pelisoli, I.",
+     "apt": false
+    },
+    {
+     "name": "Hughes, A. K.",
+     "apt": false
+    },
+    {
+     "name": "Bright, J. S.",
+     "apt": false
+    }
+   ],
+   "author_count": 24,
+   "apt_members": [
+    "Marisa Geyer",
+    "Adam Coelen",
+    "Venu Prayag"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 552, stag1704",
+   "pubdate": "2026-10",
+   "year": 2026,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026MNRAS.552g1704B/abstract",
+   "doi": "https://doi.org/10.1093/mnras/stag1704",
+   "arxiv": "https://arxiv.org/abs/2609.07528"
+  },
+  {
+   "bibcode": "2026arXiv260924085L",
+   "title": "Constraints on Axion-like Dark Matter from Cosmic Birefringence with a Polarization Array of Repeating Fast Radio Bursts",
+   "authors": [
+    {
+     "name": "Liu, Xiaohui",
+     "apt": false
+    },
+    {
+     "name": "Yuwen, Zi-Yan",
+     "apt": true
+    },
+    {
+     "name": "Zhang, Yun-Long",
+     "apt": false
+    },
+    {
+     "name": "Liu, Zerui",
+     "apt": false
+    },
+    {
+     "name": "Zhao, Shiqian",
+     "apt": false
+    },
+    {
+     "name": "Feng, Shuai",
+     "apt": false
+    },
+    {
+     "name": "Wang, Wei-Yang",
+     "apt": false
+    },
+    {
+     "name": "Chen, Xuelei",
+     "apt": false
+    }
+   ],
+   "author_count": 8,
+   "apt_members": [
+    "Zi Yan Yuwen"
+   ],
+   "journal": "",
+   "pubdate": "2026-09",
+   "year": 2026,
+   "refereed": false,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026arXiv260924085L/abstract",
+   "doi": "https://doi.org/10.48550/arXiv.2609.24085",
+   "arxiv": "https://arxiv.org/abs/2609.24085"
+  },
+  {
+   "bibcode": "2026NatAs..10.1345Z",
+   "title": "Pulsed radio emission from a central compact object",
+   "authors": [
+    {
+     "name": "Zhang 张蕾, Lei",
+     "apt": false
+    },
+    {
+     "name": "Ridolfi, Alessandro",
+     "apt": false
+    },
+    {
+     "name": "Li 李 菂, Di",
+     "apt": false
+    },
+    {
+     "name": "Gügercinoğlu, Erbil",
+     "apt": false
+    },
+    {
+     "name": "Camilo, Fernando",
+     "apt": true
+    },
+    {
+     "name": "Ho, Wynn C. G.",
+     "apt": false
+    },
+    {
+     "name": "Bailes, Matthew",
+     "apt": false
+    },
+    {
+     "name": "Zhou 周 平, Ping",
+     "apt": false
+    }
+   ],
+   "author_count": 10,
+   "apt_members": [
+    "Fernando Camilo"
+   ],
+   "journal": "Nature Astronomy, 10, 1345",
+   "pubdate": "2026-09",
+   "year": 2026,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026NatAs..10.1345Z/abstract",
+   "doi": "https://doi.org/10.1038/s41550-026-02899-2",
+   "arxiv": "https://arxiv.org/abs/2512.17214"
+  },
+  {
+   "bibcode": "2026MNRAS.tmp.1720S",
+   "title": "Detection of relativistic orbital deformation from improved timing of PSR J1757-1854",
+   "authors": [
+    {
+     "name": "Singha, Jaikhomba",
+     "apt": true
+    },
+    {
+     "name": "Krishnan, Vivek Venkatraman",
+     "apt": false
+    },
+    {
+     "name": "Geyer, Marisa",
+     "apt": true
+    },
+    {
+     "name": "Blackmon, Victoria",
+     "apt": false
+    },
+    {
+     "name": "Freire, Paulo",
+     "apt": false
+    },
+    {
+     "name": "Wex, Norbert",
+     "apt": false
+    },
+    {
+     "name": "McLaughlin, Maura",
+     "apt": false
+    },
+    {
+     "name": "Kramer, Michael",
+     "apt": false
+    }
+   ],
+   "author_count": 15,
+   "apt_members": [
+    "Jaikhomba Singha",
+    "Marisa Geyer",
+    "Amanda Weltman",
+    "Sarah Buchner",
+    "Fernando Camilo"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society",
+   "pubdate": "2026-09",
+   "year": 2026,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026MNRAS.tmp.1720S/abstract",
+   "doi": "https://doi.org/10.1093/mnras/stag1861",
+   "arxiv": "https://arxiv.org/abs/2606.23926"
+  },
+  {
+   "bibcode": "2026MNRAS.551ag968S",
+   "title": "Magneto-active environments in pulsar binaries with the MeerKAT telescope: I. Pulsar sample and their basic properties",
+   "authors": [
+    {
+     "name": "Singha, Jaikhomba",
+     "apt": true
+    },
+    {
+     "name": "Li, Dongzi",
+     "apt": false
+    },
+    {
+     "name": "Geyer, Marisa",
+     "apt": true
+    },
+    {
+     "name": "Serylak, Maciej",
+     "apt": false
+    },
+    {
+     "name": "Abbate, Federico",
+     "apt": false
+    },
+    {
+     "name": "Lekomola, Senate",
+     "apt": false
+    },
+    {
+     "name": "Main, Robert",
+     "apt": false
+    },
+    {
+     "name": "Possenti, Andrea",
+     "apt": false
+    }
+   ],
+   "author_count": 9,
+   "apt_members": [
+    "Jaikhomba Singha",
+    "Marisa Geyer",
+    "Amanda Weltman"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 551, stag968",
+   "pubdate": "2026-09",
+   "year": 2026,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026MNRAS.551ag968S/abstract",
+   "doi": "https://doi.org/10.1093/mnras/stag968",
+   "arxiv": "https://arxiv.org/abs/2604.02310"
+  },
+  {
+   "bibcode": "2026ApJ..1008..215K",
+   "title": "The Swept-back Multipolar Magnetic Field of Neutron Stars: Application to NICER MSP J0030+0451",
+   "authors": [
+    {
+     "name": "Kundu, Anu",
+     "apt": false
+    },
+    {
+     "name": "Kalapotharakos, Constantinos",
+     "apt": false
+    },
+    {
+     "name": "Wadiasingh, Zorawar",
+     "apt": false
+    },
+    {
+     "name": "Olmschenk, Greg",
+     "apt": false
+    },
+    {
+     "name": "Wallace, Wendy F.",
+     "apt": false
+    },
+    {
+     "name": "Harding, Alice K.",
+     "apt": false
+    },
+    {
+     "name": "Venter, Christo",
+     "apt": true
+    },
+    {
+     "name": "Kazanas, Demosthenes",
+     "apt": false
+    }
+   ],
+   "author_count": 8,
+   "apt_members": [
+    "Christo Venter"
+   ],
+   "journal": "The Astrophysical Journal, 1008, 215",
+   "pubdate": "2026-09",
+   "year": 2026,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026ApJ..1008..215K/abstract",
+   "doi": "https://doi.org/10.3847/1538-4357/ae8e6f",
+   "arxiv": "https://arxiv.org/abs/2604.19534"
+  },
+  {
+   "bibcode": "2026arXiv260817658F",
+   "title": "A stochastic forward model for the intergalactic dispersion-measure distribution of Fast Radio Bursts",
+   "authors": [
+    {
+     "name": "Fortunato, Jéferson A. S.",
+     "apt": false
+    },
+    {
+     "name": "Marra, Valerio",
+     "apt": false
+    },
+    {
+     "name": "Hipólito-Ricaldi, Wiliam S.",
+     "apt": false
+    },
+    {
+     "name": "Weltman, Amanda",
+     "apt": true
+    }
+   ],
+   "author_count": 4,
+   "apt_members": [
+    "Amanda Weltman"
+   ],
+   "journal": "",
+   "pubdate": "2026-08",
+   "year": 2026,
+   "refereed": false,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026arXiv260817658F/abstract",
+   "doi": "https://doi.org/10.48550/arXiv.2608.17658",
+   "arxiv": "https://arxiv.org/abs/2608.17658"
+  },
+  {
+   "bibcode": "2026arXiv260804108C",
+   "title": "Profile Reconstruction from Temporally Stable Emission Components for Timing PSR J1713+0747",
+   "authors": [
+    {
+     "name": "Chowdhury, Shaswata",
+     "apt": false
+    },
+    {
+     "name": "Krishnakumar, M. A.",
+     "apt": false
+    },
+    {
+     "name": "Dhakappa, Sharika",
+     "apt": false
+    },
+    {
+     "name": "Singh, Vidit",
+     "apt": false
+    },
+    {
+     "name": "Deb, Debabrata",
+     "apt": false
+    },
+    {
+     "name": "Debnath, Jyotijwal",
+     "apt": false
+    },
+    {
+     "name": "Rai, Kaustubh",
+     "apt": false
+    },
+    {
+     "name": "Tarafdar, Pratik",
+     "apt": false
+    }
+   ],
+   "author_count": 29,
+   "apt_members": [
+    "Jaikhomba Singha"
+   ],
+   "journal": "",
+   "pubdate": "2026-08",
+   "year": 2026,
+   "refereed": false,
+   "section": "collaboration",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026arXiv260804108C/abstract",
+   "doi": "https://doi.org/10.48550/arXiv.2608.04108",
+   "arxiv": "https://arxiv.org/abs/2608.04108"
+  },
+  {
+   "bibcode": "2026arXiv260802824M",
+   "title": "Structural quasi-universality in highly magnetized differentially rotating neutron stars",
+   "authors": [
+    {
+     "name": "Manna, Pratul",
+     "apt": false
+    },
+    {
+     "name": "Kalita, Surajit",
+     "apt": true
+    }
+   ],
+   "author_count": 2,
+   "apt_members": [
+    "Surajit Kalita"
+   ],
+   "journal": "",
+   "pubdate": "2026-08",
+   "year": 2026,
+   "refereed": false,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026arXiv260802824M/abstract",
+   "doi": "https://doi.org/10.48550/arXiv.2608.02824",
+   "arxiv": "https://arxiv.org/abs/2608.02824"
+  },
+  {
+   "bibcode": "2026arXiv260802808T",
+   "title": "The Indian Pulsar Timing Array Data Release 2: III. Search for a Stochastic Gravitational Wave Background",
+   "authors": [
+    {
+     "name": "Tahbildar, Hemanga",
+     "apt": false
+    },
+    {
+     "name": "Vara, Kunjal",
+     "apt": false
+    },
+    {
+     "name": "Surnis, Mayuresh",
+     "apt": false
+    },
+    {
+     "name": "Dwivedi, Churchil",
+     "apt": false
+    },
+    {
+     "name": "Joshi, Bhal Chandra",
+     "apt": false
+    },
+    {
+     "name": "Dhakappa, Sharika",
+     "apt": false
+    },
+    {
+     "name": "Srivastava, Aman",
+     "apt": false
+    },
+    {
+     "name": "Desai, Shantanu",
+     "apt": false
+    }
+   ],
+   "author_count": 31,
+   "apt_members": [
+    "Prerna Rana",
+    "Jaikhomba Singha"
+   ],
+   "journal": "",
+   "pubdate": "2026-08",
+   "year": 2026,
+   "refereed": false,
+   "section": "collaboration",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026arXiv260802808T/abstract",
+   "doi": "https://doi.org/10.48550/arXiv.2608.02808",
+   "arxiv": "https://arxiv.org/abs/2608.02808"
+  },
+  {
+   "bibcode": "2026Natur.656..590S",
+   "title": "Vacuum birefringence and the polarized X-ray emission from a radio magnetar",
+   "authors": [
+    {
+     "name": "Stewart, Rachael E.",
+     "apt": false
+    },
+    {
+     "name": "Dinh Thi, Hoa",
+     "apt": false
+    },
+    {
+     "name": "Younes, George",
+     "apt": false
+    },
+    {
+     "name": "Lower, Marcus E.",
+     "apt": false
+    },
+    {
+     "name": "Baring, Matthew G.",
+     "apt": false
+    },
+    {
+     "name": "Negro, Michela",
+     "apt": false
+    },
+    {
+     "name": "Camilo, Fernando",
+     "apt": true
+    },
+    {
+     "name": "Coley, Joel B.",
+     "apt": false
+    }
+   ],
+   "author_count": 16,
+   "apt_members": [
+    "Fernando Camilo"
+   ],
+   "journal": "Nature, 656, 590",
+   "pubdate": "2026-08",
+   "year": 2026,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026Natur.656..590S/abstract",
+   "doi": "https://doi.org/10.1038/s41586-026-10859-z",
+   "arxiv": "https://arxiv.org/abs/2509.19446"
+  },
+  {
+   "bibcode": "2026IAUTA..32..436K",
+   "title": "Understanding constraints on primordial mass black holes made of dark matter using fast radio bursts",
+   "authors": [
+    {
+     "name": "Kalita, Surajit",
+     "apt": true
+    },
+    {
+     "name": "Bhatporia, Shruti",
+     "apt": false
+    },
+    {
+     "name": "Weltman, Amanda",
+     "apt": true
+    }
+   ],
+   "author_count": 3,
+   "apt_members": [
+    "Surajit Kalita",
+    "Amanda Weltman"
+   ],
+   "journal": "Transactions of the International Astronomical Union, Series A, 20, 436",
+   "pubdate": "2026-08",
+   "year": 2026,
+   "refereed": false,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026IAUTA..32..436K/abstract",
+   "doi": "https://doi.org/10.1017/S1743921324003260",
+   "arxiv": "https://arxiv.org/abs/2607.28704"
+  },
+  {
+   "bibcode": "2026arXiv260717787R",
+   "title": "Binary White Dwarfs as Gravitational Wave Sources for LISA",
+   "authors": [
+    {
+     "name": "Roy, Sreeta",
+     "apt": false
+    },
+    {
+     "name": "Kalita, Surajit",
+     "apt": true
+    },
+    {
+     "name": "Bulik, Tomasz",
+     "apt": false
+    },
+    {
+     "name": "Gondek-Rosińska, Dorota",
+     "apt": false
+    }
+   ],
+   "author_count": 4,
+   "apt_members": [
+    "Surajit Kalita"
+   ],
+   "journal": "",
+   "pubdate": "2026-07",
+   "year": 2026,
+   "refereed": false,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026arXiv260717787R/abstract",
+   "doi": "https://doi.org/10.48550/arXiv.2607.17787",
+   "arxiv": "https://arxiv.org/abs/2607.17787"
+  },
+  {
+   "bibcode": "2026JHEAp..5300598K",
+   "title": "Identifying highly magnetized white dwarfs: A dimensionality reduction framework for estimating magnetic fields",
+   "authors": [
+    {
+     "name": "Kalita, Surajit",
+     "apt": true
+    },
+    {
+     "name": "Uniyal, Akhil",
+     "apt": false
+    },
+    {
+     "name": "Bulik, Tomasz",
+     "apt": false
+    },
+    {
+     "name": "Mizuno, Yosuke",
+     "apt": false
+    }
+   ],
+   "author_count": 4,
+   "apt_members": [
+    "Surajit Kalita"
+   ],
+   "journal": "Journal of High Energy Astrophysics, 53, 100598",
+   "pubdate": "2026-07",
+   "year": 2026,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026JHEAp..5300598K/abstract",
+   "doi": "https://doi.org/10.1016/j.jheap.2026.100598",
+   "arxiv": "https://arxiv.org/abs/2603.11945"
+  },
+  {
+   "bibcode": "2026JHEAp..5300594N",
+   "title": "The indian pulsar timing array data release 2: II. Customised single-pulsar noise analysis and noise budget",
+   "authors": [
+    {
+     "name": "Nobleson, K.",
+     "apt": false
+    },
+    {
+     "name": "Dwivedi, Churchil",
+     "apt": false
+    },
+    {
+     "name": "Desai, Shantanu",
+     "apt": false
+    },
+    {
+     "name": "Joshi, Bhal Chandra",
+     "apt": false
+    },
+    {
+     "name": "Grover, Himanshu",
+     "apt": false
+    },
+    {
+     "name": "Deb, Debabrata",
+     "apt": false
+    },
+    {
+     "name": "Vyasraj, Vaishnavi",
+     "apt": false
+    },
+    {
+     "name": "Vara, Kunjal",
+     "apt": false
+    }
+   ],
+   "author_count": 36,
+   "apt_members": [
+    "Prerna Rana",
+    "Jaikhomba Singha"
+   ],
+   "journal": "Journal of High Energy Astrophysics, 53, 100594",
+   "pubdate": "2026-07",
+   "year": 2026,
+   "refereed": true,
+   "section": "collaboration",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026JHEAp..5300594N/abstract",
+   "doi": "https://doi.org/10.1016/j.jheap.2026.100594",
+   "arxiv": "https://arxiv.org/abs/2512.20455"
+  },
+  {
+   "bibcode": "2026arXiv260627796Z",
+   "title": "A pulsar escaping an ancient open cluster via tidal stripping",
+   "authors": [
+    {
+     "name": "Zhang, Lei",
+     "apt": false
+    },
+    {
+     "name": "Fu, Xiaoting",
+     "apt": false
+    },
+    {
+     "name": "Li, Di",
+     "apt": false
+    },
+    {
+     "name": "Carli, Emma",
+     "apt": false
+    },
+    {
+     "name": "Wang, Long",
+     "apt": false
+    },
+    {
+     "name": "Zhao, Jiaqi",
+     "apt": false
+    },
+    {
+     "name": "Heinke, Craig O.",
+     "apt": false
+    },
+    {
+     "name": "Dalessandro, Emanuele",
+     "apt": false
+    }
+   ],
+   "author_count": 24,
+   "apt_members": [
+    "Sarah Buchner"
+   ],
+   "journal": "",
+   "pubdate": "2026-06",
+   "year": 2026,
+   "refereed": false,
+   "section": "collaboration",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026arXiv260627796Z/abstract",
+   "doi": "https://doi.org/10.48550/arXiv.2606.27796",
+   "arxiv": "https://arxiv.org/abs/2606.27796"
+  },
+  {
+   "bibcode": "2026A&A...710A.130C",
+   "title": "Fifteen new millisecond pulsars in 47 Tucanae",
+   "authors": [
+    {
+     "name": "Chen, W.",
+     "apt": false
+    },
+    {
+     "name": "Risbud, D.",
+     "apt": false
+    },
+    {
+     "name": "Freire, P. C. C.",
+     "apt": false
+    },
+    {
+     "name": "Ridolfi, A.",
+     "apt": false
+    },
+    {
+     "name": "Barr, E.",
+     "apt": false
+    },
+    {
+     "name": "Kramer, M.",
+     "apt": false
+    },
+    {
+     "name": "Stappers, B.",
+     "apt": false
+    },
+    {
+     "name": "Camilo, F.",
+     "apt": true
+    }
+   ],
+   "author_count": 19,
+   "apt_members": [
+    "Fernando Camilo",
+    "Sarah Buchner"
+   ],
+   "journal": "Astronomy and Astrophysics, 710, A130",
+   "pubdate": "2026-06",
+   "year": 2026,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026A&A...710A.130C/abstract",
+   "doi": "https://doi.org/10.1051/0004-6361/202659650",
+   "arxiv": "https://arxiv.org/abs/2605.06492"
+  },
+  {
+   "bibcode": "2026arXiv260531024Y",
+   "title": "The MeerKAT Thousand-Pulsar Polarisation Array II: Searches for Ultralight Axion-Like Dark Matter",
+   "authors": [
+    {
+     "name": "Yuwen, Zi-Yan",
+     "apt": true
+    },
+    {
+     "name": "Sarkis, Michael",
+     "apt": true
+    },
+    {
+     "name": "Ma, Yin-Zhe",
+     "apt": true
+    },
+    {
+     "name": "Liu, Tao",
+     "apt": false
+    },
+    {
+     "name": "Ren, Jing",
+     "apt": false
+    },
+    {
+     "name": "Weltevrede, Patrick",
+     "apt": false
+    },
+    {
+     "name": "Xue, Xiao",
+     "apt": false
+    }
+   ],
+   "author_count": 7,
+   "apt_members": [
+    "Zi Yan Yuwen",
+    "Michael Sarkis",
+    "Yin-Zhe Ma"
+   ],
+   "journal": "",
+   "pubdate": "2026-05",
+   "year": 2026,
+   "refereed": false,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026arXiv260531024Y/abstract",
+   "doi": "https://doi.org/10.48550/arXiv.2605.31024",
+   "arxiv": "https://arxiv.org/abs/2605.31024"
+  },
+  {
+   "bibcode": "2026arXiv260529106S",
+   "title": "The MeerKAT Thousand-Pulsar Polarization Array I: Properties of the Polarization and Rotation Measure Time Series Data",
+   "authors": [
+    {
+     "name": "Sarkis, Michael",
+     "apt": true
+    },
+    {
+     "name": "Yuwen, Zi-Yan",
+     "apt": true
+    },
+    {
+     "name": "Ma, Yin-Zhe",
+     "apt": true
+    },
+    {
+     "name": "Liu, Tao",
+     "apt": false
+    },
+    {
+     "name": "Ren, Jing",
+     "apt": false
+    },
+    {
+     "name": "Weltevrede, Patrick",
+     "apt": false
+    },
+    {
+     "name": "Xue, Xiao",
+     "apt": false
+    }
+   ],
+   "author_count": 7,
+   "apt_members": [
+    "Michael Sarkis",
+    "Zi Yan Yuwen",
+    "Yin-Zhe Ma"
+   ],
+   "journal": "",
+   "pubdate": "2026-05",
+   "year": 2026,
+   "refereed": false,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026arXiv260529106S/abstract",
+   "doi": "https://doi.org/10.48550/arXiv.2605.29106",
+   "arxiv": "https://arxiv.org/abs/2605.29106"
+  },
+  {
+   "bibcode": "2026Univ...12..130Z",
+   "title": "Anisotropic Compact Stars: Theory and Simulation from Microphysical Models to Macroscopic Structure and Observables",
+   "authors": [
+    {
+     "name": "Zuraiq, Zenia",
+     "apt": false
+    },
+    {
+     "name": "Das, Mayusree",
+     "apt": false
+    },
+    {
+     "name": "Deb, Debabrata",
+     "apt": false
+    },
+    {
+     "name": "Kalita, Surajit",
+     "apt": true
+    },
+    {
+     "name": "Weber, Fridolin",
+     "apt": false
+    },
+    {
+     "name": "Mukhopadhyay, Banibrata",
+     "apt": false
+    }
+   ],
+   "author_count": 6,
+   "apt_members": [
+    "Surajit Kalita"
+   ],
+   "journal": "Universe, 12, 130",
+   "pubdate": "2026-04",
+   "year": 2026,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026Univ...12..130Z/abstract",
+   "doi": "https://doi.org/10.3390/universe12050130",
+   "arxiv": null
+  },
+  {
+   "bibcode": "2026MNRAS.547ag406T",
+   "title": "Pulsar discoveries from the TRAPUM UHF survey of Fermi-LAT sources",
+   "authors": [
+    {
+     "name": "Thongmeearkom, T.",
+     "apt": false
+    },
+    {
+     "name": "Clark, C. J.",
+     "apt": false
+    },
+    {
+     "name": "Breton, R. P.",
+     "apt": false
+    },
+    {
+     "name": "Burgay, M.",
+     "apt": false
+    },
+    {
+     "name": "Nieder, L.",
+     "apt": false
+    },
+    {
+     "name": "Dodge, O. G.",
+     "apt": false
+    },
+    {
+     "name": "McGloughlin, B.",
+     "apt": false
+    },
+    {
+     "name": "Barr, E. D.",
+     "apt": false
+    }
+   ],
+   "author_count": 28,
+   "apt_members": [
+    "Sarah Buchner"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 547, stag406",
+   "pubdate": "2026-04",
+   "year": 2026,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026MNRAS.547ag406T/abstract",
+   "doi": "https://doi.org/10.1093/mnras/stag406",
+   "arxiv": "https://arxiv.org/abs/2602.20811"
+  },
+  {
+   "bibcode": "2026A&A...708A.213P",
+   "title": "Radio timing constraints on the orbital orientation and component masses of PSR J1455−3330",
+   "authors": [
+    {
+     "name": "Pillay, D. S.",
+     "apt": true
+    },
+    {
+     "name": "Venkatraman Krishnan, V.",
+     "apt": false
+    },
+    {
+     "name": "Champion, D. J.",
+     "apt": false
+    },
+    {
+     "name": "Freire, P. C. C.",
+     "apt": false
+    },
+    {
+     "name": "Kramer, M.",
+     "apt": false
+    },
+    {
+     "name": "Guillemot, L.",
+     "apt": false
+    },
+    {
+     "name": "Bailes, M.",
+     "apt": false
+    },
+    {
+     "name": "Corongiu, A.",
+     "apt": false
+    }
+   ],
+   "author_count": 18,
+   "apt_members": [
+    "Denisha Pillay",
+    "Marisa Geyer",
+    "Jaikhomba Singha"
+   ],
+   "journal": "Astronomy and Astrophysics, 708, A213",
+   "pubdate": "2026-04",
+   "year": 2026,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026A&A...708A.213P/abstract",
+   "doi": "https://doi.org/10.1051/0004-6361/202556766",
+   "arxiv": "https://arxiv.org/abs/2601.08541"
+  },
+  {
+   "bibcode": "2026A&A...708A.158R",
+   "title": "PSR J0024─7204ai: A massive eccentric binary system in the globular cluster 47 Tucanae",
+   "authors": [
+    {
+     "name": "Risbud, D.",
+     "apt": false
+    },
+    {
+     "name": "Ridolfi, A.",
+     "apt": false
+    },
+    {
+     "name": "Freire, P. C. C.",
+     "apt": false
+    },
+    {
+     "name": "Cadelano, M.",
+     "apt": false
+    },
+    {
+     "name": "Chen, W.",
+     "apt": false
+    },
+    {
+     "name": "Zhang, L.",
+     "apt": false
+    },
+    {
+     "name": "Nag, R.",
+     "apt": false
+    },
+    {
+     "name": "Camilo, F.",
+     "apt": true
+    }
+   ],
+   "author_count": 12,
+   "apt_members": [
+    "Fernando Camilo"
+   ],
+   "journal": "Astronomy and Astrophysics, 708, A158",
+   "pubdate": "2026-04",
+   "year": 2026,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026A&A...708A.158R/abstract",
+   "doi": "https://doi.org/10.1051/0004-6361/202558541",
+   "arxiv": "https://arxiv.org/abs/2602.15096"
+  },
+  {
+   "bibcode": "2026arXiv260321845B",
+   "title": "The pulsar population of Omega Centauri: New TRAPUM searches, timing, and cluster dynamics with MeerKAT and Parkes",
+   "authors": [
+    {
+     "name": "Bernadich, Miquel Colom i",
+     "apt": false
+    },
+    {
+     "name": "Dai, Shi",
+     "apt": false
+    },
+    {
+     "name": "Abbate, Federico",
+     "apt": false
+    },
+    {
+     "name": "Kerr, Matthew",
+     "apt": false
+    },
+    {
+     "name": "Bachetti, Matteo",
+     "apt": false
+    },
+    {
+     "name": "Bhargava, Yash",
+     "apt": false
+    },
+    {
+     "name": "Buchner, Sarah",
+     "apt": true
+    },
+    {
+     "name": "Johnston, Simon",
+     "apt": false
+    }
+   ],
+   "author_count": 31,
+   "apt_members": [
+    "Sarah Buchner",
+    "Fernando Camilo"
+   ],
+   "journal": "",
+   "pubdate": "2026-03",
+   "year": 2026,
+   "refereed": false,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026arXiv260321845B/abstract",
+   "doi": "https://doi.org/10.48550/arXiv.2603.21845",
+   "arxiv": "https://arxiv.org/abs/2603.21845"
+  },
+  {
+   "bibcode": "2026arXiv260321450L",
+   "title": "Transient narrowband radio bursts from the magnetar 1E 1547.0-5408",
+   "authors": [
+    {
+     "name": "Lower, Marcus E.",
+     "apt": false
+    },
+    {
+     "name": "Scholz, Paul",
+     "apt": false
+    },
+    {
+     "name": "Camilo, Fernando",
+     "apt": true
+    },
+    {
+     "name": "Palmer, David M.",
+     "apt": false
+    },
+    {
+     "name": "Reynolds, John E.",
+     "apt": false
+    },
+    {
+     "name": "Sarkissian, John M.",
+     "apt": false
+    },
+    {
+     "name": "Toomey, Lawrence J.",
+     "apt": false
+    },
+    {
+     "name": "Younes, George",
+     "apt": false
+    }
+   ],
+   "author_count": 8,
+   "apt_members": [
+    "Fernando Camilo"
+   ],
+   "journal": "",
+   "pubdate": "2026-03",
+   "year": 2026,
+   "refereed": false,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026arXiv260321450L/abstract",
+   "doi": "https://doi.org/10.48550/arXiv.2603.21450",
+   "arxiv": "https://arxiv.org/abs/2603.21450"
+  },
+  {
+   "bibcode": "2026MNRAS.546ag166M",
+   "title": "A MeerKAT search for persistent radio sources towards twenty-five localized fast radio bursts",
+   "authors": [
+    {
+     "name": "Mfulwane, L. L.",
+     "apt": false
+    },
+    {
+     "name": "Chibueze, J. O.",
+     "apt": false
+    },
+    {
+     "name": "Letsele, T. P.",
+     "apt": true
+    },
+    {
+     "name": "Nyambe, T. M.",
+     "apt": true
+    },
+    {
+     "name": "Venter, C.",
+     "apt": true
+    },
+    {
+     "name": "Bezuidenhout, M. C.",
+     "apt": false
+    },
+    {
+     "name": "Stappers, B. W.",
+     "apt": false
+    },
+    {
+     "name": "Spitler, L. G.",
+     "apt": false
+    }
+   ],
+   "author_count": 20,
+   "apt_members": [
+    "Thulo Letsele",
+    "Trevor Nyambe",
+    "Christo Venter",
+    "Surajit Kalita",
+    "Amanda Weltman"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 546, stag166",
+   "pubdate": "2026-03",
+   "year": 2026,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026MNRAS.546ag166M/abstract",
+   "doi": "https://doi.org/10.1093/mnras/stag166",
+   "arxiv": "https://arxiv.org/abs/2602.07716"
+  },
+  {
+   "bibcode": "2026A&A...708A...6A",
+   "title": "H.E.S.S. detection of the PSR J0855−4644 nebula",
+   "authors": [
+    {
+     "name": "Aharonian, F.",
+     "apt": false
+    },
+    {
+     "name": "Ashkar, H.",
+     "apt": false
+    },
+    {
+     "name": "Backes, M.",
+     "apt": false
+    },
+    {
+     "name": "Batzofin, R.",
+     "apt": false
+    },
+    {
+     "name": "Becherini, Y.",
+     "apt": false
+    },
+    {
+     "name": "Berge, D.",
+     "apt": false
+    },
+    {
+     "name": "Bernlöhr, K.",
+     "apt": false
+    },
+    {
+     "name": "Böttcher, M.",
+     "apt": false
+    }
+   ],
+   "author_count": 135,
+   "apt_members": [
+    "Christo Venter"
+   ],
+   "journal": "Astronomy and Astrophysics, 708, A6",
+   "pubdate": "2026-03",
+   "year": 2026,
+   "refereed": true,
+   "section": "collaboration",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026A&A...708A...6A/abstract",
+   "doi": "https://doi.org/10.1051/0004-6361/202558346",
+   "arxiv": "https://arxiv.org/abs/2602.14640"
+  },
+  {
+   "bibcode": "2026arXiv260216869F",
+   "title": "Testing the cosmic distance-duality relation with localized fast radio bursts: a cosmological model-independent study",
+   "authors": [
+    {
+     "name": "Fortunato, Jéferson A. S.",
+     "apt": false
+    },
+    {
+     "name": "Kalita, Surajit",
+     "apt": true
+    },
+    {
+     "name": "Weltman, Amanda",
+     "apt": true
+    }
+   ],
+   "author_count": 3,
+   "apt_members": [
+    "Surajit Kalita",
+    "Amanda Weltman"
+   ],
+   "journal": "",
+   "pubdate": "2026-02",
+   "year": 2026,
+   "refereed": false,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026arXiv260216869F/abstract",
+   "doi": "https://doi.org/10.48550/arXiv.2602.16869",
+   "arxiv": "https://arxiv.org/abs/2602.16869"
+  },
+  {
+   "bibcode": "2026arXiv260210213V",
+   "title": "On the Expected Orbitally-modulated TeV Signatures of Spider Binaries: The Effect of Intrabinary Shock Geometry",
+   "authors": [
+    {
+     "name": "Venter, Christo",
+     "apt": true
+    },
+    {
+     "name": "Kopp, Andreas",
+     "apt": false
+    },
+    {
+     "name": "Wadiasingh, Zorawar",
+     "apt": false
+    },
+    {
+     "name": "Harding, Alice K",
+     "apt": false
+    },
+    {
+     "name": "Baring, M",
+     "apt": false
+    }
+   ],
+   "author_count": 5,
+   "apt_members": [
+    "Christo Venter"
+   ],
+   "journal": "",
+   "pubdate": "2026-02",
+   "year": 2026,
+   "refereed": false,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026arXiv260210213V/abstract",
+   "doi": "https://doi.org/10.48550/arXiv.2602.10213",
+   "arxiv": "https://arxiv.org/abs/2602.10213"
+  },
+  {
+   "bibcode": "2026PASA...43...45R",
+   "title": "Population synthesis of double white dwarfs: Evolutionary effects on system properties",
+   "authors": [
+    {
+     "name": "Roy, Sreeta",
+     "apt": false
+    },
+    {
+     "name": "Kalita, Surajit",
+     "apt": true
+    }
+   ],
+   "author_count": 2,
+   "apt_members": [
+    "Surajit Kalita"
+   ],
+   "journal": "Publications of the Astronomical Society of Australia, 43, e045",
+   "pubdate": "2026-02",
+   "year": 2026,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026PASA...43...45R/abstract",
+   "doi": "https://doi.org/10.1017/pasa.2026.10156",
+   "arxiv": "https://arxiv.org/abs/2602.00724"
+  },
+  {
+   "bibcode": "2026MNRAS.545f2193P",
+   "title": "The TRAPUM Large Magellanic Cloud pulsar survey with MeerKAT ─ II. 12 new discoveries and timing solutions for 7 pulsars",
+   "authors": [
+    {
+     "name": "Prayag, V.",
+     "apt": true
+    },
+    {
+     "name": "Levin, L.",
+     "apt": false
+    },
+    {
+     "name": "Geyer, M.",
+     "apt": true
+    },
+    {
+     "name": "Stappers, B. W.",
+     "apt": false
+    },
+    {
+     "name": "Hurter, H.",
+     "apt": false
+    },
+    {
+     "name": "Barr, E. D.",
+     "apt": false
+    },
+    {
+     "name": "Buchner, S.",
+     "apt": true
+    },
+    {
+     "name": "Burgay, M.",
+     "apt": false
+    }
+   ],
+   "author_count": 18,
+   "apt_members": [
+    "Venu Prayag",
+    "Marisa Geyer",
+    "Sarah Buchner",
+    "Christo Venter"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 545, staf2193",
+   "pubdate": "2026-02",
+   "year": 2026,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026MNRAS.545f2193P/abstract",
+   "doi": "https://doi.org/10.1093/mnras/staf2193",
+   "arxiv": "https://arxiv.org/abs/2512.12765"
+  },
+  {
+   "bibcode": "2026MNRAS.545f2185A",
+   "title": "Scintillating insights into PSR J0737−3039A and the interstellar plasma of the Gum Nebula from MeerKAT",
+   "authors": [
+    {
+     "name": "Askew, J.",
+     "apt": false
+    },
+    {
+     "name": "Reardon, D. J.",
+     "apt": false
+    },
+    {
+     "name": "Shannon, R. M.",
+     "apt": false
+    },
+    {
+     "name": "Bailes, M.",
+     "apt": false
+    },
+    {
+     "name": "Camilo, F.",
+     "apt": true
+    },
+    {
+     "name": "Corongiu, A.",
+     "apt": false
+    },
+    {
+     "name": "Kramer, M.",
+     "apt": false
+    },
+    {
+     "name": "Lower, M. E.",
+     "apt": false
+    }
+   ],
+   "author_count": 11,
+   "apt_members": [
+    "Fernando Camilo"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 545, staf2185",
+   "pubdate": "2026-02",
+   "year": 2026,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026MNRAS.545f2185A/abstract",
+   "doi": "https://doi.org/10.1093/mnras/staf2185",
+   "arxiv": "https://arxiv.org/abs/2512.10489"
+  },
+  {
+   "bibcode": "2026MNRAS.545f2144P",
+   "title": "Localization and host galaxy identification of new fast radio bursts with MeerKAT",
+   "authors": [
+    {
+     "name": "Pastor-Marazuela, Inés",
+     "apt": false
+    },
+    {
+     "name": "Gordon, Alexa C.",
+     "apt": false
+    },
+    {
+     "name": "Stappers, Ben",
+     "apt": false
+    },
+    {
+     "name": "Khrykin, Ilya S.",
+     "apt": false
+    },
+    {
+     "name": "Tejos, Nicolas",
+     "apt": false
+    },
+    {
+     "name": "Rajwade, Kaustubh",
+     "apt": false
+    },
+    {
+     "name": "Caleb, Manisha",
+     "apt": false
+    },
+    {
+     "name": "Surnis, Mayuresh P.",
+     "apt": false
+    }
+   ],
+   "author_count": 21,
+   "apt_members": [
+    "Sarah Buchner"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 545, staf2144",
+   "pubdate": "2026-02",
+   "year": 2026,
+   "refereed": true,
+   "section": "collaboration",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026MNRAS.545f2144P/abstract",
+   "doi": "https://doi.org/10.1093/mnras/staf2144",
+   "arxiv": "https://arxiv.org/abs/2507.05982"
+  },
+  {
+   "bibcode": "2026PhRvD.113b4020N",
+   "title": "Sound waves from primordial black hole formations",
+   "authors": [
+    {
+     "name": "Ning, Zhuan",
+     "apt": false
+    },
+    {
+     "name": "Zeng, Xiang-Xi",
+     "apt": false
+    },
+    {
+     "name": "Yuwen, Zi-Yan",
+     "apt": true
+    },
+    {
+     "name": "Wang, Shao-Jiang",
+     "apt": false
+    },
+    {
+     "name": "Deng, Heling",
+     "apt": false
+    },
+    {
+     "name": "Cai, Rong-Gen",
+     "apt": false
+    }
+   ],
+   "author_count": 6,
+   "apt_members": [
+    "Zi Yan Yuwen"
+   ],
+   "journal": "Physical Review D, 113, 024020",
+   "pubdate": "2026-01",
+   "year": 2026,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026PhRvD.113b4020N/abstract",
+   "doi": "https://doi.org/10.1103/2md2-pjv5",
+   "arxiv": "https://arxiv.org/abs/2504.12243"
+  },
+  {
+   "bibcode": "2026ApJ...996...50K",
+   "title": "Revealing Limitation in the Standard Cosmological Model: A Redshift-dependent Hubble Constant from Fast Radio Bursts",
+   "authors": [
+    {
+     "name": "Kalita, Surajit",
+     "apt": true
+    },
+    {
+     "name": "Uniyal, Akhil",
+     "apt": false
+    },
+    {
+     "name": "Bulik, Tomasz",
+     "apt": false
+    },
+    {
+     "name": "Mizuno, Yosuke",
+     "apt": false
+    }
+   ],
+   "author_count": 4,
+   "apt_members": [
+    "Surajit Kalita"
+   ],
+   "journal": "The Astrophysical Journal, 996, 50",
+   "pubdate": "2026-01",
+   "year": 2026,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026ApJ...996...50K/abstract",
+   "doi": "https://doi.org/10.3847/1538-4357/ae261b",
+   "arxiv": "https://arxiv.org/abs/2506.14947"
+  },
+  {
+   "bibcode": "2025arXiv251221151N",
+   "title": "Acoustic gravitational waves from primordial curvature perturbations",
+   "authors": [
+    {
+     "name": "Ning, Zhuan",
+     "apt": false
+    },
+    {
+     "name": "Yuwen, Zi-Yan",
+     "apt": true
+    },
+    {
+     "name": "Zeng, Xiang-Xi",
+     "apt": false
+    },
+    {
+     "name": "Cai, Rong-Gen",
+     "apt": false
+    },
+    {
+     "name": "Wang, Shao-Jiang",
+     "apt": false
+    }
+   ],
+   "author_count": 5,
+   "apt_members": [
+    "Zi Yan Yuwen"
+   ],
+   "journal": "",
+   "pubdate": "2025-12",
+   "year": 2025,
+   "refereed": false,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2025arXiv251221151N/abstract",
+   "doi": "https://doi.org/10.48550/arXiv.2512.21151",
+   "arxiv": "https://arxiv.org/abs/2512.21151"
+  },
+  {
+   "bibcode": "2025arXiv251202693L",
+   "title": "Search for persistent radio emission towards selected localised Fast Radio Burst positions using the MeerKAT Telescope",
+   "authors": [
+    {
+     "name": "Letsele, Thulo",
+     "apt": true
+    },
+    {
+     "name": "Mfulwane, Lebogang",
+     "apt": false
+    },
+    {
+     "name": "Venter, Christo",
+     "apt": true
+    },
+    {
+     "name": "Chibueze, James O.",
+     "apt": false
+    },
+    {
+     "name": "Christiaan Bezuidenhout, Mechiel",
+     "apt": false
+    }
+   ],
+   "author_count": 5,
+   "apt_members": [
+    "Thulo Letsele",
+    "Christo Venter"
+   ],
+   "journal": "",
+   "pubdate": "2025-12",
+   "year": 2025,
+   "refereed": false,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2025arXiv251202693L/abstract",
+   "doi": "https://doi.org/10.48550/arXiv.2512.02693",
+   "arxiv": "https://arxiv.org/abs/2512.02693"
+  },
+  {
+   "bibcode": "2025OJAp....854253B",
+   "title": "Probing Neutron Star Interiors and the Properties of Cold Ultra-dense Matter with the SKA",
+   "authors": [
+    {
+     "name": "Basu, Avishek",
+     "apt": false
+    },
+    {
+     "name": "Graber, Vanessa",
+     "apt": false
+    },
+    {
+     "name": "Lower, Marcus E.",
+     "apt": false
+    },
+    {
+     "name": "Antonelli, Marco",
+     "apt": false
+    },
+    {
+     "name": "Antonopoulou, Danai",
+     "apt": false
+    },
+    {
+     "name": "Bagchi, Manjari",
+     "apt": false
+    },
+    {
+     "name": "Char, Prasanta",
+     "apt": false
+    },
+    {
+     "name": "Freire, Paulo C. C.",
+     "apt": false
+    }
+   ],
+   "author_count": 21,
+   "apt_members": [
+    "Jaikhomba Singha"
+   ],
+   "journal": "The Open Journal of Astrophysics, 8, 54253",
+   "pubdate": "2025-12",
+   "year": 2025,
+   "refereed": true,
+   "section": "collaboration",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2025OJAp....854253B/abstract",
+   "doi": "https://doi.org/10.33232/001c.154253",
+   "arxiv": "https://arxiv.org/abs/2512.16162"
+  },
+  {
+   "bibcode": "2025OJAp....854250T",
+   "title": "Exploring the Galactic plasma with pulsars in the SKA Era",
+   "authors": [
+    {
+     "name": "Tiburzi, Caterina",
+     "apt": false
+    },
+    {
+     "name": "Lam, Michael",
+     "apt": false
+    },
+    {
+     "name": "Reardon, Daniel",
+     "apt": false
+    },
+    {
+     "name": "Porayko, Nataliya",
+     "apt": false
+    },
+    {
+     "name": "Mevius, Maaijke",
+     "apt": false
+    },
+    {
+     "name": "Koch Ocker, Stella",
+     "apt": false
+    },
+    {
+     "name": "Susarla, Sai",
+     "apt": false
+    },
+    {
+     "name": "Dawson, Joanne",
+     "apt": false
+    }
+   ],
+   "author_count": 17,
+   "apt_members": [
+    "Marisa Geyer"
+   ],
+   "journal": "The Open Journal of Astrophysics, 8, 54250",
+   "pubdate": "2025-12",
+   "year": 2025,
+   "refereed": true,
+   "section": "collaboration",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2025OJAp....854250T/abstract",
+   "doi": "https://doi.org/10.33232/001c.154250",
+   "arxiv": "https://arxiv.org/abs/2512.16158"
+  },
+  {
+   "bibcode": "2025OJAp....854246V",
+   "title": "Testing Gravity with Binary Pulsars in the SKA Era",
+   "authors": [
+    {
+     "name": "Venkatraman Krishnan, Vivek",
+     "apt": false
+    },
+    {
+     "name": "Shao, Lijing",
+     "apt": false
+    },
+    {
+     "name": "Balakrishnan, Vishnu",
+     "apt": false
+    },
+    {
+     "name": "Colom i Bernadich, Miquel",
+     "apt": false
+    },
+    {
+     "name": "Carleo, Amodio",
+     "apt": false
+    },
+    {
+     "name": "Deller, Adam",
+     "apt": false
+    },
+    {
+     "name": "Corongiu, Alessandro",
+     "apt": false
+    },
+    {
+     "name": "Freire, Paulo",
+     "apt": false
+    }
+   ],
+   "author_count": 23,
+   "apt_members": [
+    "Marisa Geyer",
+    "Denisha Pillay"
+   ],
+   "journal": "The Open Journal of Astrophysics, 8, 54246",
+   "pubdate": "2025-12",
+   "year": 2025,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2025OJAp....854246V/abstract",
+   "doi": "https://doi.org/10.33232/001c.154246",
+   "arxiv": "https://arxiv.org/abs/2512.16161"
+  },
+  {
+   "bibcode": "2025ApJ...994..149C",
+   "title": "Einstein@Home Searches for Gamma-Ray Pulsars in the Inner Galaxy",
+   "authors": [
+    {
+     "name": "Clark, C. J.",
+     "apt": false
+    },
+    {
+     "name": "Di Mauro, M.",
+     "apt": false
+    },
+    {
+     "name": "Wu, J.",
+     "apt": false
+    },
+    {
+     "name": "Allen, B.",
+     "apt": false
+    },
+    {
+     "name": "Behnke, O.",
+     "apt": false
+    },
+    {
+     "name": "Eggenstein, H. B.",
+     "apt": false
+    },
+    {
+     "name": "Machenschalk, B.",
+     "apt": false
+    },
+    {
+     "name": "Nieder, L.",
+     "apt": false
+    }
+   ],
+   "author_count": 17,
+   "apt_members": [
+    "Fernando Camilo"
+   ],
+   "journal": "The Astrophysical Journal, 994, 149",
+   "pubdate": "2025-12",
+   "year": 2025,
+   "refereed": true,
+   "section": "collaboration",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2025ApJ...994..149C/abstract",
+   "doi": "https://doi.org/10.3847/1538-4357/ae0b5c",
+   "arxiv": "https://arxiv.org/abs/2509.21307"
+  },
+  {
+   "bibcode": "2025A&A...704A.153M",
+   "title": "The double neutron star PSR J1946+2052: I. Masses and tests of general relativity",
+   "authors": [
+    {
+     "name": "Meng, Lingqi",
+     "apt": false
+    },
+    {
+     "name": "Freire, Paulo C. C.",
+     "apt": false
+    },
+    {
+     "name": "Stovall, Kevin",
+     "apt": false
+    },
+    {
+     "name": "Wex, Norbert",
+     "apt": false
+    },
+    {
+     "name": "Miao, Xueli",
+     "apt": false
+    },
+    {
+     "name": "Zhu, Weiwei",
+     "apt": false
+    },
+    {
+     "name": "Kramer, Michael",
+     "apt": false
+    },
+    {
+     "name": "Cordes, James M.",
+     "apt": false
+    }
+   ],
+   "author_count": 31,
+   "apt_members": [
+    "Fernando Camilo"
+   ],
+   "journal": "Astronomy and Astrophysics, 704, A153",
+   "pubdate": "2025-12",
+   "year": 2025,
+   "refereed": true,
+   "section": "collaboration",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2025A&A...704A.153M/abstract",
+   "doi": "https://doi.org/10.1051/0004-6361/202555689",
+   "arxiv": "https://arxiv.org/abs/2510.12506"
+  },
+  {
+   "bibcode": "2025A&A...704A.109I",
+   "title": "Combining the second data release of the European Pulsar Timing Array with low-frequency pulsar data",
+   "authors": [
+    {
+     "name": "Iraci, F.",
+     "apt": false
+    },
+    {
+     "name": "Chalumeau, A.",
+     "apt": false
+    },
+    {
+     "name": "Tiburzi, C.",
+     "apt": false
+    },
+    {
+     "name": "Verbiest, J. P. W.",
+     "apt": false
+    },
+    {
+     "name": "Possenti, A.",
+     "apt": false
+    },
+    {
+     "name": "Susarla, S. C.",
+     "apt": false
+    },
+    {
+     "name": "Krishnakumar, M. A.",
+     "apt": false
+    },
+    {
+     "name": "Shaifullah, G. M.",
+     "apt": false
+    }
+   ],
+   "author_count": 49,
+   "apt_members": [
+    "Prerna Rana",
+    "Jaikhomba Singha"
+   ],
+   "journal": "Astronomy and Astrophysics, 704, A109",
+   "pubdate": "2025-12",
+   "year": 2025,
+   "refereed": true,
+   "section": "collaboration",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2025A&A...704A.109I/abstract",
+   "doi": "https://doi.org/10.1051/0004-6361/202555516",
+   "arxiv": "https://arxiv.org/abs/2510.04639"
+  },
+  {
+   "bibcode": "2025MNRAS.543.3019B",
+   "title": "Multiwavelength observations of a new black-widow millisecond pulsar PSR J1544−2555",
+   "authors": [
+    {
+     "name": "Belmonte Díaz, S.",
+     "apt": false
+    },
+    {
+     "name": "Thongmeearkom, T.",
+     "apt": false
+    },
+    {
+     "name": "Phosrisom, A.",
+     "apt": false
+    },
+    {
+     "name": "Breton, R. P.",
+     "apt": false
+    },
+    {
+     "name": "Burgay, M.",
+     "apt": false
+    },
+    {
+     "name": "Clark, C. J.",
+     "apt": false
+    },
+    {
+     "name": "Nieder, L.",
+     "apt": false
+    },
+    {
+     "name": "Mayer, M. G. F.",
+     "apt": false
+    }
+   ],
+   "author_count": 23,
+   "apt_members": [
+    "Sarah Buchner"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 543, 3019",
+   "pubdate": "2025-11",
+   "year": 2025,
+   "refereed": true,
+   "section": "collaboration",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2025MNRAS.543.3019B/abstract",
+   "doi": "https://doi.org/10.1093/mnras/staf1544",
+   "arxiv": "https://arxiv.org/abs/2509.09605"
+  },
+  {
+   "bibcode": "2025MNRAS.542.3028L",
+   "title": "Rapid construction of joint pulsar timing array data sets: the Lite method",
+   "authors": [
+    {
+     "name": "Larsen, B.",
+     "apt": false
+    },
+    {
+     "name": "Mingarelli, C. M. F.",
+     "apt": false
+    },
+    {
+     "name": "Baker, P. T.",
+     "apt": false
+    },
+    {
+     "name": "Hazboun, J. S.",
+     "apt": false
+    },
+    {
+     "name": "Chen, S.",
+     "apt": false
+    },
+    {
+     "name": "Schult, L.",
+     "apt": false
+    },
+    {
+     "name": "Taylor, S. R.",
+     "apt": false
+    },
+    {
+     "name": "Simon, J.",
+     "apt": false
+    }
+   ],
+   "author_count": 43,
+   "apt_members": [
+    "Innocent O. Eya"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 542, 3028",
+   "pubdate": "2025-10",
+   "year": 2025,
+   "refereed": true,
+   "section": "collaboration",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2025MNRAS.542.3028L/abstract",
+   "doi": "https://doi.org/10.1093/mnras/staf1420",
+   "arxiv": "https://arxiv.org/abs/2503.20949"
+  },
+  {
+   "bibcode": "2025PhRvD.112a6022W",
+   "title": "Gravitational waves from vacuum bubbles: Ultraviolet dependence on wall thickness",
+   "authors": [
+    {
+     "name": "Wang, Jun-Chen",
+     "apt": false
+    },
+    {
+     "name": "Wang, Shao-Jiang",
+     "apt": false
+    },
+    {
+     "name": "Yuwen, Zi-Yan",
+     "apt": true
+    }
+   ],
+   "author_count": 3,
+   "apt_members": [
+    "Zi Yan Yuwen"
+   ],
+   "journal": "Physical Review D, 112, 016022",
+   "pubdate": "2025-07",
+   "year": 2025,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2025PhRvD.112a6022W/abstract",
+   "doi": "https://doi.org/10.1103/k47l-75v4",
+   "arxiv": "https://arxiv.org/abs/2503.00939"
+  },
+  {
+   "bibcode": "2025PASA...42..108R",
+   "title": "The Indian Pulsar Timing Array data release 2: I. Dataset and timing analysis",
+   "authors": [
+    {
+     "name": "Rana, Prerna",
+     "apt": true
+    },
+    {
+     "name": "Tarafdar, Pratik",
+     "apt": false
+    },
+    {
+     "name": "Nobleson, K.",
+     "apt": false
+    },
+    {
+     "name": "Dwivedi, Churchil",
+     "apt": false
+    },
+    {
+     "name": "Chandra Joshi, Bhal",
+     "apt": false
+    },
+    {
+     "name": "Deb, Debabrata",
+     "apt": false
+    },
+    {
+     "name": "Mondal, Sushovan",
+     "apt": false
+    },
+    {
+     "name": "Krishnakumar, M. A.",
+     "apt": false
+    }
+   ],
+   "author_count": 47,
+   "apt_members": [
+    "Prerna Rana",
+    "Jaikhomba Singha"
+   ],
+   "journal": "Publications of the Astronomical Society of Australia, 42, e108",
+   "pubdate": "2025-07",
+   "year": 2025,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2025PASA...42..108R/abstract",
+   "doi": "https://doi.org/10.1017/pasa.2025.10066",
+   "arxiv": "https://arxiv.org/abs/2506.16769"
+  },
+  {
+   "bibcode": "2025NatAs...9.1053R",
+   "title": "Bow shock and Local Bubble plasma unveiled by the scintillating millisecond pulsar J0437‒4715",
+   "authors": [
+    {
+     "name": "Reardon, Daniel J.",
+     "apt": false
+    },
+    {
+     "name": "Main, Robert",
+     "apt": false
+    },
+    {
+     "name": "Ocker, Stella Koch",
+     "apt": false
+    },
+    {
+     "name": "Shannon, Ryan M.",
+     "apt": false
+    },
+    {
+     "name": "Bailes, Matthew",
+     "apt": false
+    },
+    {
+     "name": "Camilo, Fernando",
+     "apt": true
+    },
+    {
+     "name": "Geyer, Marisa",
+     "apt": true
+    },
+    {
+     "name": "Jameson, Andrew",
+     "apt": false
+    }
+   ],
+   "author_count": 13,
+   "apt_members": [
+    "Fernando Camilo",
+    "Marisa Geyer"
+   ],
+   "journal": "Nature Astronomy, 9, 1053",
+   "pubdate": "2025-07",
+   "year": 2025,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2025NatAs...9.1053R/abstract",
+   "doi": "https://doi.org/10.1038/s41550-025-02534-6",
+   "arxiv": "https://arxiv.org/abs/2410.21390"
+  },
+  {
+   "bibcode": "2025MNRAS.540.3863D",
+   "title": "Towards modelling AR Sco: calibration ─ reproducing high-energy pulsar emission and testing convergence to Aristotelian electrodynamics",
+   "authors": [
+    {
+     "name": "Du Plessis, L.",
+     "apt": false
+    },
+    {
+     "name": "Venter, C.",
+     "apt": true
+    },
+    {
+     "name": "Harding, A. K.",
+     "apt": false
+    },
+    {
+     "name": "Wadiasingh, Z.",
+     "apt": false
+    },
+    {
+     "name": "Kalapotharakos, C.",
+     "apt": false
+    }
+   ],
+   "author_count": 5,
+   "apt_members": [
+    "Christo Venter"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 540, 3863",
+   "pubdate": "2025-07",
+   "year": 2025,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2025MNRAS.540.3863D/abstract",
+   "doi": "https://doi.org/10.1093/mnras/staf958",
+   "arxiv": "https://arxiv.org/abs/2506.18917"
+  },
+  {
+   "bibcode": "2025JCAP...07..086A",
+   "title": "H.E.S.S. programme searching for VHE gamma rays associated with FRBs",
+   "authors": [
+    {
+     "name": "Aharonian, F.",
+     "apt": false
+    },
+    {
+     "name": "Archaryya, A.",
+     "apt": false
+    },
+    {
+     "name": "Aschersleben, J.",
+     "apt": false
+    },
+    {
+     "name": "Ashkar, H.",
+     "apt": false
+    },
+    {
+     "name": "Backes, M.",
+     "apt": false
+    },
+    {
+     "name": "Barbosa Martins, V.",
+     "apt": false
+    },
+    {
+     "name": "Batzofin, R.",
+     "apt": false
+    },
+    {
+     "name": "Becherini, Y.",
+     "apt": false
+    }
+   ],
+   "author_count": 131,
+   "apt_members": [
+    "Christo Venter"
+   ],
+   "journal": "Journal of Cosmology and Astroparticle Physics, 2025, 086",
+   "pubdate": "2025-07",
+   "year": 2025,
+   "refereed": true,
+   "section": "collaboration",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2025JCAP...07..086A/abstract",
+   "doi": "https://doi.org/10.1088/1475-7516/2025/07/086",
+   "arxiv": "https://arxiv.org/abs/2507.02143"
+  },
+  {
+   "bibcode": "2025MNRAS.540.1685T",
+   "title": "MeerKAT discovery of a hyperactive repeating fast radio burst source",
+   "authors": [
+    {
+     "name": "Tian, J.",
+     "apt": false
+    },
+    {
+     "name": "Pastor-Marazuela, I.",
+     "apt": false
+    },
+    {
+     "name": "Rajwade, K. M.",
+     "apt": false
+    },
+    {
+     "name": "Stappers, B. W.",
+     "apt": false
+    },
+    {
+     "name": "Shaji, K.",
+     "apt": false
+    },
+    {
+     "name": "Hanmer, K. Y.",
+     "apt": true
+    },
+    {
+     "name": "Caleb, M.",
+     "apt": false
+    },
+    {
+     "name": "Bezuidenhout, M. C.",
+     "apt": false
+    }
+   ],
+   "author_count": 20,
+   "apt_members": [
+    "Kira Hanmer"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 540, 1685",
+   "pubdate": "2025-06",
+   "year": 2025,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2025MNRAS.540.1685T/abstract",
+   "doi": "https://doi.org/10.1093/mnras/staf793",
+   "arxiv": "https://arxiv.org/abs/2505.08372"
+  },
+  {
+   "bibcode": "2025MNRAS.540..603M",
+   "title": "A simple optimization for the MeerKAT pulsar timing array",
+   "authors": [
+    {
+     "name": "Middleton, Hannah",
+     "apt": false
+    },
+    {
+     "name": "Shannon, Ryan M.",
+     "apt": false
+    },
+    {
+     "name": "Bailes, Matthew",
+     "apt": false
+    },
+    {
+     "name": "Cameron, Andrew D.",
+     "apt": false
+    },
+    {
+     "name": "Corongiu, Alessandro",
+     "apt": false
+    },
+    {
+     "name": "Geyer, Marisa",
+     "apt": true
+    },
+    {
+     "name": "Jones, Max",
+     "apt": false
+    },
+    {
+     "name": "Kramer, Michael",
+     "apt": false
+    }
+   ],
+   "author_count": 12,
+   "apt_members": [
+    "Marisa Geyer"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 540, 603",
+   "pubdate": "2025-06",
+   "year": 2025,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2025MNRAS.540..603M/abstract",
+   "doi": "https://doi.org/10.1093/mnras/staf748",
+   "arxiv": "https://arxiv.org/abs/2505.02524"
+  },
+  {
+   "bibcode": "2025PhRvR...7b3180Y",
+   "title": "Bubbles kick off primordial black holes to form more binaries",
+   "authors": [
+    {
+     "name": "Yuwen, Zi-Yan",
+     "apt": true
+    },
+    {
+     "name": "Joana, Cristian",
+     "apt": false
+    },
+    {
+     "name": "Wang, Shao-Jiang",
+     "apt": false
+    },
+    {
+     "name": "Cai, Rong-Gen",
+     "apt": false
+    }
+   ],
+   "author_count": 4,
+   "apt_members": [
+    "Zi Yan Yuwen"
+   ],
+   "journal": "Physical Review Research, 7, 023180",
+   "pubdate": "2025-05",
+   "year": 2025,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2025PhRvR...7b3180Y/abstract",
+   "doi": "https://doi.org/10.1103/PhysRevResearch.7.023180",
+   "arxiv": "https://arxiv.org/abs/2406.05838"
+  },
+  {
+   "bibcode": "2025PDU....4801926K",
+   "title": "Fast Radio Bursts as probes of the late-time universe: A new insight on the Hubble tension",
+   "authors": [
+    {
+     "name": "Kalita, Surajit",
+     "apt": true
+    },
+    {
+     "name": "Bhatporia, Shruti",
+     "apt": false
+    },
+    {
+     "name": "Weltman, Amanda",
+     "apt": true
+    }
+   ],
+   "author_count": 3,
+   "apt_members": [
+    "Surajit Kalita",
+    "Amanda Weltman"
+   ],
+   "journal": "Physics of the Dark Universe, 48, 101926",
+   "pubdate": "2025-05",
+   "year": 2025,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2025PDU....4801926K/abstract",
+   "doi": "https://doi.org/10.1016/j.dark.2025.101926",
+   "arxiv": "https://arxiv.org/abs/2410.01974"
+  },
+  {
+   "bibcode": "2025ApJ...984..180K",
+   "title": "Discovery and Timing of Four γ-Ray Millisecond Pulsars",
+   "authors": [
+    {
+     "name": "Kerr, M.",
+     "apt": false
+    },
+    {
+     "name": "Johnston, S.",
+     "apt": false
+    },
+    {
+     "name": "Clark, C. J.",
+     "apt": false
+    },
+    {
+     "name": "Camilo, F.",
+     "apt": true
+    },
+    {
+     "name": "Ferrara, E. C.",
+     "apt": false
+    },
+    {
+     "name": "Wolff, M. T.",
+     "apt": false
+    },
+    {
+     "name": "Ransom, S. M.",
+     "apt": false
+    },
+    {
+     "name": "Dai, S.",
+     "apt": false
+    }
+   ],
+   "author_count": 14,
+   "apt_members": [
+    "Fernando Camilo"
+   ],
+   "journal": "The Astrophysical Journal, 984, 180",
+   "pubdate": "2025-05",
+   "year": 2025,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2025ApJ...984..180K/abstract",
+   "doi": "https://doi.org/10.3847/1538-4357/adc7a6",
+   "arxiv": "https://arxiv.org/abs/2503.12636"
+  },
+  {
+   "bibcode": "2025arXiv250411275Z",
+   "title": "Relic gravitational waves from primordial gravitational collapses",
+   "authors": [
+    {
+     "name": "Zeng, Xiang-Xi",
+     "apt": false
+    },
+    {
+     "name": "Ning, Zhuan",
+     "apt": false
+    },
+    {
+     "name": "Yuwen, Zi-Yan",
+     "apt": true
+    },
+    {
+     "name": "Wang, Shao-Jiang",
+     "apt": false
+    },
+    {
+     "name": "Deng, Heling",
+     "apt": false
+    },
+    {
+     "name": "Cai, Rong-Gen",
+     "apt": false
+    }
+   ],
+   "author_count": 6,
+   "apt_members": [
+    "Zi Yan Yuwen"
+   ],
+   "journal": "",
+   "pubdate": "2025-04",
+   "year": 2025,
+   "refereed": false,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2025arXiv250411275Z/abstract",
+   "doi": "https://doi.org/10.48550/arXiv.2504.11275",
+   "arxiv": "https://arxiv.org/abs/2504.11275"
+  },
+  {
+   "bibcode": "2025MNRAS.538.1800H",
+   "title": "Contemporaneous optical-radio observations of a fast radio burst in a close galaxy pair",
+   "authors": [
+    {
+     "name": "Hanmer, K. Y.",
+     "apt": true
+    },
+    {
+     "name": "Pastor-Marazuela, I.",
+     "apt": false
+    },
+    {
+     "name": "Brink, J.",
+     "apt": false
+    },
+    {
+     "name": "Malesani, D.",
+     "apt": false
+    },
+    {
+     "name": "Stappers, B. W.",
+     "apt": false
+    },
+    {
+     "name": "Groot, P. J.",
+     "apt": false
+    },
+    {
+     "name": "Cooper, A. J.",
+     "apt": false
+    },
+    {
+     "name": "Tejos, N.",
+     "apt": false
+    }
+   ],
+   "author_count": 23,
+   "apt_members": [
+    "Kira Hanmer"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 538, 1800",
+   "pubdate": "2025-04",
+   "year": 2025,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2025MNRAS.538.1800H/abstract",
+   "doi": "https://doi.org/10.1093/mnras/staf289",
+   "arxiv": "https://arxiv.org/abs/2502.10153"
+  },
+  {
+   "bibcode": "2025afas.confE.160H",
+   "title": "Searching for an optical counterpart to Fast Radio Bursts",
+   "authors": [
+    {
+     "name": "Hanmer, Kira",
+     "apt": true
+    }
+   ],
+   "author_count": 1,
+   "apt_members": [
+    "Kira Hanmer"
+   ],
+   "journal": "General Assembly and 5th Annual Conference of the African Astronomical Society, 160",
+   "pubdate": "2025-03",
+   "year": 2025,
+   "refereed": false,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2025afas.confE.160H/abstract",
+   "doi": null,
+   "arxiv": null
+  },
+  {
+   "bibcode": "2025afas.confE.157P",
+   "title": "TRAPUM search for radio pulsars in the Large Magellanic Cloud with MeerKAT: Discoveries up to now",
+   "authors": [
+    {
+     "name": "Prayag, Venu",
+     "apt": true
+    }
+   ],
+   "author_count": 1,
+   "apt_members": [
+    "Venu Prayag"
+   ],
+   "journal": "General Assembly and 5th Annual Conference of the African Astronomical Society, 157",
+   "pubdate": "2025-03",
+   "year": 2025,
+   "refereed": false,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2025afas.confE.157P/abstract",
+   "doi": null,
+   "arxiv": null
+  },
+  {
+   "bibcode": "2025afas.confE.123V",
+   "title": "The Effect of Intrabinary Shock Geometry on Spider Binary Spectra and Light Curves",
+   "authors": [
+    {
+     "name": "Venter, Christo",
+     "apt": true
+    }
+   ],
+   "author_count": 1,
+   "apt_members": [
+    "Christo Venter"
+   ],
+   "journal": "General Assembly and 5th Annual Conference of the African Astronomical Society, 123",
+   "pubdate": "2025-03",
+   "year": 2025,
+   "refereed": false,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2025afas.confE.123V/abstract",
+   "doi": null,
+   "arxiv": null
+  },
+  {
+   "bibcode": "2025afas.confE..90E",
+   "title": "Pulsar spin-down rate: a driver of glitch activity in pulsars",
+   "authors": [
+    {
+     "name": "Eya, Innocent",
+     "apt": true
+    }
+   ],
+   "author_count": 1,
+   "apt_members": [
+    "Innocent O. Eya"
+   ],
+   "journal": "General Assembly and 5th Annual Conference of the African Astronomical Society, 90",
+   "pubdate": "2025-03",
+   "year": 2025,
+   "refereed": false,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2025afas.confE..90E/abstract",
+   "doi": null,
+   "arxiv": null
+  },
+  {
+   "bibcode": "2025MNRAS.538L..62S",
+   "title": "Mining the time axis with TRON - I. Millisecond pulsars in Omega Centauri, Terzan 5, and 47 Tucanae detected through MeerKAT interferometric imaging",
+   "authors": [
+    {
+     "name": "Smirnov, O. M.",
+     "apt": false
+    },
+    {
+     "name": "Heywood, I.",
+     "apt": false
+    },
+    {
+     "name": "Geyer, M.",
+     "apt": true
+    },
+    {
+     "name": "Myburgh, T.",
+     "apt": false
+    },
+    {
+     "name": "Tasse, C.",
+     "apt": false
+    },
+    {
+     "name": "Kenyon, J. S.",
+     "apt": false
+    },
+    {
+     "name": "Perkins, S. J.",
+     "apt": false
+    },
+    {
+     "name": "Dawson, J.",
+     "apt": false
+    }
+   ],
+   "author_count": 16,
+   "apt_members": [
+    "Marisa Geyer"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 538, L62",
+   "pubdate": "2025-03",
+   "year": 2025,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2025MNRAS.538L..62S/abstract",
+   "doi": "https://doi.org/10.1093/mnrasl/slaf009",
+   "arxiv": "https://arxiv.org/abs/2501.09488"
+  },
+  {
+   "bibcode": "2025MNRAS.537.2462C",
+   "title": "Timing and noise analysis of five millisecond pulsars observed with MeerKAT",
+   "authors": [
+    {
+     "name": "Chisabi, M.",
+     "apt": false
+    },
+    {
+     "name": "Andrianomena, S.",
+     "apt": false
+    },
+    {
+     "name": "Enwelum, U.",
+     "apt": false
+    },
+    {
+     "name": "Gasennelwe, E. G.",
+     "apt": false
+    },
+    {
+     "name": "Idris, A.",
+     "apt": false
+    },
+    {
+     "name": "Idogbe, E. A.",
+     "apt": false
+    },
+    {
+     "name": "Shilunga, S.",
+     "apt": false
+    },
+    {
+     "name": "Geyer, M.",
+     "apt": true
+    }
+   ],
+   "author_count": 15,
+   "apt_members": [
+    "Marisa Geyer"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 537, 2462",
+   "pubdate": "2025-03",
+   "year": 2025,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2025MNRAS.537.2462C/abstract",
+   "doi": "https://doi.org/10.1093/mnras/staf100",
+   "arxiv": "https://arxiv.org/abs/2501.07728"
+  },
+  {
+   "bibcode": "2025MNRAS.536.2169S",
+   "title": "A GTC spectroscopic study of three spider pulsar companions: line-based temperatures, a new face-on redback, and improved mass constraints",
+   "authors": [
+    {
+     "name": "Simpson, Jordan A.",
+     "apt": false
+    },
+    {
+     "name": "Linares, Manuel",
+     "apt": false
+    },
+    {
+     "name": "Casares, Jorge",
+     "apt": false
+    },
+    {
+     "name": "Shahbaz, Tariq",
+     "apt": false
+    },
+    {
+     "name": "Sen, Bidisha",
+     "apt": false
+    },
+    {
+     "name": "Camilo, Fernando",
+     "apt": true
+    }
+   ],
+   "author_count": 6,
+   "apt_members": [
+    "Fernando Camilo"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 536, 2169",
+   "pubdate": "2025-01",
+   "year": 2025,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2025MNRAS.536.2169S/abstract",
+   "doi": "https://doi.org/10.1093/mnras/stae2728",
+   "arxiv": "https://arxiv.org/abs/2408.11099"
+  },
+  {
+   "bibcode": "2025MNRAS.536.1501G",
+   "title": "The MeerKAT Pulsar Timing Array: Maps of the gravitational wave sky with the 4.5-yr data release",
+   "authors": [
+    {
+     "name": "Grunthal, Kathrin",
+     "apt": false
+    },
+    {
+     "name": "Nathan, Rowina S.",
+     "apt": false
+    },
+    {
+     "name": "Thrane, Eric",
+     "apt": false
+    },
+    {
+     "name": "Champion, David J.",
+     "apt": false
+    },
+    {
+     "name": "Miles, Matthew T.",
+     "apt": false
+    },
+    {
+     "name": "Shannon, Ryan M.",
+     "apt": false
+    },
+    {
+     "name": "Kulkarni, Atharva D.",
+     "apt": false
+    },
+    {
+     "name": "Abbate, Federico",
+     "apt": false
+    }
+   ],
+   "author_count": 19,
+   "apt_members": [
+    "Sarah Buchner",
+    "Marisa Geyer",
+    "Jaikhomba Singha"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 536, 1501",
+   "pubdate": "2025-01",
+   "year": 2025,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2025MNRAS.536.1501G/abstract",
+   "doi": "https://doi.org/10.1093/mnras/stae2573",
+   "arxiv": "https://arxiv.org/abs/2412.01214"
+  },
+  {
+   "bibcode": "2025MNRAS.536.1489M",
+   "title": "The MeerKAT Pulsar Timing Array: the first search for gravitational waves with the MeerKAT radio telescope",
+   "authors": [
+    {
+     "name": "Miles, Matthew T.",
+     "apt": false
+    },
+    {
+     "name": "Shannon, Ryan M.",
+     "apt": false
+    },
+    {
+     "name": "Reardon, Daniel J.",
+     "apt": false
+    },
+    {
+     "name": "Bailes, Matthew",
+     "apt": false
+    },
+    {
+     "name": "Champion, David J.",
+     "apt": false
+    },
+    {
+     "name": "Geyer, Marisa",
+     "apt": true
+    },
+    {
+     "name": "Gitika, Pratyasha",
+     "apt": false
+    },
+    {
+     "name": "Grunthal, Kathrin",
+     "apt": false
+    }
+   ],
+   "author_count": 25,
+   "apt_members": [
+    "Marisa Geyer",
+    "Jaikhomba Singha",
+    "Sarah Buchner",
+    "Fernando Camilo"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 536, 1489",
+   "pubdate": "2025-01",
+   "year": 2025,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2025MNRAS.536.1489M/abstract",
+   "doi": "https://doi.org/10.1093/mnras/stae2571",
+   "arxiv": "https://arxiv.org/abs/2412.01153"
+  },
+  {
+   "bibcode": "2025MNRAS.536.1467M",
+   "title": "The MeerKAT Pulsar Timing Array: the 4.5-yr data release and the noise and stochastic signals of the millisecond pulsar population",
+   "authors": [
+    {
+     "name": "Miles, Matthew T.",
+     "apt": false
+    },
+    {
+     "name": "Shannon, Ryan M.",
+     "apt": false
+    },
+    {
+     "name": "Reardon, Daniel J.",
+     "apt": false
+    },
+    {
+     "name": "Bailes, Matthew",
+     "apt": false
+    },
+    {
+     "name": "Champion, David J.",
+     "apt": false
+    },
+    {
+     "name": "Geyer, Marisa",
+     "apt": true
+    },
+    {
+     "name": "Gitika, Pratyasha",
+     "apt": false
+    },
+    {
+     "name": "Grunthal, Kathrin",
+     "apt": false
+    }
+   ],
+   "author_count": 24,
+   "apt_members": [
+    "Marisa Geyer",
+    "Jaikhomba Singha",
+    "Sarah Buchner",
+    "Fernando Camilo"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 536, 1467",
+   "pubdate": "2025-01",
+   "year": 2025,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2025MNRAS.536.1467M/abstract",
+   "doi": "https://doi.org/10.1093/mnras/stae2572",
+   "arxiv": "https://arxiv.org/abs/2412.01148"
+  },
+  {
+   "bibcode": "2025JCAP...01..011C",
+   "title": "Anisotropies of cosmological gravitational wave backgrounds in non-flat spacetime",
+   "authors": [
+    {
+     "name": "Cai, Rong-Gen",
+     "apt": false
+    },
+    {
+     "name": "Wang, Shao-Jiang",
+     "apt": false
+    },
+    {
+     "name": "Yuwen, Zi-Yan",
+     "apt": true
+    },
+    {
+     "name": "Zeng, Xiang-Xi",
+     "apt": false
+    }
+   ],
+   "author_count": 4,
+   "apt_members": [
+    "Zi Yan Yuwen"
+   ],
+   "journal": "Journal of Cosmology and Astroparticle Physics, 2025, 011",
+   "pubdate": "2025-01",
+   "year": 2025,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2025JCAP...01..011C/abstract",
+   "doi": "https://doi.org/10.1088/1475-7516/2025/01/011",
+   "arxiv": "https://arxiv.org/abs/2410.17721"
+  },
+  {
+   "bibcode": "2025ASSP...61..459K",
+   "title": "Novel Understanding of Cosmological Phenomena Using Fast Radio Bursts",
+   "authors": [
+    {
+     "name": "Kalita, Surajit",
+     "apt": true
+    },
+    {
+     "name": "Bhatporia, Shruti",
+     "apt": false
+    },
+    {
+     "name": "Weltman, Amanda",
+     "apt": true
+    }
+   ],
+   "author_count": 3,
+   "apt_members": [
+    "Surajit Kalita",
+    "Amanda Weltman"
+   ],
+   "journal": "The Relativistic Universe: From Classical to Quantum, 61, 459",
+   "pubdate": "2025-00",
+   "year": 2025,
+   "refereed": false,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2025ASSP...61..459K/abstract",
+   "doi": "https://doi.org/10.1007/978-3-031-90186-7_37",
+   "arxiv": null
+  },
+  {
+   "bibcode": "2024PASA...41..102G",
+   "title": "The ORT and the uGMRT pulsar monitoring program: Pulsar timing irregularities &amp; the Gaussian process realisation",
+   "authors": [
+    {
+     "name": "Grover, Himanshu",
+     "apt": false
+    },
+    {
+     "name": "Joshi, Bhal Chandra",
+     "apt": false
+    },
+    {
+     "name": "Singha, Jaikhomba",
+     "apt": true
+    },
+    {
+     "name": "Gügercinoǧlu, Erbil",
+     "apt": false
+    },
+    {
+     "name": "Arumugam, Paramasivan",
+     "apt": false
+    },
+    {
+     "name": "Bandyopadhyay, Debades",
+     "apt": false
+    },
+    {
+     "name": "Chibueze, James O.",
+     "apt": false
+    },
+    {
+     "name": "Desai, Shantanu",
+     "apt": false
+    }
+   ],
+   "author_count": 11,
+   "apt_members": [
+    "Jaikhomba Singha",
+    "Innocent O. Eya"
+   ],
+   "journal": "Publications of the Astronomical Society of Australia, 41, e102",
+   "pubdate": "2024-12",
+   "year": 2024,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024PASA...41..102G/abstract",
+   "doi": "https://doi.org/10.1017/pasa.2024.96",
+   "arxiv": "https://arxiv.org/abs/2405.14351"
+  },
+  {
+   "bibcode": "2024MNRAS.535.2415K",
+   "title": "Spatio-spectral-temporal modelling of two young pulsar wind nebulae",
+   "authors": [
+    {
+     "name": "Kundu, A.",
+     "apt": false
+    },
+    {
+     "name": "Joshi, Jagdish C.",
+     "apt": false
+    },
+    {
+     "name": "Venter, C.",
+     "apt": true
+    },
+    {
+     "name": "Engelbrecht, N. E.",
+     "apt": false
+    },
+    {
+     "name": "Zhang, W.",
+     "apt": false
+    },
+    {
+     "name": "Torres, Diego F.",
+     "apt": false
+    },
+    {
+     "name": "Sushch, I.",
+     "apt": false
+    },
+    {
+     "name": "Tanaka, Shuta J.",
+     "apt": false
+    }
+   ],
+   "author_count": 8,
+   "apt_members": [
+    "Christo Venter"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 535, 2415",
+   "pubdate": "2024-12",
+   "year": 2024,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024MNRAS.535.2415K/abstract",
+   "doi": "https://doi.org/10.1093/mnras/stae2435",
+   "arxiv": "https://arxiv.org/abs/2410.18386"
+  },
+  {
+   "bibcode": "2024ApJ...976L..21H",
+   "title": "A 2.9 hr Periodic Radio Transient with an Optical Counterpart",
+   "authors": [
+    {
+     "name": "Hurley-Walker, N.",
+     "apt": false
+    },
+    {
+     "name": "McSweeney, S. J.",
+     "apt": false
+    },
+    {
+     "name": "Bahramian, A.",
+     "apt": false
+    },
+    {
+     "name": "Rea, N.",
+     "apt": false
+    },
+    {
+     "name": "Horváth, C.",
+     "apt": false
+    },
+    {
+     "name": "Buchner, S.",
+     "apt": true
+    },
+    {
+     "name": "Williams, A.",
+     "apt": false
+    },
+    {
+     "name": "Meyers, B. W.",
+     "apt": false
+    }
+   ],
+   "author_count": 15,
+   "apt_members": [
+    "Sarah Buchner"
+   ],
+   "journal": "The Astrophysical Journal Letters, 976, L21",
+   "pubdate": "2024-12",
+   "year": 2024,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024ApJ...976L..21H/abstract",
+   "doi": "https://doi.org/10.3847/2041-8213/ad890e",
+   "arxiv": "https://arxiv.org/abs/2408.15757"
+  },
+  {
+   "bibcode": "2024arXiv241118149L",
+   "title": "Timing analysis of rotating radio transients discovered with MeerKAT",
+   "authors": [
+    {
+     "name": "Letsele, Thulo",
+     "apt": true
+    },
+    {
+     "name": "Christiaan Bezuidenhout, Mechiel",
+     "apt": false
+    },
+    {
+     "name": "the MeerTRAP collaboration",
+     "apt": false
+    }
+   ],
+   "author_count": 3,
+   "apt_members": [
+    "Thulo Letsele"
+   ],
+   "journal": "",
+   "pubdate": "2024-11",
+   "year": 2024,
+   "refereed": false,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024arXiv241118149L/abstract",
+   "doi": "https://doi.org/10.48550/arXiv.2411.18149",
+   "arxiv": "https://arxiv.org/abs/2411.18149"
+  },
+  {
+   "bibcode": "2024MNRAS.535.1184S",
+   "title": "Improving DM estimates using low-frequency scatter-broadening estimates",
+   "authors": [
+    {
+     "name": "Singha, Jaikhomba",
+     "apt": true
+    },
+    {
+     "name": "Joshi, Bhal Chandra",
+     "apt": false
+    },
+    {
+     "name": "Krishnakumar, M. A.",
+     "apt": false
+    },
+    {
+     "name": "Kareem, Fazal",
+     "apt": false
+    },
+    {
+     "name": "Bathula, Adarsh",
+     "apt": false
+    },
+    {
+     "name": "Dwivedi, Churchil",
+     "apt": false
+    },
+    {
+     "name": "Jacob, Shebin Jose",
+     "apt": false
+    },
+    {
+     "name": "Desai, Shantanu",
+     "apt": false
+    }
+   ],
+   "author_count": 31,
+   "apt_members": [
+    "Jaikhomba Singha",
+    "Prerna Rana"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 535, 1184",
+   "pubdate": "2024-11",
+   "year": 2024,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024MNRAS.535.1184S/abstract",
+   "doi": "https://doi.org/10.1093/mnras/stae2405",
+   "arxiv": "https://arxiv.org/abs/2309.16765"
+  },
+  {
+   "bibcode": "2024MNRAS.534.3936L",
+   "title": "MeerKAT observations of pair-plasma induced birefringence in the double pulsar eclipses",
+   "authors": [
+    {
+     "name": "Lower, M. E.",
+     "apt": false
+    },
+    {
+     "name": "Kramer, M.",
+     "apt": false
+    },
+    {
+     "name": "Johnston, S.",
+     "apt": false
+    },
+    {
+     "name": "Breton, R. P.",
+     "apt": false
+    },
+    {
+     "name": "Wex, N.",
+     "apt": false
+    },
+    {
+     "name": "Bailes, M.",
+     "apt": false
+    },
+    {
+     "name": "Buchner, S.",
+     "apt": true
+    },
+    {
+     "name": "Camilo, F.",
+     "apt": true
+    }
+   ],
+   "author_count": 13,
+   "apt_members": [
+    "Sarah Buchner",
+    "Fernando Camilo"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 534, 3936",
+   "pubdate": "2024-11",
+   "year": 2024,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024MNRAS.534.3936L/abstract",
+   "doi": "https://doi.org/10.1093/mnras/stae2386",
+   "arxiv": "https://arxiv.org/abs/2410.12510"
+  },
+  {
+   "bibcode": "2024MNRAS.534.3377C",
+   "title": "TRAPUM pulsar and transient search in the Sextans A and B galaxies and discovery of background FRB 20210924D",
+   "authors": [
+    {
+     "name": "Carli, E.",
+     "apt": false
+    },
+    {
+     "name": "Levin, L.",
+     "apt": false
+    },
+    {
+     "name": "Stappers, B. W.",
+     "apt": false
+    },
+    {
+     "name": "Barr, E. D.",
+     "apt": false
+    },
+    {
+     "name": "Breton, R. P.",
+     "apt": false
+    },
+    {
+     "name": "Buchner, S.",
+     "apt": true
+    },
+    {
+     "name": "Burgay, M.",
+     "apt": false
+    },
+    {
+     "name": "Kramer, M.",
+     "apt": false
+    }
+   ],
+   "author_count": 13,
+   "apt_members": [
+    "Sarah Buchner"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 534, 3377",
+   "pubdate": "2024-11",
+   "year": 2024,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024MNRAS.534.3377C/abstract",
+   "doi": "https://doi.org/10.1093/mnras/stae2308",
+   "arxiv": "https://arxiv.org/abs/2410.04658"
+  },
+  {
+   "bibcode": "2024ApJ...975...34F",
+   "title": "An Image-based Search for Pulsar Candidates in the MeerKAT Bulge Survey",
+   "authors": [
+    {
+     "name": "Frail, Dale A.",
+     "apt": false
+    },
+    {
+     "name": "Polisensky, Emil",
+     "apt": false
+    },
+    {
+     "name": "Hyman, Scott D.",
+     "apt": false
+    },
+    {
+     "name": "Cotton, William D.",
+     "apt": false
+    },
+    {
+     "name": "Kassim, Namir E.",
+     "apt": false
+    },
+    {
+     "name": "Silverstein, Michele L.",
+     "apt": false
+    },
+    {
+     "name": "Sengar, Rahul",
+     "apt": false
+    },
+    {
+     "name": "Kaplan, David L.",
+     "apt": false
+    }
+   ],
+   "author_count": 16,
+   "apt_members": [
+    "Marisa Geyer",
+    "Sarah Buchner",
+    "Fernando Camilo"
+   ],
+   "journal": "The Astrophysical Journal, 975, 34",
+   "pubdate": "2024-11",
+   "year": 2024,
+   "refereed": true,
+   "section": "collaboration",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024ApJ...975...34F/abstract",
+   "doi": "https://doi.org/10.3847/1538-4357/ad74fd",
+   "arxiv": "https://arxiv.org/abs/2407.01773"
+  },
+  {
+   "bibcode": "2024A&A...691A.315B",
+   "title": "Radio and gamma-ray timing of TRAPUM L-band Fermi pulsar survey discoveries",
+   "authors": [
+    {
+     "name": "Burgay, M.",
+     "apt": false
+    },
+    {
+     "name": "Nieder, L.",
+     "apt": false
+    },
+    {
+     "name": "Clark, C. J.",
+     "apt": false
+    },
+    {
+     "name": "Freire, P. C. C.",
+     "apt": false
+    },
+    {
+     "name": "Buchner, S.",
+     "apt": true
+    },
+    {
+     "name": "Thongmeearkom, T.",
+     "apt": false
+    },
+    {
+     "name": "Turner, J. D.",
+     "apt": false
+    },
+    {
+     "name": "Carli, E.",
+     "apt": false
+    }
+   ],
+   "author_count": 21,
+   "apt_members": [
+    "Sarah Buchner"
+   ],
+   "journal": "Astronomy and Astrophysics, 691, A315",
+   "pubdate": "2024-11",
+   "year": 2024,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024A&A...691A.315B/abstract",
+   "doi": "https://doi.org/10.1051/0004-6361/202451530",
+   "arxiv": "https://arxiv.org/abs/2411.14895"
+  },
+  {
+   "bibcode": "2024A&A...691A..22G",
+   "title": "Triple trouble with PSR J1618‑3921: Mass measurements and orbital dynamics of an eccentric millisecond pulsar",
+   "authors": [
+    {
+     "name": "Grunthal, K.",
+     "apt": false
+    },
+    {
+     "name": "Venkatraman Krishnan, V.",
+     "apt": false
+    },
+    {
+     "name": "Freire, P. C. C.",
+     "apt": false
+    },
+    {
+     "name": "Kramer, M.",
+     "apt": false
+    },
+    {
+     "name": "Bailes, M.",
+     "apt": false
+    },
+    {
+     "name": "Buchner, S.",
+     "apt": true
+    },
+    {
+     "name": "Burgay, M.",
+     "apt": false
+    },
+    {
+     "name": "Cameron, A. D.",
+     "apt": false
+    }
+   ],
+   "author_count": 14,
+   "apt_members": [
+    "Sarah Buchner"
+   ],
+   "journal": "Astronomy and Astrophysics, 691, A22",
+   "pubdate": "2024-11",
+   "year": 2024,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024A&A...691A..22G/abstract",
+   "doi": "https://doi.org/10.1051/0004-6361/202347482",
+   "arxiv": "https://arxiv.org/abs/2409.03615"
+  },
+  {
+   "bibcode": "2024MNRAS.533.4268H",
+   "title": "Searching for pulsars, magnetars, and fast radio bursts in the sculptor galaxy using MeerKAT",
+   "authors": [
+    {
+     "name": "Hurter, H.",
+     "apt": false
+    },
+    {
+     "name": "Venter, C.",
+     "apt": true
+    },
+    {
+     "name": "Levin, L.",
+     "apt": false
+    },
+    {
+     "name": "Stappers, B. W.",
+     "apt": false
+    },
+    {
+     "name": "Barr, E. D.",
+     "apt": false
+    },
+    {
+     "name": "Breton, R. P.",
+     "apt": false
+    },
+    {
+     "name": "Buchner, S.",
+     "apt": true
+    },
+    {
+     "name": "Carli, E.",
+     "apt": false
+    }
+   ],
+   "author_count": 13,
+   "apt_members": [
+    "Christo Venter",
+    "Sarah Buchner",
+    "Venu Prayag"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 533, 4268",
+   "pubdate": "2024-10",
+   "year": 2024,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024MNRAS.533.4268H/abstract",
+   "doi": "https://doi.org/10.1093/mnras/stae1880",
+   "arxiv": "https://arxiv.org/abs/2408.01217"
+  },
+  {
+   "bibcode": "2024MNRAS.533.3957C",
+   "title": "The TRAPUM Small Magellanic Cloud pulsar survey with MeerKAT - II. Nine new radio timing solutions and glitches from young pulsars",
+   "authors": [
+    {
+     "name": "Carli, E.",
+     "apt": false
+    },
+    {
+     "name": "Antonopoulou, D.",
+     "apt": false
+    },
+    {
+     "name": "Burgay, M.",
+     "apt": false
+    },
+    {
+     "name": "Keith, M. J.",
+     "apt": false
+    },
+    {
+     "name": "Levin, L.",
+     "apt": false
+    },
+    {
+     "name": "Liu, Y.",
+     "apt": false
+    },
+    {
+     "name": "Stappers, B. W.",
+     "apt": false
+    },
+    {
+     "name": "Turner, J. D.",
+     "apt": false
+    }
+   ],
+   "author_count": 20,
+   "apt_members": [
+    "Sarah Buchner",
+    "Christo Venter"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 533, 3957",
+   "pubdate": "2024-10",
+   "year": 2024,
+   "refereed": true,
+   "section": "collaboration",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024MNRAS.533.3957C/abstract",
+   "doi": "https://doi.org/10.1093/mnras/stae1897",
+   "arxiv": "https://arxiv.org/abs/2408.01965"
+  },
+  {
+   "bibcode": "2024arXiv240920045Y",
+   "title": "Bubble wall velocity from number density current in (non)equilibrium",
+   "authors": [
+    {
+     "name": "Yuwen, Zi-Yan",
+     "apt": true
+    },
+    {
+     "name": "Wang, Jun-Chen",
+     "apt": false
+    },
+    {
+     "name": "Wang, Shao-Jiang",
+     "apt": false
+    }
+   ],
+   "author_count": 3,
+   "apt_members": [
+    "Zi Yan Yuwen"
+   ],
+   "journal": "",
+   "pubdate": "2024-09",
+   "year": 2024,
+   "refereed": false,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024arXiv240920045Y/abstract",
+   "doi": "https://doi.org/10.48550/arXiv.2409.20045",
+   "arxiv": "https://arxiv.org/abs/2409.20045"
+  },
+  {
+   "bibcode": "2024arXiv240915526K",
+   "title": "Novel understanding of Cosmological Phenomena using Fast Radio Bursts",
+   "authors": [
+    {
+     "name": "Kalita, Surajit",
+     "apt": true
+    },
+    {
+     "name": "Bhatporia, Shruti",
+     "apt": false
+    },
+    {
+     "name": "Weltman, Amanda",
+     "apt": true
+    }
+   ],
+   "author_count": 3,
+   "apt_members": [
+    "Surajit Kalita",
+    "Amanda Weltman"
+   ],
+   "journal": "",
+   "pubdate": "2024-09",
+   "year": 2024,
+   "refereed": false,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024arXiv240915526K/abstract",
+   "doi": "https://doi.org/10.48550/arXiv.2409.15526",
+   "arxiv": "https://arxiv.org/abs/2409.15526"
+  },
+  {
+   "bibcode": "2024NatAs...8.1159C",
+   "title": "An emission-state-switching radio transient with a 54-minute period",
+   "authors": [
+    {
+     "name": "Caleb, M.",
+     "apt": false
+    },
+    {
+     "name": "Lenc, E.",
+     "apt": false
+    },
+    {
+     "name": "Kaplan, D. L.",
+     "apt": false
+    },
+    {
+     "name": "Murphy, T.",
+     "apt": false
+    },
+    {
+     "name": "Men, Y. P.",
+     "apt": false
+    },
+    {
+     "name": "Shannon, R. M.",
+     "apt": false
+    },
+    {
+     "name": "Ferrario, L.",
+     "apt": false
+    },
+    {
+     "name": "Rajwade, K. M.",
+     "apt": false
+    }
+   ],
+   "author_count": 22,
+   "apt_members": [
+    "Sarah Buchner"
+   ],
+   "journal": "Nature Astronomy, 8, 1159",
+   "pubdate": "2024-09",
+   "year": 2024,
+   "refereed": true,
+   "section": "collaboration",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024NatAs...8.1159C/abstract",
+   "doi": "https://doi.org/10.1038/s41550-024-02277-w",
+   "arxiv": "https://arxiv.org/abs/2407.12266"
+  },
+  {
+   "bibcode": "2024MNRAS.533L..57K",
+   "title": "Constraining fundamental constants with fast radio bursts: unveiling the role of energy scale",
+   "authors": [
+    {
+     "name": "Kalita, Surajit",
+     "apt": true
+    }
+   ],
+   "author_count": 1,
+   "apt_members": [
+    "Surajit Kalita"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 533, L57",
+   "pubdate": "2024-09",
+   "year": 2024,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024MNRAS.533L..57K/abstract",
+   "doi": "https://doi.org/10.1093/mnrasl/slae062",
+   "arxiv": "https://arxiv.org/abs/2407.01736"
+  },
+  {
+   "bibcode": "2024MNRAS.533.2570P",
+   "title": "The TRAPUM Large Magellanic Cloud pulsar survey with MeerKAT - I. Survey set-up and first seven pulsar discoveries",
+   "authors": [
+    {
+     "name": "Prayag, V.",
+     "apt": true
+    },
+    {
+     "name": "Levin, L.",
+     "apt": false
+    },
+    {
+     "name": "Geyer, M.",
+     "apt": true
+    },
+    {
+     "name": "Stappers, B. W.",
+     "apt": false
+    },
+    {
+     "name": "Carli, E.",
+     "apt": false
+    },
+    {
+     "name": "Barr, E. D.",
+     "apt": false
+    },
+    {
+     "name": "Breton, R. P.",
+     "apt": false
+    },
+    {
+     "name": "Buchner, S.",
+     "apt": true
+    }
+   ],
+   "author_count": 18,
+   "apt_members": [
+    "Venu Prayag",
+    "Marisa Geyer",
+    "Sarah Buchner",
+    "Christo Venter"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 533, 2570",
+   "pubdate": "2024-09",
+   "year": 2024,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024MNRAS.533.2570P/abstract",
+   "doi": "https://doi.org/10.1093/mnras/stae1917",
+   "arxiv": "https://arxiv.org/abs/2408.04899"
+  },
+  {
+   "bibcode": "2024ApJ...972..198C",
+   "title": "Timing of Millisecond Pulsars in NGC 6752. III. On the Presence of Nonluminous Matter in the Cluster's Core",
+   "authors": [
+    {
+     "name": "Corongiu, A.",
+     "apt": false
+    },
+    {
+     "name": "Ridolfi, A.",
+     "apt": false
+    },
+    {
+     "name": "Abbate, F.",
+     "apt": false
+    },
+    {
+     "name": "Bailes, M.",
+     "apt": false
+    },
+    {
+     "name": "Possenti, A.",
+     "apt": false
+    },
+    {
+     "name": "Geyer, M.",
+     "apt": true
+    },
+    {
+     "name": "Manchester, R. N.",
+     "apt": false
+    },
+    {
+     "name": "Kramer, M.",
+     "apt": false
+    }
+   ],
+   "author_count": 12,
+   "apt_members": [
+    "Marisa Geyer",
+    "Sarah Buchner",
+    "Fernando Camilo"
+   ],
+   "journal": "The Astrophysical Journal, 972, 198",
+   "pubdate": "2024-09",
+   "year": 2024,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024ApJ...972..198C/abstract",
+   "doi": "https://doi.org/10.3847/1538-4357/ad5e74",
+   "arxiv": "https://arxiv.org/abs/2407.03271"
+  },
+  {
+   "bibcode": "2024A&A...689A.296J",
+   "title": "Timing and scintillation studies of PSR J1439−5501",
+   "authors": [
+    {
+     "name": "Jang, J.",
+     "apt": false
+    },
+    {
+     "name": "Main, R.",
+     "apt": false
+    },
+    {
+     "name": "Venkatraman Krishnan, V.",
+     "apt": false
+    },
+    {
+     "name": "Bailes, M.",
+     "apt": false
+    },
+    {
+     "name": "Cameron, A.",
+     "apt": false
+    },
+    {
+     "name": "Champion, D. J.",
+     "apt": false
+    },
+    {
+     "name": "Freire, P. C. C.",
+     "apt": false
+    },
+    {
+     "name": "Parthasarathy, A.",
+     "apt": false
+    }
+   ],
+   "author_count": 10,
+   "apt_members": [
+    "Sarah Buchner"
+   ],
+   "journal": "Astronomy and Astrophysics, 689, A296",
+   "pubdate": "2024-09",
+   "year": 2024,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024A&A...689A.296J/abstract",
+   "doi": "https://doi.org/10.1051/0004-6361/202347505",
+   "arxiv": null
+  },
+  {
+   "bibcode": "2024MNRAS.532.4408D",
+   "title": "Towards modelling AR Sco: generalized particle dynamics and strong radiation-reaction regimes",
+   "authors": [
+    {
+     "name": "Du Plessis, L.",
+     "apt": false
+    },
+    {
+     "name": "Venter, C.",
+     "apt": true
+    },
+    {
+     "name": "Harding, A. K.",
+     "apt": false
+    },
+    {
+     "name": "Wadiasingh, Z.",
+     "apt": false
+    },
+    {
+     "name": "Kalapotharakos, C.",
+     "apt": false
+    },
+    {
+     "name": "Els, P.",
+     "apt": false
+    }
+   ],
+   "author_count": 6,
+   "apt_members": [
+    "Christo Venter"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 532, 4408",
+   "pubdate": "2024-08",
+   "year": 2024,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024MNRAS.532.4408D/abstract",
+   "doi": "https://doi.org/10.1093/mnras/stae1791",
+   "arxiv": "https://arxiv.org/abs/2407.16505"
+  },
+  {
+   "bibcode": "2024MNRAS.532.4089A",
+   "title": "Study of consecutive eclipses of pulsar J0024-7204O",
+   "authors": [
+    {
+     "name": "Abbate, F.",
+     "apt": false
+    },
+    {
+     "name": "Possenti, A.",
+     "apt": false
+    },
+    {
+     "name": "Ridolfi, A.",
+     "apt": false
+    },
+    {
+     "name": "Buchner, S.",
+     "apt": true
+    },
+    {
+     "name": "Geyer, M.",
+     "apt": true
+    },
+    {
+     "name": "Kramer, M.",
+     "apt": false
+    },
+    {
+     "name": "Zhang, L.",
+     "apt": false
+    },
+    {
+     "name": "Corongiu, A.",
+     "apt": false
+    }
+   ],
+   "author_count": 10,
+   "apt_members": [
+    "Sarah Buchner",
+    "Marisa Geyer",
+    "Fernando Camilo"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 532, 4089",
+   "pubdate": "2024-08",
+   "year": 2024,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024MNRAS.532.4089A/abstract",
+   "doi": "https://doi.org/10.1093/mnras/stae1774",
+   "arxiv": "https://arxiv.org/abs/2407.15563"
+  },
+  {
+   "bibcode": "2024ApJ...971L..13D",
+   "title": "VLBA Astrometry of the Fastest-spinning Magnetar Swift J1818.0−1607: A Large Trigonometric Distance and a Small Transverse Velocity",
+   "authors": [
+    {
+     "name": "Ding, Hao",
+     "apt": false
+    },
+    {
+     "name": "Lower, Marcus E.",
+     "apt": false
+    },
+    {
+     "name": "Deller, Adam T.",
+     "apt": false
+    },
+    {
+     "name": "Shannon, Ryan M.",
+     "apt": false
+    },
+    {
+     "name": "Camilo, Fernando",
+     "apt": true
+    },
+    {
+     "name": "Sarkissian, John",
+     "apt": false
+    }
+   ],
+   "author_count": 6,
+   "apt_members": [
+    "Fernando Camilo"
+   ],
+   "journal": "The Astrophysical Journal Letters, 971, L13",
+   "pubdate": "2024-08",
+   "year": 2024,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024ApJ...971L..13D/abstract",
+   "doi": "https://doi.org/10.3847/2041-8213/ad5550",
+   "arxiv": "https://arxiv.org/abs/2406.04674"
+  },
+  {
+   "bibcode": "2024PhRvD.110a6031W",
+   "title": "General backreaction force of cosmological bubble expansion",
+   "authors": [
+    {
+     "name": "Wang, Jun-Chen",
+     "apt": false
+    },
+    {
+     "name": "Yuwen, Zi-Yan",
+     "apt": true
+    },
+    {
+     "name": "Hao, Yu-Shi",
+     "apt": false
+    },
+    {
+     "name": "Wang, Shao-Jiang",
+     "apt": false
+    }
+   ],
+   "author_count": 4,
+   "apt_members": [
+    "Zi Yan Yuwen"
+   ],
+   "journal": "Physical Review D, 110, 016031",
+   "pubdate": "2024-07",
+   "year": 2024,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024PhRvD.110a6031W/abstract",
+   "doi": "https://doi.org/10.1103/PhysRevD.110.016031",
+   "arxiv": "https://arxiv.org/abs/2310.07691"
+  },
+  {
+   "bibcode": "2024MNRAS.531.3579T",
+   "title": "TRAPUM search for pulsars in supernova remnants and pulsar wind nebulae - I. Survey description and initial discoveries",
+   "authors": [
+    {
+     "name": "Turner, J. D.",
+     "apt": false
+    },
+    {
+     "name": "Stappers, B. W.",
+     "apt": false
+    },
+    {
+     "name": "Carli, E.",
+     "apt": false
+    },
+    {
+     "name": "Barr, E. D.",
+     "apt": false
+    },
+    {
+     "name": "Becker, W.",
+     "apt": false
+    },
+    {
+     "name": "Behrend, J.",
+     "apt": false
+    },
+    {
+     "name": "Breton, R. P.",
+     "apt": false
+    },
+    {
+     "name": "Buchner, S.",
+     "apt": true
+    }
+   ],
+   "author_count": 21,
+   "apt_members": [
+    "Sarah Buchner"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 531, 3579",
+   "pubdate": "2024-07",
+   "year": 2024,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024MNRAS.531.3579T/abstract",
+   "doi": "https://doi.org/10.1093/mnras/stae1300",
+   "arxiv": "https://arxiv.org/abs/2405.11899"
+  },
+  {
+   "bibcode": "2024A&A...687A.219H",
+   "title": "H.E.S.S. observations of the 2021 periastron passage of PSR B1259-63/LS 2883",
+   "authors": [
+    {
+     "name": "H. E. S. S. Collaboration",
+     "apt": false
+    },
+    {
+     "name": "Aharonian, F.",
+     "apt": false
+    },
+    {
+     "name": "Ait Benkhali, F.",
+     "apt": false
+    },
+    {
+     "name": "Aschersleben, J.",
+     "apt": false
+    },
+    {
+     "name": "Ashkar, H.",
+     "apt": false
+    },
+    {
+     "name": "Backes, M.",
+     "apt": false
+    },
+    {
+     "name": "Barbosa Martins, V.",
+     "apt": false
+    },
+    {
+     "name": "Batzofin, R.",
+     "apt": false
+    }
+   ],
+   "author_count": 144,
+   "apt_members": [
+    "Christo Venter"
+   ],
+   "journal": "Astronomy and Astrophysics, 687, A219",
+   "pubdate": "2024-07",
+   "year": 2024,
+   "refereed": true,
+   "section": "collaboration",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024A&A...687A.219H/abstract",
+   "doi": "https://doi.org/10.1051/0004-6361/202449612",
+   "arxiv": "https://arxiv.org/abs/2406.18167"
+  },
+  {
+   "bibcode": "2024RAA....24f5028E",
+   "title": "Pulsar Glitch Activities: The Spin Parameters Approach",
+   "authors": [
+    {
+     "name": "Eya, Innocent Okwudili",
+     "apt": true
+    },
+    {
+     "name": "Iyida, Evaristus Uzochukwu",
+     "apt": false
+    }
+   ],
+   "author_count": 2,
+   "apt_members": [
+    "Innocent O. Eya"
+   ],
+   "journal": "Research in Astronomy and Astrophysics, 24, 065028",
+   "pubdate": "2024-06",
+   "year": 2024,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024RAA....24f5028E/abstract",
+   "doi": "https://doi.org/10.1088/1674-4527/ad4104",
+   "arxiv": "https://arxiv.org/abs/2404.12528"
+  },
+  {
+   "bibcode": "2024MNRAS.531.2835C",
+   "title": "The TRAPUM Small Magellanic Cloud pulsar survey with MeerKAT - I. Discovery of seven new pulsars and two Pulsar Wind Nebula associations",
+   "authors": [
+    {
+     "name": "Carli, E.",
+     "apt": false
+    },
+    {
+     "name": "Levin, L.",
+     "apt": false
+    },
+    {
+     "name": "Stappers, B. W.",
+     "apt": false
+    },
+    {
+     "name": "Barr, E. D.",
+     "apt": false
+    },
+    {
+     "name": "Breton, R. P.",
+     "apt": false
+    },
+    {
+     "name": "Buchner, S.",
+     "apt": true
+    },
+    {
+     "name": "Burgay, M.",
+     "apt": false
+    },
+    {
+     "name": "Geyer, M.",
+     "apt": true
+    }
+   ],
+   "author_count": 20,
+   "apt_members": [
+    "Sarah Buchner",
+    "Marisa Geyer"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 531, 2835",
+   "pubdate": "2024-06",
+   "year": 2024,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024MNRAS.531.2835C/abstract",
+   "doi": "https://doi.org/10.1093/mnras/stae1310",
+   "arxiv": "https://arxiv.org/abs/2405.12029"
+  },
+  {
+   "bibcode": "2024MNRAS.531..649G",
+   "title": "The SARAO MeerKAT 1.3 GHz Galactic Plane Survey",
+   "authors": [
+    {
+     "name": "Goedhart, S.",
+     "apt": false
+    },
+    {
+     "name": "Cotton, W. D.",
+     "apt": false
+    },
+    {
+     "name": "Camilo, F.",
+     "apt": true
+    },
+    {
+     "name": "Thompson, M. A.",
+     "apt": false
+    },
+    {
+     "name": "Umana, G.",
+     "apt": false
+    },
+    {
+     "name": "Bietenholz, M.",
+     "apt": false
+    },
+    {
+     "name": "Woudt, P. A.",
+     "apt": false
+    },
+    {
+     "name": "Anderson, L. D.",
+     "apt": false
+    }
+   ],
+   "author_count": 130,
+   "apt_members": [
+    "Fernando Camilo",
+    "Sarah Buchner",
+    "Marisa Geyer"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 531, 649",
+   "pubdate": "2024-06",
+   "year": 2024,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024MNRAS.531..649G/abstract",
+   "doi": "https://doi.org/10.1093/mnras/stae1166",
+   "arxiv": "https://arxiv.org/abs/2312.07275"
+  },
+  {
+   "bibcode": "2024MNRAS.530.4676T",
+   "title": "A targeted radio pulsar survey of redback candidates with MeerKAT",
+   "authors": [
+    {
+     "name": "Thongmeearkom, T.",
+     "apt": false
+    },
+    {
+     "name": "Clark, C. J.",
+     "apt": false
+    },
+    {
+     "name": "Breton, R. P.",
+     "apt": false
+    },
+    {
+     "name": "Burgay, M.",
+     "apt": false
+    },
+    {
+     "name": "Nieder, L.",
+     "apt": false
+    },
+    {
+     "name": "Freire, P. C. C.",
+     "apt": false
+    },
+    {
+     "name": "Barr, E. D.",
+     "apt": false
+    },
+    {
+     "name": "Stappers, B. W.",
+     "apt": false
+    }
+   ],
+   "author_count": 21,
+   "apt_members": [
+    "Sarah Buchner"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 530, 4676",
+   "pubdate": "2024-06",
+   "year": 2024,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024MNRAS.530.4676T/abstract",
+   "doi": "https://doi.org/10.1093/mnras/stae787",
+   "arxiv": "https://arxiv.org/abs/2403.09553"
+  },
+  {
+   "bibcode": "2024A&A...686A.166P",
+   "title": "Discovery and timing of ten new millisecond pulsars in the globular cluster Terzan 5",
+   "authors": [
+    {
+     "name": "Padmanabh, P. V.",
+     "apt": false
+    },
+    {
+     "name": "Ransom, S. M.",
+     "apt": false
+    },
+    {
+     "name": "Freire, P. C. C.",
+     "apt": false
+    },
+    {
+     "name": "Ridolfi, A.",
+     "apt": false
+    },
+    {
+     "name": "Taylor, J. D.",
+     "apt": false
+    },
+    {
+     "name": "Choza, C.",
+     "apt": false
+    },
+    {
+     "name": "Clark, C. J.",
+     "apt": false
+    },
+    {
+     "name": "Abbate, F.",
+     "apt": false
+    }
+   ],
+   "author_count": 26,
+   "apt_members": [
+    "Sarah Buchner",
+    "Marisa Geyer"
+   ],
+   "journal": "Astronomy and Astrophysics, 686, A166",
+   "pubdate": "2024-06",
+   "year": 2024,
+   "refereed": true,
+   "section": "collaboration",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024A&A...686A.166P/abstract",
+   "doi": "https://doi.org/10.1051/0004-6361/202449303",
+   "arxiv": "https://arxiv.org/abs/2403.17799"
+  },
+  {
+   "bibcode": "2024A&A...686A.149H",
+   "title": "Unveiling extended gamma-ray emission around HESS J1813-178",
+   "authors": [
+    {
+     "name": "H. E. S. S. Collaboration",
+     "apt": false
+    },
+    {
+     "name": "Aharonian, F.",
+     "apt": false
+    },
+    {
+     "name": "Ait Benkhali, F.",
+     "apt": false
+    },
+    {
+     "name": "Aschersleben, J.",
+     "apt": false
+    },
+    {
+     "name": "Ashkar, H.",
+     "apt": false
+    },
+    {
+     "name": "Backes, M.",
+     "apt": false
+    },
+    {
+     "name": "Baktash, A.",
+     "apt": false
+    },
+    {
+     "name": "Barbosa Martins, V.",
+     "apt": false
+    }
+   ],
+   "author_count": 152,
+   "apt_members": [
+    "Christo Venter"
+   ],
+   "journal": "Astronomy and Astrophysics, 686, A149",
+   "pubdate": "2024-06",
+   "year": 2024,
+   "refereed": true,
+   "section": "collaboration",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024A&A...686A.149H/abstract",
+   "doi": "https://doi.org/10.1051/0004-6361/202348374",
+   "arxiv": "https://arxiv.org/abs/2403.16802"
+  },
+  {
+   "bibcode": "2024PASA...41...36K",
+   "title": "Low-frequency pulse-jitter measurement with the uGMRT I: PSR J0437-4715",
+   "authors": [
+    {
+     "name": "Kikunaga, Tomonosuke",
+     "apt": false
+    },
+    {
+     "name": "Hisano, Shinnosuke",
+     "apt": false
+    },
+    {
+     "name": "Batra, Neelam Dhanda",
+     "apt": false
+    },
+    {
+     "name": "Desai, Shantanu",
+     "apt": false
+    },
+    {
+     "name": "Joshi, Bhal Chandra",
+     "apt": false
+    },
+    {
+     "name": "Bagchi, Manjari",
+     "apt": false
+    },
+    {
+     "name": "Prabu, T.",
+     "apt": false
+    },
+    {
+     "name": "Takahashi, Keitaro",
+     "apt": false
+    }
+   ],
+   "author_count": 25,
+   "apt_members": [
+    "Prerna Rana",
+    "Jaikhomba Singha"
+   ],
+   "journal": "Publications of the Astronomical Society of Australia, 41, e036",
+   "pubdate": "2024-05",
+   "year": 2024,
+   "refereed": true,
+   "section": "collaboration",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024PASA...41...36K/abstract",
+   "doi": "https://doi.org/10.1017/pasa.2024.30",
+   "arxiv": "https://arxiv.org/abs/2312.01875"
+  },
+  {
+   "bibcode": "2024NatAs...8..606L",
+   "title": "Linear to circular conversion in the polarized radio emission of a magnetar",
+   "authors": [
+    {
+     "name": "Lower, Marcus E.",
+     "apt": false
+    },
+    {
+     "name": "Johnston, Simon",
+     "apt": false
+    },
+    {
+     "name": "Lyutikov, Maxim",
+     "apt": false
+    },
+    {
+     "name": "Melrose, Donald B.",
+     "apt": false
+    },
+    {
+     "name": "Shannon, Ryan M.",
+     "apt": false
+    },
+    {
+     "name": "Weltevrede, Patrick",
+     "apt": false
+    },
+    {
+     "name": "Caleb, Manisha",
+     "apt": false
+    },
+    {
+     "name": "Camilo, Fernando",
+     "apt": true
+    }
+   ],
+   "author_count": 16,
+   "apt_members": [
+    "Fernando Camilo"
+   ],
+   "journal": "Nature Astronomy, 8, 606",
+   "pubdate": "2024-05",
+   "year": 2024,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024NatAs...8..606L/abstract",
+   "doi": "https://doi.org/10.1038/s41550-024-02225-8",
+   "arxiv": "https://arxiv.org/abs/2311.04195"
+  },
+  {
+   "bibcode": "2024MNRAS.530.1581K",
+   "title": "The Thousand-Pulsar-Array programme on MeerKAT ─ XIII. Timing, flux density, rotation measure, and dispersion measure time series of 597 pulsars",
+   "authors": [
+    {
+     "name": "Keith, M. J.",
+     "apt": false
+    },
+    {
+     "name": "Johnston, S.",
+     "apt": false
+    },
+    {
+     "name": "Karastergiou, A.",
+     "apt": false
+    },
+    {
+     "name": "Weltevrede, P.",
+     "apt": false
+    },
+    {
+     "name": "Lower, M. E.",
+     "apt": false
+    },
+    {
+     "name": "Basu, A.",
+     "apt": false
+    },
+    {
+     "name": "Posselt, B.",
+     "apt": false
+    },
+    {
+     "name": "Oswald, L. S.",
+     "apt": false
+    }
+   ],
+   "author_count": 12,
+   "apt_members": [
+    "Sarah Buchner"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 530, 1581",
+   "pubdate": "2024-05",
+   "year": 2024,
+   "refereed": true,
+   "section": "collaboration",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024MNRAS.530.1581K/abstract",
+   "doi": "https://doi.org/10.1093/mnras/stae937",
+   "arxiv": "https://arxiv.org/abs/2404.02051"
+  },
+  {
+   "bibcode": "2024MNRAS.530.1436V",
+   "title": "Discoveries and timing of pulsars in M62",
+   "authors": [
+    {
+     "name": "Vleeschower, L.",
+     "apt": false
+    },
+    {
+     "name": "Corongiu, A.",
+     "apt": false
+    },
+    {
+     "name": "Stappers, B. W.",
+     "apt": false
+    },
+    {
+     "name": "Freire, P. C. C.",
+     "apt": false
+    },
+    {
+     "name": "Ridolfi, A.",
+     "apt": false
+    },
+    {
+     "name": "Abbate, F.",
+     "apt": false
+    },
+    {
+     "name": "Ransom, S. M.",
+     "apt": false
+    },
+    {
+     "name": "Possenti, A.",
+     "apt": false
+    }
+   ],
+   "author_count": 17,
+   "apt_members": [
+    "Sarah Buchner"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 530, 1436",
+   "pubdate": "2024-05",
+   "year": 2024,
+   "refereed": true,
+   "section": "collaboration",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024MNRAS.530.1436V/abstract",
+   "doi": "https://doi.org/10.1093/mnras/stae816",
+   "arxiv": "https://arxiv.org/abs/2403.12137"
+  },
+  {
+   "bibcode": "2024MNRAS.530..287S",
+   "title": "MeerKAT Pulsar Timing Array parallaxes and proper motions",
+   "authors": [
+    {
+     "name": "Shamohammadi, M.",
+     "apt": false
+    },
+    {
+     "name": "Bailes, M.",
+     "apt": false
+    },
+    {
+     "name": "Flynn, C.",
+     "apt": false
+    },
+    {
+     "name": "Reardon, D. J.",
+     "apt": false
+    },
+    {
+     "name": "Shannon, R. M.",
+     "apt": false
+    },
+    {
+     "name": "Buchner, S.",
+     "apt": true
+    },
+    {
+     "name": "Cameron, A. D.",
+     "apt": false
+    },
+    {
+     "name": "Camilo, F.",
+     "apt": true
+    }
+   ],
+   "author_count": 13,
+   "apt_members": [
+    "Sarah Buchner",
+    "Fernando Camilo",
+    "Marisa Geyer"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 530, 287",
+   "pubdate": "2024-05",
+   "year": 2024,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024MNRAS.530..287S/abstract",
+   "doi": "https://doi.org/10.1093/mnras/stae016",
+   "arxiv": "https://arxiv.org/abs/2401.06963"
+  },
+  {
+   "bibcode": "2024ApJ...966..161B",
+   "title": "A 350 MHz Green Bank Telescope Survey of Unassociated Fermi LAT Sources: Discovery and Timing of 10 Millisecond Pulsars",
+   "authors": [
+    {
+     "name": "Bangale, P.",
+     "apt": false
+    },
+    {
+     "name": "Bhattacharyya, B.",
+     "apt": false
+    },
+    {
+     "name": "Camilo, F.",
+     "apt": true
+    },
+    {
+     "name": "Clark, C. J.",
+     "apt": false
+    },
+    {
+     "name": "Cognard, I.",
+     "apt": false
+    },
+    {
+     "name": "DeCesar, M. E.",
+     "apt": false
+    },
+    {
+     "name": "Ferrara, E. C.",
+     "apt": false
+    },
+    {
+     "name": "Gentile, P.",
+     "apt": false
+    }
+   ],
+   "author_count": 21,
+   "apt_members": [
+    "Fernando Camilo"
+   ],
+   "journal": "The Astrophysical Journal, 966, 161",
+   "pubdate": "2024-05",
+   "year": 2024,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024ApJ...966..161B/abstract",
+   "doi": "https://doi.org/10.3847/1538-4357/ad2994",
+   "arxiv": "https://arxiv.org/abs/2402.09366"
+  },
+  {
+   "bibcode": "2024ApJ...966..105A",
+   "title": "Comparing Recent Pulsar Timing Array Results on the Nanohertz Stochastic Gravitational-wave Background",
+   "authors": [
+    {
+     "name": "Agazie, G.",
+     "apt": false
+    },
+    {
+     "name": "Antoniadis, J.",
+     "apt": false
+    },
+    {
+     "name": "Anumarlapudi, A.",
+     "apt": false
+    },
+    {
+     "name": "Archibald, A. M.",
+     "apt": false
+    },
+    {
+     "name": "Arumugam, P.",
+     "apt": false
+    },
+    {
+     "name": "Arumugam, S.",
+     "apt": false
+    },
+    {
+     "name": "Arzoumanian, Z.",
+     "apt": false
+    },
+    {
+     "name": "Askew, J.",
+     "apt": false
+    }
+   ],
+   "author_count": 245,
+   "apt_members": [
+    "Jaikhomba Singha"
+   ],
+   "journal": "The Astrophysical Journal, 966, 105",
+   "pubdate": "2024-05",
+   "year": 2024,
+   "refereed": true,
+   "section": "collaboration",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024ApJ...966..105A/abstract",
+   "doi": "https://doi.org/10.3847/1538-4357/ad36be",
+   "arxiv": "https://arxiv.org/abs/2309.00693"
+  },
+  {
+   "bibcode": "2024MNRAS.529.2443C",
+   "title": "The MeerKAT 1.3 GHz Survey of the Small Magellanic Cloud",
+   "authors": [
+    {
+     "name": "Cotton, W. D.",
+     "apt": false
+    },
+    {
+     "name": "Filipović, M. D.",
+     "apt": false
+    },
+    {
+     "name": "Camilo, F.",
+     "apt": true
+    },
+    {
+     "name": "Indebetouw, R.",
+     "apt": false
+    },
+    {
+     "name": "Alsaberi, R. Z. E.",
+     "apt": false
+    },
+    {
+     "name": "Anih, J. O.",
+     "apt": false
+    },
+    {
+     "name": "Baker, M.",
+     "apt": false
+    },
+    {
+     "name": "Bastian, T. S.",
+     "apt": false
+    }
+   ],
+   "author_count": 25,
+   "apt_members": [
+    "Fernando Camilo",
+    "Sarah Buchner",
+    "Marisa Geyer"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 529, 2443",
+   "pubdate": "2024-04",
+   "year": 2024,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024MNRAS.529.2443C/abstract",
+   "doi": "https://doi.org/10.1093/mnras/stae277",
+   "arxiv": "https://arxiv.org/abs/2401.11024"
+  },
+  {
+   "bibcode": "2024MNRAS.528.6517S",
+   "title": "The RATT PARROT: serendipitous discovery of a peculiarly scintillating pulsar in MeerKAT imaging observations of the Great Saturn - Jupiter Conjunction of 2020. I. Dynamic imaging and data analysis",
+   "authors": [
+    {
+     "name": "Smirnov, O. M.",
+     "apt": false
+    },
+    {
+     "name": "Stappers, B. W.",
+     "apt": false
+    },
+    {
+     "name": "Tasse, C.",
+     "apt": false
+    },
+    {
+     "name": "Bester, H. L.",
+     "apt": false
+    },
+    {
+     "name": "Bignall, H.",
+     "apt": false
+    },
+    {
+     "name": "Walker, M. A.",
+     "apt": false
+    },
+    {
+     "name": "Caleb, M.",
+     "apt": false
+    },
+    {
+     "name": "Rajwade, K. M.",
+     "apt": false
+    }
+   ],
+   "author_count": 14,
+   "apt_members": [
+    "Sarah Buchner",
+    "Fernando Camilo"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 528, 6517",
+   "pubdate": "2024-03",
+   "year": 2024,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024MNRAS.528.6517S/abstract",
+   "doi": "https://doi.org/10.1093/mnras/stae303",
+   "arxiv": null
+  },
+  {
+   "bibcode": "2024MNRAS.528.4337D",
+   "title": "Mass estimates from optical modelling of the new TRAPUM redback PSR J1910-5320",
+   "authors": [
+    {
+     "name": "Dodge, O. G.",
+     "apt": false
+    },
+    {
+     "name": "Breton, R. P.",
+     "apt": false
+    },
+    {
+     "name": "Clark, C. J.",
+     "apt": false
+    },
+    {
+     "name": "Burgay, M.",
+     "apt": false
+    },
+    {
+     "name": "Strader, J.",
+     "apt": false
+    },
+    {
+     "name": "Au, K.-Y.",
+     "apt": false
+    },
+    {
+     "name": "Barr, E. D.",
+     "apt": false
+    },
+    {
+     "name": "Buchner, S.",
+     "apt": true
+    }
+   ],
+   "author_count": 20,
+   "apt_members": [
+    "Sarah Buchner"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 528, 4337",
+   "pubdate": "2024-03",
+   "year": 2024,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024MNRAS.528.4337D/abstract",
+   "doi": "https://doi.org/10.1093/mnras/stae211",
+   "arxiv": "https://arxiv.org/abs/2401.09928"
+  },
+  {
+   "bibcode": "2024A&A...682A..26L",
+   "title": "A MeerKAT view of the double pulsar eclipses. Geodetic precession of pulsar B and system geometry",
+   "authors": [
+    {
+     "name": "Lower, M. E.",
+     "apt": false
+    },
+    {
+     "name": "Kramer, M.",
+     "apt": false
+    },
+    {
+     "name": "Shannon, R. M.",
+     "apt": false
+    },
+    {
+     "name": "Breton, R. P.",
+     "apt": false
+    },
+    {
+     "name": "Wex, N.",
+     "apt": false
+    },
+    {
+     "name": "Johnston, S.",
+     "apt": false
+    },
+    {
+     "name": "Bailes, M.",
+     "apt": false
+    },
+    {
+     "name": "Buchner, S.",
+     "apt": true
+    }
+   ],
+   "author_count": 20,
+   "apt_members": [
+    "Sarah Buchner",
+    "Fernando Camilo",
+    "Marisa Geyer"
+   ],
+   "journal": "Astronomy and Astrophysics, 682, A26",
+   "pubdate": "2024-02",
+   "year": 2024,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024A&A...682A..26L/abstract",
+   "doi": "https://doi.org/10.1051/0004-6361/202347857",
+   "arxiv": "https://arxiv.org/abs/2311.06445"
+  },
+  {
+   "bibcode": "2024Sci...383..275B",
+   "title": "A pulsar in a binary with a compact object in the mass gap between neutron stars and black holes",
+   "authors": [
+    {
+     "name": "Barr, Ewan D.",
+     "apt": false
+    },
+    {
+     "name": "Dutta, Arunima",
+     "apt": false
+    },
+    {
+     "name": "Freire, Paulo C. C.",
+     "apt": false
+    },
+    {
+     "name": "Cadelano, Mario",
+     "apt": false
+    },
+    {
+     "name": "Gautam, Tasha",
+     "apt": false
+    },
+    {
+     "name": "Kramer, Michael",
+     "apt": false
+    },
+    {
+     "name": "Pallanca, Cristina",
+     "apt": false
+    },
+    {
+     "name": "Ransom, Scott M.",
+     "apt": false
+    }
+   ],
+   "author_count": 25,
+   "apt_members": [
+    "Sarah Buchner",
+    "Marisa Geyer"
+   ],
+   "journal": "Science, 383, 275",
+   "pubdate": "2024-01",
+   "year": 2024,
+   "refereed": true,
+   "section": "collaboration",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024Sci...383..275B/abstract",
+   "doi": "https://doi.org/10.1126/science.adg3005",
+   "arxiv": "https://arxiv.org/abs/2401.09872"
+  },
+  {
+   "bibcode": "2024MNRAS.527..213P",
+   "title": "Multiband extension of the wideband timing technique",
+   "authors": [
+    {
+     "name": "Paladi, Avinash Kumar",
+     "apt": false
+    },
+    {
+     "name": "Dwivedi, Churchil",
+     "apt": false
+    },
+    {
+     "name": "Rana, Prerna",
+     "apt": true
+    },
+    {
+     "name": "Nobleson, K.",
+     "apt": false
+    },
+    {
+     "name": "Susobhanan, Abhimanyu",
+     "apt": false
+    },
+    {
+     "name": "Joshi, Bhal Chandra",
+     "apt": false
+    },
+    {
+     "name": "Tarafdar, Pratik",
+     "apt": false
+    },
+    {
+     "name": "Deb, Debabrata",
+     "apt": false
+    }
+   ],
+   "author_count": 30,
+   "apt_members": [
+    "Prerna Rana",
+    "Jaikhomba Singha"
+   ],
+   "journal": "Monthly Notices of the Royal Astronomical Society, 527, 213",
+   "pubdate": "2024-01",
+   "year": 2024,
+   "refereed": true,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2024MNRAS.527..213P/abstract",
+   "doi": "https://doi.org/10.1093/mnras/stad3122",
+   "arxiv": "https://arxiv.org/abs/2304.13072"
+  }
+ ]
+}

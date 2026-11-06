@@ -1,0 +1,213 @@
+<!DOCTYPE HTML>
+<!--
+	Forty by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>APT Publications</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+		<style>
+			.pub-intro { margin-bottom: 1.5em; }
+			.pub-controls { display: flex; flex-wrap: wrap; gap: 0.75em; align-items: center; margin-bottom: 2em; }
+			.pub-controls input[type="search"] { flex: 1 1 16em; max-width: 28em; }
+			.pub-count { opacity: 0.7; font-size: 0.9em; }
+			.pub-year { margin: 2em 0 0.75em; padding-bottom: 0.3em; border-bottom: solid 2px rgba(212, 212, 255, 0.1); }
+			ol.pubs { list-style: none; padding: 0; margin: 0 0 1em; }
+			ol.pubs li { padding: 0.9em 0; border-top: solid 1px rgba(212, 212, 255, 0.1); }
+			ol.pubs li:first-child { border-top: 0; }
+			.pub-title { font-weight: 600; display: block; margin-bottom: 0.2em; border-bottom: 0; }
+			.pub-authors { font-size: 0.9em; }
+			.pub-authors strong { color: #9bf1ff; font-weight: 600; }
+			.pub-meta { font-size: 0.85em; opacity: 0.8; }
+			.pub-meta em { font-style: italic; }
+			.pub-links { display: inline-flex; gap: 0.4em; margin-left: 0.5em; vertical-align: middle; }
+			.pub-links a {
+				font-size: 0.7em; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 600;
+				border: solid 1px rgba(155, 241, 255, 0.5); border-radius: 3px; padding: 0.05em 0.5em;
+				border-bottom-width: 1px;
+			}
+			.pub-links a:hover { border-color: #9bf1ff; }
+			.pub-section-note { opacity: 0.75; font-size: 0.9em; }
+			#collab-section { margin-top: 3em; }
+			@media screen and (max-width: 736px) {
+				.pub-links { display: flex; margin: 0.3em 0 0; }
+			}
+		</style>
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+					<header id="header">
+            <img src="images/apt_lgo_fixed_dsk_dark_bg_transparent.svg">
+            <a href="index.html" class="logo"> <span>African Pulsar Timing</span></a>
+						<nav>
+							<a href="#menu">Menu</a>
+						</nav>
+					</header>
+
+				<!-- Menu -->
+					<nav id="menu">
+						<ul class="links">
+							<li><a href="index.html">Home</a></li>
+							<li><a href="people.html">People</a></li>
+							<li><a href="projects.html">Projects</a></li>
+							<li><a href="publications.html">Publications</a></li>
+							<li><a href="resources.html">Resources</a></li>
+						</ul>
+					</nav>
+
+				<!-- Main -->
+					<div id="main" class="alt">
+
+						<section id="one">
+							<div class="inner">
+								<header class="major">
+									<h1>Publications</h1>
+								</header>
+								<p class="pub-intro">Research by members of the African Pulsar Timing group since 2024, spanning pulsars,
+									pulsar timing, gravitational waves, fast radio bursts and cosmology.
+									APT members are highlighted. Records from
+									<a href="https://ui.adsabs.harvard.edu/">NASA ADS</a><span id="pub-updated"></span>.</p>
+
+								<div class="pub-controls">
+									<input type="search" id="pub-search" placeholder="Search title, author or journal" aria-label="Search publications" />
+									<span class="pub-count" id="pub-count"></span>
+								</div>
+
+								<div id="group-section">
+									<h2>Group publications</h2>
+									<div id="group-list"><p>Loading publications…</p></div>
+								</div>
+
+								<div id="collab-section">
+									<h2>Collaboration papers</h2>
+									<p class="pub-section-note">Papers with APT members among the co-authors, beyond the first ten authors.</p>
+									<div id="collab-list"></div>
+								</div>
+							</div>
+						</section>
+
+					</div>
+
+				<!-- Footer -->
+					<footer id="footer">
+						<div class="inner">
+							<h5>Find us @</h5>
+							<ul class="icons">
+								<li><a href="https://x.com/apt_gw" class="icon brands alt fa-twitter"><span class="label">Twitter</span></a></li>
+								<li><a href="https://github.com/africanpulsartiming" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
+							</ul>
+							<ul class="copyright">
+								<li>Designed by Atiqur Rahman &amp; APT team</li>
+							</ul>
+						</div>
+					</footer>
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.scrolly.min.js"></script>
+			<script src="assets/js/jquery.scrollex.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+			<script>
+				MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] } };
+			</script>
+			<script type="text/javascript" id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js"></script>
+			<script>
+(function () {
+	const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+	// ADS titles can contain HTML entities/sub/sup tags; keep only those safe tags.
+	const title = s => esc(s).replace(/&lt;(\/?)(sub|sup|i|b)&gt;/gi, '<$1$2>').replace(/&amp;(\w+|#\d+);/g, '&$1;');
+	const MONTHS = ['', 'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+	function authorHTML(p, compact) {
+		if (compact) {
+			const first = p.authors[0] ? p.authors[0].name : '';
+			const firstHtml = p.authors[0] && p.authors[0].apt ? `<strong>${esc(first)}</strong>` : esc(first);
+			const others = p.apt_members.filter(n => !(p.authors[0] && p.authors[0].apt && first.startsWith(n.split(' ').pop())));
+			return `${firstHtml} et al. (${p.author_count} authors)` +
+				(others.length ? ` — incl. APT: <strong>${others.map(esc).join(', ')}</strong>` : '');
+		}
+		let names = p.authors.map(a => a.apt ? `<strong>${esc(a.name)}</strong>` : esc(a.name)).join('; ');
+		if (p.author_count > p.authors.length) {
+			const shownApt = p.authors.filter(a => a.apt).length;
+			const hidden = p.apt_members.length - shownApt;
+			names += ` et al. (${p.author_count} authors` + (hidden > 0 ? `, incl. APT: <strong>${esc(p.apt_members.slice(-hidden).join(', '))}</strong>` : '') + ')';
+		}
+		return names;
+	}
+
+	function itemHTML(p, compact) {
+		const [y, m] = p.pubdate.split('-').map(Number);
+		const date = (MONTHS[m] ? MONTHS[m] + ' ' : '') + y;
+		const venue = p.journal ? `<em>${esc(p.journal)}</em>` : 'arXiv preprint';
+		const links = [
+			`<a href="${esc(p.ads)}" target="_blank" rel="noopener">ADS</a>`,
+			p.arxiv ? `<a href="${esc(p.arxiv)}" target="_blank" rel="noopener">arXiv</a>` : '',
+			p.doi ? `<a href="${esc(p.doi)}" target="_blank" rel="noopener">DOI</a>` : ''
+		].join('');
+		const href = p.doi || p.arxiv || p.ads;
+		return `<li data-search="${esc((p.title + ' ' + p.authors.map(a => a.name).join(' ') + ' ' + p.apt_members.join(' ') + ' ' + p.journal).toLowerCase())}">
+			<a class="pub-title" href="${esc(href)}" target="_blank" rel="noopener">${title(p.title)}</a>
+			<div class="pub-authors">${authorHTML(p, compact)}</div>
+			<div class="pub-meta">${venue} · ${date}<span class="pub-links">${links}</span></div>
+		</li>`;
+	}
+
+	function render(container, papers, compact) {
+		if (!papers.length) { container.innerHTML = '<p>No publications found.</p>'; return; }
+		const years = [...new Set(papers.map(p => p.year))].sort((a, b) => b - a);
+		container.innerHTML = years.map(yr => `
+			<div class="pub-year-block">
+				<h3 class="pub-year">${yr}</h3>
+				<ol class="pubs">${papers.filter(p => p.year === yr).map(p => itemHTML(p, compact)).join('')}</ol>
+			</div>`).join('');
+	}
+
+	function applyFilter() {
+		const q = document.getElementById('pub-search').value.trim().toLowerCase();
+		let shown = 0;
+		document.querySelectorAll('ol.pubs li').forEach(li => {
+			const hit = !q || li.dataset.search.includes(q);
+			li.style.display = hit ? '' : 'none';
+			if (hit) shown++;
+		});
+		document.querySelectorAll('.pub-year-block').forEach(b => {
+			b.style.display = b.querySelector('li:not([style*="none"])') ? '' : 'none';
+		});
+		document.getElementById('pub-count').textContent = `${shown} publication${shown === 1 ? '' : 's'}`;
+	}
+
+	fetch('publications.json')
+		.then(r => r.json())
+		.then(data => {
+			const papers = data.papers;
+			render(document.getElementById('group-list'), papers.filter(p => p.section === 'group'), false);
+			const collab = papers.filter(p => p.section === 'collaboration');
+			if (collab.length) render(document.getElementById('collab-list'), collab, true);
+			else document.getElementById('collab-section').style.display = 'none';
+			if (data.generated) document.getElementById('pub-updated').textContent = `, last updated ${data.generated}`;
+			document.getElementById('pub-search').addEventListener('input', applyFilter);
+			applyFilter();
+			if (window.MathJax && MathJax.typesetPromise) MathJax.typesetPromise();
+		})
+		.catch(err => {
+			console.error('Failed to load publications.json:', err);
+			document.getElementById('group-list').innerHTML = '<p>Could not load publications.</p>';
+		});
+})();
+			</script>
+	</body>
+</html>

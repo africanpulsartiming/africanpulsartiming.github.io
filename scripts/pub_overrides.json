@@ -1,0 +1,37 @@
+{
+ "exclude": [
+  "2024A&A...683A..71W",
+  "2026A&A...714A.410A"
+ ],
+ "include": [
+  "2024NatAs...8.1159C"
+ ],
+ "collab": [],
+ "group": [],
+ "ads_names": {
+  "Atiqur Rahman": [
+   "Rahman, Md Atiqur",
+   "Rahman, Atiqur",
+   "Rahman, M. A."
+  ]
+ },
+ "require_coauthors": {
+  "Atiqur Rahman": [
+   "Jaikhomba Singha",
+   "Marisa Geyer"
+  ]
+ },
+ "aff_keywords": {
+  "Isabella Rammala": [
+   "Max Planck",
+   "Radioastronomie"
+  ],
+  "Denisha Pillay": [
+   "Max Planck",
+   "Radioastronomie"
+  ],
+  "Kennedy Konga": [
+   "Leeds"
+  ]
+ }
+}

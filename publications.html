@@ -15,26 +15,43 @@
 			.pub-intro { margin-bottom: 1.5em; }
 			.pub-controls { display: flex; flex-wrap: wrap; gap: 0.75em; align-items: center; margin-bottom: 2em; }
 			.pub-controls input[type="search"] { flex: 1 1 16em; max-width: 28em; }
-			.pub-count { opacity: 0.7; font-size: 0.9em; }
-			.pub-year { margin: 2em 0 0.75em; padding-bottom: 0.3em; border-bottom: solid 2px rgba(212, 212, 255, 0.1); }
-			ol.pubs { list-style: none; padding: 0; margin: 0 0 1em; }
-			ol.pubs li { padding: 0.9em 0; border-top: solid 1px rgba(212, 212, 255, 0.1); }
-			ol.pubs li:first-child { border-top: 0; }
-			.pub-title { font-weight: 600; display: block; margin-bottom: 0.2em; border-bottom: 0; }
-			.pub-authors { font-size: 0.9em; }
+			/* Section label stays pinned under the fixed site header while scrolling its list */
+			.pub-section-head {
+				position: sticky; top: 3.25em; z-index: 5;
+				background: #242943; margin: 0 0 0.5em; padding: 0.6em 0 0.5em;
+				border-bottom: solid 2px rgba(212, 212, 255, 0.15);
+				display: flex; align-items: baseline; justify-content: space-between; gap: 1em;
+			}
+			.pub-section-head h2 { margin: 0; font-size: 1.35em; }
+			#group-section .pub-section-head { border-bottom-color: #9bf1ff; }
+			#collab-section { margin-top: 3em; }
+
+			.pub-list { font-size: 0.85em; }
+			.pub-year { font-size: 1em; margin: 1.4em 0 0.3em; padding-bottom: 0.2em; border-bottom: solid 1px rgba(212, 212, 255, 0.1); opacity: 0.85; }
+			ol.pubs { list-style: none; padding: 0; margin: 0 0 0.5em; }
+			ol.pubs li { padding: 0.45em 0 0.45em 0.8em; margin: 0; border-left: solid 3px #9bf1ff; }
+			ol.pubs li + li { margin-top: 0.35em; }
+			.pub-title { font-weight: 600; display: block; margin-bottom: 0.1em; border-bottom: 0; line-height: 1.4; }
+			.pub-authors { font-size: 0.92em; line-height: 1.45; }
 			.pub-authors strong { color: #9bf1ff; font-weight: 600; }
-			.pub-meta { font-size: 0.85em; opacity: 0.8; }
+			.pub-meta { font-size: 0.88em; opacity: 0.75; line-height: 1.45; }
 			.pub-meta em { font-style: italic; }
 			.pub-links { display: inline-flex; gap: 0.4em; margin-left: 0.5em; vertical-align: middle; }
 			.pub-links a {
-				font-size: 0.7em; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 600;
-				border: solid 1px rgba(155, 241, 255, 0.5); border-radius: 3px; padding: 0.05em 0.5em;
-				border-bottom-width: 1px;
+				font-size: 0.75em; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 600;
+				border: solid 1px rgba(155, 241, 255, 0.5); border-radius: 3px; padding: 0 0.45em;
+				border-bottom-width: 1px; line-height: 1.6;
 			}
 			.pub-links a:hover { border-color: #9bf1ff; }
-			.pub-section-note { opacity: 0.75; font-size: 0.9em; }
-			#collab-section { margin-top: 3em; }
+
+			/* Collaboration papers: lighter weight, muted colour, neutral accent */
+			#collab-section ol.pubs li { border-left-color: rgba(212, 212, 255, 0.25); }
+			#collab-section .pub-title { font-weight: 400; color: rgba(255, 255, 255, 0.8); }
+			#collab-section .pub-authors { opacity: 0.85; }
+			#collab-section .pub-authors strong { font-weight: 400; color: #9bf1ff; }
+
 			@media screen and (max-width: 736px) {
+				.pub-section-head { top: 2.75em; flex-direction: column; gap: 0.2em; }
 				.pub-links { display: flex; margin: 0.3em 0 0; }
 			}
 		</style>
@@ -73,24 +90,26 @@
 									<h1>Publications</h1>
 								</header>
 								<p class="pub-intro">Selected research by members of the African Pulsar Timing group since 2024, spanning
-									pulsars and pulsar timing, Pulsar Timing Array science, gravitational waves, fast radio bursts,
-									and searches for new physics with Pulsar Timing Arrays. APT members are highlighted. Records from
+									pulsar and Pulsar Timing Array (PTA) science, gravitational wave astrophysics, new physics with PTAs
+									and Fast Radio Bursts. APT members are highlighted. Records from
 									<a href="https://ui.adsabs.harvard.edu/">NASA ADS</a><span id="pub-updated"></span>.</p>
 
 								<div class="pub-controls">
 									<input type="search" id="pub-search" placeholder="Search title, author or journal" aria-label="Search publications" />
-									<span class="pub-count" id="pub-count"></span>
 								</div>
 
 								<div id="group-section">
-									<h2>Group publications</h2>
-									<div id="group-list"><p>Loading publications…</p></div>
+									<div class="pub-section-head">
+										<h2>Group publications</h2>
+									</div>
+									<div id="group-list" class="pub-list"><p>Loading publications…</p></div>
 								</div>
 
 								<div id="collab-section">
-									<h2>Collaboration papers</h2>
-									<p class="pub-section-note">Papers with APT members among the co-authors, beyond the first ten authors.</p>
-									<div id="collab-list"></div>
+									<div class="pub-section-head">
+										<h2>Collaboration papers</h2>
+									</div>
+									<div id="collab-list" class="pub-list"></div>
 								</div>
 							</div>
 						</section>
@@ -178,16 +197,12 @@
 
 	function applyFilter() {
 		const q = document.getElementById('pub-search').value.trim().toLowerCase();
-		let shown = 0;
 		document.querySelectorAll('ol.pubs li').forEach(li => {
-			const hit = !q || li.dataset.search.includes(q);
-			li.style.display = hit ? '' : 'none';
-			if (hit) shown++;
+			li.style.display = !q || li.dataset.search.includes(q) ? '' : 'none';
 		});
 		document.querySelectorAll('.pub-year-block').forEach(b => {
 			b.style.display = b.querySelector('li:not([style*="none"])') ? '' : 'none';
 		});
-		document.getElementById('pub-count').textContent = `${shown} publication${shown === 1 ? '' : 's'}`;
 	}
 
 	fetch('publications.json')

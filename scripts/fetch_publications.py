@@ -72,8 +72,11 @@ def split_name(ads_author):
     return norm(last).replace(" ", ""), "".join(tokens), initials_only
 
 
-def author_matches(ads_author, aff, member):
-    """Is this author entry the APT member? Returns 'name', 'aff' or None."""
+def author_matches(ads_author, aff, member, trusted=False):
+    """Is this author entry the APT member? Returns 'name', 'aff', 'manual' or None.
+
+    trusted=True (bibcodes listed under "include" in pub_overrides.json) accepts
+    initials-only matches even when ADS has no affiliation for the author."""
     last, first, initials_only = split_name(ads_author)
     for n in member["ads_names"]:
         mlast, mfirst, _ = split_name(n)
@@ -84,6 +87,8 @@ def author_matches(ads_author, aff, member):
             if first.startswith(mfirst) or mfirst.startswith(first):
                 return "name"
         elif first[0] == mfirst[0]:
+            if trusted:
+                return "manual"
             aff = norm(aff or "")
             if any(k in aff for k in member["aff_keys"]):
                 return "aff"
@@ -115,7 +120,7 @@ def arxiv_id(doc):
     return None
 
 
-def member_positions(doc, members):
+def member_positions(doc, members, trusted=False):
     """Return {member name: (author index, how)}; how is 'orcid', 'name' or 'aff'."""
     found = {}
     authors = doc.get("author", [])
@@ -132,7 +137,7 @@ def member_positions(doc, members):
                 break
         else:
             for i, a in enumerate(authors):
-                how = author_matches(a, affs[i] if i < len(affs) else "", m)
+                how = author_matches(a, affs[i] if i < len(affs) else "", m, trusted)
                 if how:
                     found[m["name"]] = (i, how)
                     break
@@ -229,7 +234,7 @@ def main():
             continue
         if "ERRATUM" in d.get("property", []) or d.get("title", [""])[0].lower().startswith("erratum"):
             continue
-        pos = member_positions(d, members)
+        pos = member_positions(d, members, trusted=bib in include)
         if not pos and bib not in include:
             continue  # query hit but no APT author identified in the author list
         n_auth = d.get("author_count", len(d.get("author", [])))

@@ -214,21 +214,21 @@ No mention of pulsars, PTAs, FRBs, gravitational waves or compact objects in the
   Sarkis, Michael et al. (2 authors) — APT: Michael Sarkis (name) — group  
   `2025PDU....4701745S`
 
-- [ ] **2025-01** [Supernova remnant candidates discovered by the SARAO MeerKAT Galactic Plane Survey](https://ui.adsabs.harvard.edu/abs/2025A&A...693A.247A/abstract)  
-  Anderson, L. D. et al. (16 authors) — APT: Fernando Camilo (aff) — group  
-  `2025A&A...693A.247A`
-
 - [ ] **2025-01** [The SARAO MeerKAT Galactic Plane Survey filamentary source catalogue](https://ui.adsabs.harvard.edu/abs/2025MNRAS.536.1428W/abstract)  
   Williams, G. M. et al. (14 authors) — APT: Fernando Camilo (aff) — group  
   `2025MNRAS.536.1428W`
 
-- [ ] **2025-01** [On the simultaneity of Forbush decreases: The simultaneous effects of interplanetary parameters and geomagnetic activity indices](https://ui.adsabs.harvard.edu/abs/2025JApA...46....8E/abstract)  
-  Eya, I. O. et al. (13 authors) — APT: Innocent O. Eya (aff) — group  
-  `2025JApA...46....8E`
+- [ ] **2025-01** [Supernova remnant candidates discovered by the SARAO MeerKAT Galactic Plane Survey](https://ui.adsabs.harvard.edu/abs/2025A&A...693A.247A/abstract)  
+  Anderson, L. D. et al. (16 authors) — APT: Fernando Camilo (aff) — group  
+  `2025A&A...693A.247A`
 
 - [ ] **2025-01** [Effect of solar wind disturbances on small-amplitude simultaneous Forbush events during solar cycle 23](https://ui.adsabs.harvard.edu/abs/2025AdSpR..75.1354U/abstract)  
   Ugwu, Chukwuebuka J. et al. (12 authors) — APT: Innocent O. Eya (name) — group  
   `2025AdSpR..75.1354U`
+
+- [ ] **2025-01** [On the simultaneity of Forbush decreases: The simultaneous effects of interplanetary parameters and geomagnetic activity indices](https://ui.adsabs.harvard.edu/abs/2025JApA...46....8E/abstract)  
+  Eya, I. O. et al. (13 authors) — APT: Innocent O. Eya (aff) — group  
+  `2025JApA...46....8E`
 
 - [ ] **2025-01** [H I Intensity Mapping Cross-correlation with Thermal Sunyaev─Zel'dovich Fluctuations: Forecasted Cosmological Parameter Estimation for FAST and Planck](https://ui.adsabs.harvard.edu/abs/2025ApJ...978..159I/abstract)  
   Ibitoye, Ayodeji et al. (6 authors) — APT: Yin-Zhe Ma (orcid) — group  
@@ -294,13 +294,13 @@ No mention of pulsars, PTAs, FRBs, gravitational waves or compact objects in the
   H. E. S. S. Collaboration et al. (136 authors) — APT: Christo Venter (aff) — collaboration  
   `2024A&A...685A..96H`
 
-- [ ] **2024-05** [Tracing the Local Void and its substructure with MeerKAT](https://ui.adsabs.harvard.edu/abs/2024atra.conf..181K/abstract)  
-  Kurapati, Sushma et al. (10 authors) — APT: Fernando Camilo (name) — group  
-  `2024atra.conf..181K`
-
 - [ ] **2024-05** [Confirmation of a Substantial Discrepancy between Radio and UV─IR Measures of the Star Formation Rate Density at 0.2 &lt; z &lt; 1.3](https://ui.adsabs.harvard.edu/abs/2024ApJ...966..194M/abstract)  
   Matthews, A. M. et al. (9 authors) — APT: Fernando Camilo (aff) — group  
   `2024ApJ...966..194M`
+
+- [ ] **2024-05** [Tracing the Local Void and its substructure with MeerKAT](https://ui.adsabs.harvard.edu/abs/2024atra.conf..181K/abstract)  
+  Kurapati, Sushma et al. (10 authors) — APT: Fernando Camilo (name) — group  
+  `2024atra.conf..181K`
 
 - [ ] **2024-05** [On the variation of small-amplitude Forbush decreases with solar-geomagnetic parameters](https://ui.adsabs.harvard.edu/abs/2024Ap&SS.369...45U/abstract)  
   Ugwu, Chukwuebuka J. et al. (11 authors) — APT: Innocent O. Eya (name) — group  

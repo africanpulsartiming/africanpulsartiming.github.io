@@ -1739,6 +1739,58 @@
    "arxiv": "https://arxiv.org/abs/2503.20949"
   },
   {
+   "bibcode": "2025heas.confE..61M",
+   "title": "MeerKAT observations of white dwarf pulsars",
+   "authors": [
+    {
+     "name": "Meintjes, E.",
+     "apt": true
+    },
+    {
+     "name": "Woudt, P. A.",
+     "apt": false
+    },
+    {
+     "name": "Geyer, M.",
+     "apt": true
+    },
+    {
+     "name": "Heywood, I.",
+     "apt": false
+    },
+    {
+     "name": "Prayag, V.",
+     "apt": true
+    },
+    {
+     "name": "Stappers, B.",
+     "apt": false
+    },
+    {
+     "name": "Buckley, D. A.",
+     "apt": false
+    },
+    {
+     "name": "Caleb, M.",
+     "apt": false
+    }
+   ],
+   "author_count": 10,
+   "apt_members": [
+    "Emil Meintjes",
+    "Marisa Geyer",
+    "Venu Prayag"
+   ],
+   "journal": "High Energy Astrophysics in Southern Africa 2025, 61",
+   "pubdate": "2025-09",
+   "year": 2025,
+   "refereed": false,
+   "section": "group",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2025heas.confE..61M/abstract",
+   "doi": null,
+   "arxiv": null
+  },
+  {
    "bibcode": "2025PASA...42..108R",
    "title": "The Indian Pulsar Timing Array data release 2: I. Dataset and timing analysis",
    "authors": [

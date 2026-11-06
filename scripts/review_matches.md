@@ -134,10 +134,6 @@ APT authorship here rests only on initials + affiliation (e.g. 'Ma, Y.' at a Sou
   Jang, J. et al. (10 authors) — APT: Sarah Buchner (aff) — group  
   `2024A&A...689A.296J`
 
-- [ ] **2024-09** [An emission-state-switching radio transient with a 54-minute period](https://ui.adsabs.harvard.edu/abs/2024NatAs...8.1159C/abstract)  
-  Caleb, M. et al. (22 authors) — APT: Sarah Buchner (aff) — collaboration  
-  `2024NatAs...8.1159C`
-
 - [ ] **2024-07** [TRAPUM search for pulsars in supernova remnants and pulsar wind nebulae - I. Survey description and initial discoveries](https://ui.adsabs.harvard.edu/abs/2024MNRAS.531.3579T/abstract)  
   Turner, J. D. et al. (21 authors) — APT: Sarah Buchner (aff) — group  
   `2024MNRAS.531.3579T`

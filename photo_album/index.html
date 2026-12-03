@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>IPTA 2026 Photo Album</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a warm, unhurried keepsake of two weeks in South Africa
+   IDEA a printed photo book: a full-bleed cover, then chapters with a short line of text each
+   PICTURE the Drakensberg group photo as the cover; justified rows of photos per chapter
+   COLOUR white pages, IPTA navy ink and chapter bands, aloe-flower coral as the one accent; night is deep navy
+   TYPE Outfit throughout, light weight for text, bold for titles (echoes the rounded IPTA wordmark)
+   LAYOUT cover photo with title in the sky; chapter links in one row; on phones the rows shrink and stack naturally */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1529);--ink:light-dark(#0f2a52,#e8eef8);--soft:light-dark(#4d5f7a,#a9b7cc);--band:light-dark(#0f3567,#11264a);--line:light-dark(#dfe5ee,#22375a);--accent:light-dark(#d9482b,#ff7a5c);--tile:light-dark(#eef2f7,#14284a)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.55 Outfit,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1400px;margin:0 auto;padding-inline:max(16px,3vw)}
+.cover{position:relative;height:min(66.67vw,88svh);min-height:300px;background:#1d3d6b url(photos/full/sc-group-00.jpg) center 30%/cover no-repeat}
+.cover::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,22,48,.55) 0%,rgba(8,22,48,0) 42%)}
+.cover-t{position:absolute;z-index:1;left:max(16px,3vw);top:clamp(20px,5vh,56px);right:16px;color:#fff;text-shadow:0 1px 12px rgba(0,0,0,.35)}
+.cover h1{font-weight:700;font-size:clamp(36px,6vw,72px);line-height:1.02;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.cover p{margin:.4em 0 0;font-size:clamp(16px,1.8vw,20px);font-weight:400;max-width:40em}
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px 40px;padding-block:28px 8px}
+.weeks div{border-left:3px solid var(--accent);padding-left:14px}
+.weeks b{display:block;font-weight:700;font-size:20px}
+.weeks span{color:var(--soft)}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:6px 18px;overflow-x:auto;padding-block:12px;white-space:nowrap;scrollbar-width:none}
+nav a{flex:none;text-decoration:none;font-weight:400;font-size:15px;color:var(--soft);padding:4px 0}
+nav a:hover,nav a:focus-visible{color:var(--accent)}
+nav a.wk{font-weight:700;color:var(--ink)}
+@media(max-width:900px){nav{position:static}}
+.part{background:var(--band);color:#fff;margin-top:56px}
+.part .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:24px 48px;align-items:end;padding-block:clamp(32px,5vw,64px)}
+.part h2{font-weight:700;font-size:clamp(32px,4.5vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0}
+.part h2 small{display:block;font-size:.42em;font-weight:400;letter-spacing:0;color:#ffb4a3;margin-top:.5em}
+.part p{margin:0;font-size:18px;color:#dbe5f5;max-width:36em}
+@media(max-width:700px){.part .wrap{grid-template-columns:1fr}}
+section.ch{padding-top:44px}
+.ch h3{font-weight:600;font-size:26px;line-height:1.1;margin:0 0 4px}
+.ch .lede{margin:0 0 16px;color:var(--soft);max-width:60em}
+.rows{display:flex;flex-wrap:wrap;gap:6px}
+.rows::after{content:"";flex-grow:999999}
+.rows button{position:relative;display:block;max-width:100%;padding:0;border:0;background:var(--tile);cursor:zoom-in;overflow:hidden;border-radius:3px}
+.rows img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.rows button:hover img{transform:scale(1.03)}
+.rows button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.rows .cap{position:absolute;left:0;right:0;bottom:0;padding:22px 10px 7px;font-size:13px;font-weight:400;color:#fff;text-align:left;background:linear-gradient(0deg,rgba(0,0,0,.62),rgba(0,0,0,0));opacity:0;transition:opacity .25s}
+.rows button:hover .cap,.rows button:focus-visible .cap{opacity:1}
+@media(hover:none){.rows .cap{display:none}}
+footer{margin-top:72px;border-top:1px solid var(--line);padding-block:28px 48px;color:var(--soft);font-size:15px}
+footer p{margin:.3em 0;max-width:62em}
+footer a{color:var(--ink)}
+dialog{border:0;padding:0;margin:0;width:100vw;height:100%;max-width:none;max-height:none;background:rgba(5,12,26,.96);color:#fff}
+dialog::backdrop{background:rgba(5,12,26,.96)}
+.lb{display:grid;grid-template-rows:minmax(0,1fr) auto;height:100%}
+.lb figure{margin:0;display:flex;align-items:center;justify-content:center;padding:56px 64px 8px;min-height:0;overflow:hidden}
+.lb figure img{max-width:100%;max-height:100%;object-fit:contain;border-radius:2px}
+.lb .meta{display:flex;justify-content:space-between;gap:16px;padding:10px max(16px,3vw) 18px;font-size:15px;color:#cfd8e6}
+.lb .meta b{font-weight:600;color:#fff}
+.lb .nb{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:64px;border:0;border-radius:6px;background:rgba(255,255,255,.08);color:#fff;font:300 34px/1 Outfit,sans-serif;cursor:pointer}
+.lb .nb:hover,.lb .nb:focus-visible{background:rgba(255,255,255,.2)}
+.lb .prev{left:8px}.lb .next{right:8px}
+.lb .x{position:absolute;top:10px;right:12px;width:44px;height:44px;border:0;border-radius:50%;background:rgba(255,255,255,.1);color:#fff;font:300 28px/1 Outfit,sans-serif;cursor:pointer}
+@media(max-width:600px){.lb figure{padding:56px 6px 6px}.lb .nb{top:auto;bottom:64px;transform:none;height:48px}}
+@media(prefers-reduced-motion:reduce){.rows img{transition:none}}
+</style>
+</head>
+<body>
+<header class="cover" role="img" aria-label="The Science Week group photo on the lawn at Alpine Heath, with the Drakensberg behind">
+  <div class="cover-t">
+    <h1>IPTA 2026 in pictures</h1>
+    <p>Two weeks of pulsar timing in South Africa, June 2026</p>
+  </div>
+</header>
+<div class="wrap weeks">
+  <div><b>Student Week</b><span>15–19 June · North-West University, Potchefstroom</span></div>
+  <div><b>Science Week</b><span>22–26 June · Alpine Heath Resort, KwaZulu-Natal Drakensberg</span></div>
+</div>
+<nav aria-label="Chapters"><div class="wrap" id="nav"></div></nav>
+<main id="album"></main>
+<footer><div class="wrap">
+  <p>A selection from the IPTA 2026 conference photographs and from photos shared by participants. Night-sky and wildlife photos credited where the photographer is known.</p>
+  <p>Full collections: <a href="https://drive.google.com/drive/folders/1cgtrrB1s4tC4sGwd5ldmuR2xWqLuEnEm">Student Week</a> · <a href="https://drive.google.com/drive/folders/1Lq5_5qvbCSzeBpULTBd_-gMd04knWYbn">Science Week</a> · <a href="https://drive.google.com/drive/folders/1CIgbXcGLOsz0t0LRa4uo5kNu-Nw53kp0">Participant uploads</a></p>
+</div></footer>
+<dialog id="lb" aria-label="Photo viewer">
+  <div class="lb">
+    <figure><img id="lbimg" alt=""></figure>
+    <div class="meta"><span id="lbcap"></span><span id="lbn"></span></div>
+  </div>
+  <button class="nb prev" id="prev" aria-label="Previous photo">‹</button>
+  <button class="nb next" id="next" aria-label="Next photo">›</button>
+  <button class="x" id="close" aria-label="Close">×</button>
+</dialog>
+<script>
+{
+const PHOTOS = [{"s":"sw-lectures","f":"sw-lectures-00.jpg","w":720,"h":480,"c":"The lecture hall at NWU Potchefstroom","d":1},{"s":"sw-lectures","f":"sw-lectures-01.jpg","w":720,"h":480,"c":"","d":1},{"s":"sw-lectures","f":"sw-lectures-02.jpg","w":720,"h":480,"c":"","d":1},{"s":"sw-lectures","f":"sw-lectures-03.jpg","w":720,"h":480,"c":"Why pulsars? Extreme gravity, exotic matter and gravitational waves","d":1},{"s":"sw-lectures","f":"sw-lectures-04.jpg","w":720,"h":480,"c":"","d":2},{"s":"sw-lectures","f":"sw-lectures-05.jpg","w":720,"h":480,"c":"Bayesian inference: how to make sense of what we see in the wild","d":2},{"s":"sw-lectures","f":"sw-lectures-06.jpg","w":720,"h":480,"c":"","d":2},{"s":"sw-lectures","f":"sw-lectures-07.jpg","w":720,"h":480,"c":"“Real data is disgusting” (George Hobbs)","d":2},{"s":"sw-lectures","f":"sw-lectures-08.jpg","w":720,"h":480,"c":"","d":3},{"s":"sw-lectures","f":"sw-lectures-09.jpg","w":720,"h":480,"c":"","d":3},{"s":"sw-lectures","f":"sw-lectures-10.jpg","w":720,"h":480,"c":"","d":3},{"s":"sw-lectures","f":"sw-lectures-11.jpg","w":720,"h":480,"c":"","d":4},{"s":"sw-handson","f":"sw-handson-00.jpg","w":720,"h":480,"c":"","d":1},{"s":"sw-handson","f":"sw-handson-01.jpg","w":720,"h":480,"c":"","d":1},{"s":"sw-handson","f":"sw-handson-02.jpg","w":720,"h":480,"c":"","d":1},{"s":"sw-handson","f":"sw-handson-03.jpg","w":720,"h":480,"c":"","d":2},{"s":"sw-handson","f":"sw-handson-04.jpg","w":720,"h":480,"c":"","d":2},{"s":"sw-handson","f":"sw-handson-05.jpg","w":720,"h":480,"c":"","d":2},{"s":"sw-handson","f":"sw-handson-06.jpg","w":720,"h":480,"c":"","d":2},{"s":"sw-handson","f":"sw-handson-07.jpg","w":720,"h":480,"c":"","d":4},{"s":"sw-handson","f":"sw-handson-08.jpg","w":720,"h":480,"c":"","d":4},{"s":"sw-handson","f":"sw-handson-09.jpg","w":720,"h":480,"c":"","d":4},{"s":"sw-handson","f":"sw-handson-10.jpg","w":720,"h":480,"c":"","d":4},{"s":"sw-handson","f":"sw-handson-11.jpg","w":720,"h":480,"c":"","d":4},{"s":"sw-handson","f":"sw-handson-12.jpg","w":720,"h":480,"c":"","d":4},{"s":"sw-handson","f":"sw-handson-13.jpg","w":720,"h":480,"c":"","d":4},{"s":"sw-handson","f":"sw-handson-14.jpg","w":720,"h":480,"c":"","d":4},{"s":"sw-handson","f":"sw-handson-15.jpg","w":720,"h":480,"c":"","d":4},{"s":"sw-panel","f":"sw-panel-00.jpg","w":720,"h":480,"c":"Career panel discussion","d":5},{"s":"sw-panel","f":"sw-panel-01.jpg","w":720,"h":480,"c":"","d":5},{"s":"sw-panel","f":"sw-panel-02.jpg","w":720,"h":480,"c":"","d":5},{"s":"sw-panel","f":"sw-panel-03.jpg","w":720,"h":480,"c":"","d":5},{"s":"sw-panel","f":"sw-panel-04.jpg","w":720,"h":480,"c":"","d":5},{"s":"sw-talks","f":"sw-talks-00.jpg","w":720,"h":480,"c":"","d":5},{"s":"sw-talks","f":"sw-talks-01.jpg","w":720,"h":480,"c":"","d":5},{"s":"sw-talks","f":"sw-talks-02.jpg","w":720,"h":480,"c":"","d":5},{"s":"sw-talks","f":"sw-talks-03.jpg","w":720,"h":480,"c":"","d":5},{"s":"sw-talks","f":"sw-talks-04.jpg","w":720,"h":480,"c":"","d":5},{"s":"sw-talks","f":"sw-talks-05.jpg","w":720,"h":480,"c":"","d":5},{"s":"sw-group","f":"sw-group-00.jpg","w":720,"h":480,"c":"Student Week, with the virtual participants on screen","d":5},{"s":"sw-group","f":"sw-group-01.jpg","w":720,"h":480,"c":"African Pulsar Timing (APT) members at Student Week","d":5},{"s":"sw-group","f":"sw-group-02.jpg","w":720,"h":480,"c":"APT members at Student Week, the less formal take","d":5},{"s":"sw-outside","f":"sw-outside-00.jpg","w":720,"h":480,"c":"Lunch in the winter sun","d":1},{"s":"sw-outside","f":"sw-outside-01.jpg","w":720,"h":480,"c":"","d":1},{"s":"sw-outside","f":"sw-outside-02.jpg","w":720,"h":480,"c":"","d":1},{"s":"sw-outside","f":"sw-outside-03.jpg","w":720,"h":480,"c":"Volleyball after the sessions","d":4},{"s":"sw-outside","f":"sw-outside-04.jpg","w":720,"h":480,"c":"","d":4},{"s":"sw-outside","f":"sw-outside-05.jpg","w":720,"h":480,"c":"","d":5},{"s":"sw-outside","f":"sw-outside-06.jpg","w":720,"h":480,"c":"","d":5},{"s":"sw-outside","f":"sw-outside-07.jpg","w":720,"h":480,"c":"A campus visitor","d":2},{"s":"sc-group","f":"sc-group-00.jpg","w":720,"h":480,"c":"Science Week group photo, Drakensberg behind","d":2},{"s":"sc-group","f":"sc-group-01.jpg","w":720,"h":480,"c":"In front of the Alpine Heath conference centre","d":2},{"s":"sc-talks","f":"sc-talks-00.jpg","w":720,"h":480,"c":"The plenary hall at Alpine Heath","d":1},{"s":"sc-talks","f":"sc-talks-01.jpg","w":720,"h":480,"c":"","d":1},{"s":"sc-talks","f":"sc-talks-02.jpg","w":720,"h":480,"c":"","d":1},{"s":"sc-talks","f":"sc-talks-03.jpg","w":720,"h":480,"c":"","d":1},{"s":"sc-talks","f":"sc-talks-04.jpg","w":720,"h":480,"c":"","d":1},{"s":"sc-talks","f":"sc-talks-05.jpg","w":720,"h":480,"c":"","d":1},{"s":"sc-talks","f":"sc-talks-06.jpg","w":720,"h":480,"c":"","d":1},{"s":"sc-talks","f":"sc-talks-07.jpg","w":720,"h":480,"c":"","d":2},{"s":"sc-talks","f":"sc-talks-08.jpg","w":720,"h":480,"c":"","d":3},{"s":"sc-talks","f":"sc-talks-09.jpg","w":720,"h":480,"c":"","d":3},{"s":"sc-talks","f":"sc-talks-10.jpg","w":720,"h":480,"c":"","d":3},{"s":"sc-talks","f":"sc-talks-11.jpg","w":720,"h":480,"c":"","d":4},{"s":"sc-talks","f":"sc-talks-12.jpg","w":720,"h":480,"c":"","d":4},{"s":"sc-talks","f":"sc-talks-13.jpg","w":720,"h":480,"c":"","d":4},{"s":"sc-talks","f":"sc-talks-14.jpg","w":720,"h":480,"c":"","d":5},{"s":"sc-talks","f":"sc-talks-15.jpg","w":720,"h":480,"c":"","d":5},{"s":"sc-talks","f":"sc-talks-16.jpg","w":720,"h":480,"c":"","d":5},{"s":"sc-discuss","f":"sc-discuss-00.jpg","w":720,"h":480,"c":"Early-career scientists' session","d":1},{"s":"sc-discuss","f":"sc-discuss-01.jpg","w":720,"h":480,"c":"","d":1},{"s":"sc-discuss","f":"sc-discuss-02.jpg","w":720,"h":480,"c":"","d":1},{"s":"sc-discuss","f":"sc-discuss-03.jpg","w":720,"h":480,"c":"","d":1},{"s":"sc-discuss","f":"sc-discuss-04.jpg","w":720,"h":480,"c":"","d":1},{"s":"sc-discuss","f":"sc-discuss-05.jpg","w":720,"h":480,"c":"Pulsar stickers, the conference's real currency","d":1},{"s":"sc-discuss","f":"sc-discuss-06.jpg","w":657,"h":583,"c":"","d":null},{"s":"sc-posters","f":"sc-posters-00.jpg","w":720,"h":480,"c":"","d":1},{"s":"sc-posters","f":"sc-posters-01.jpg","w":720,"h":480,"c":"","d":1},{"s":"sc-posters","f":"sc-posters-02.jpg","w":720,"h":480,"c":"","d":1},{"s":"sc-posters","f":"sc-posters-03.jpg","w":720,"h":480,"c":"","d":1},{"s":"sc-posters","f":"sc-posters-04.jpg","w":720,"h":480,"c":"","d":1},{"s":"sc-posters","f":"sc-posters-05.jpg","w":720,"h":480,"c":"","d":1},{"s":"sc-posters","f":"sc-posters-06.jpg","w":720,"h":480,"c":"","d":1},{"s":"sc-posters","f":"sc-posters-07.jpg","w":720,"h":480,"c":"","d":1},{"s":"sc-posters","f":"sc-posters-08.jpg","w":720,"h":480,"c":"","d":1},{"s":"sc-posters","f":"sc-posters-09.jpg","w":720,"h":480,"c":"","d":1},{"s":"sc-posters","f":"sc-posters-10.jpg","w":720,"h":480,"c":"","d":1},{"s":"sc-posters","f":"sc-posters-11.jpg","w":720,"h":480,"c":"","d":1},{"s":"sc-posters","f":"sc-posters-12.jpg","w":720,"h":480,"c":"","d":1},{"s":"sc-posters","f":"sc-posters-13.jpg","w":720,"h":480,"c":"","d":1},{"s":"sc-posters","f":"sc-posters-14.jpg","w":720,"h":480,"c":"","d":1},{"s":"sc-posters","f":"sc-posters-15.jpg","w":720,"h":480,"c":"","d":1},{"s":"sc-posters","f":"sc-posters-16.jpg","w":720,"h":480,"c":"","d":1},{"s":"sc-posters","f":"sc-posters-17.jpg","w":720,"h":480,"c":"","d":1},{"s":"sc-people","f":"sc-people-00.jpg","w":720,"h":480,"c":"","d":1},{"s":"sc-people","f":"sc-people-01.jpg","w":720,"h":480,"c":"","d":1},{"s":"sc-people","f":"sc-people-02.jpg","w":720,"h":480,"c":"","d":1},{"s":"sc-people","f":"sc-people-03.jpg","w":720,"h":480,"c":"","d":1},{"s":"sc-people","f":"sc-people-04.jpg","w":720,"h":480,"c":"","d":2},{"s":"sc-people","f":"sc-people-05.jpg","w":720,"h":480,"c":"","d":2},{"s":"sc-people","f":"sc-people-06.jpg","w":720,"h":480,"c":"","d":1},{"s":"sc-people","f":"sc-people-07.jpg","w":720,"h":480,"c":"","d":2},{"s":"sc-people","f":"sc-people-08.jpg","w":720,"h":481,"c":"MPTA members at IPTA 2026","d":null},{"s":"sc-evenings","f":"sc-evenings-00.jpg","w":720,"h":480,"c":"Evening in the amphitheatre","d":2},{"s":"sc-evenings","f":"sc-evenings-01.jpg","w":720,"h":480,"c":"Drummers by the water","d":2},{"s":"sc-evenings","f":"sc-evenings-02.jpg","w":720,"h":480,"c":"","d":2},{"s":"sc-evenings","f":"sc-evenings-03.jpg","w":720,"h":405,"c":"The table tennis final: MPTA + PuMA took the 2026 title","d":null},{"s":"sc-evenings","f":"sc-evenings-04.jpg","w":720,"h":542,"c":"After hours in the lounge","d":null},{"s":"sc-evenings","f":"sc-evenings-05.jpg","w":720,"h":540,"c":"Horses grazing on the lawn at night · M. Geyer","d":null},{"s":"sc-evenings","f":"sc-evenings-06.jpg","w":720,"h":540,"c":"The hall dressed for the gala dinner · M. Geyer","d":null},{"s":"sc-berg","f":"sc-berg-00.jpg","w":720,"h":405,"c":"Alpine Heath on arrival day · M. Geyer","d":null},{"s":"sc-berg","f":"sc-berg-01.jpg","w":720,"h":540,"c":"Sunrise over the valley · M. Geyer","d":null},{"s":"sc-berg","f":"sc-berg-02.jpg","w":720,"h":540,"c":"Morning light on the escarpment · M. Geyer","d":null},{"s":"sc-berg","f":"sc-berg-03.jpg","w":540,"h":720,"c":"Exploring the Drakensberg","d":null},{"s":"sc-berg","f":"sc-berg-04.jpg","w":720,"h":540,"c":"Rock pools on an afternoon walk · M. Geyer","d":null},{"s":"sc-berg","f":"sc-berg-05.jpg","w":540,"h":720,"c":"Cascades along the river · M. Geyer","d":null},{"s":"sc-berg","f":"sc-berg-06.jpg","w":540,"h":720,"c":"A waterfall in the forest · M. Geyer","d":null},{"s":"sc-berg","f":"sc-berg-07.jpg","w":720,"h":542,"c":"","d":null},{"s":"sc-berg","f":"sc-berg-08.jpg","w":720,"h":542,"c":"","d":null},{"s":"sc-berg","f":"sc-berg-09.jpg","w":720,"h":542,"c":"","d":null},{"s":"sc-berg","f":"sc-berg-10.jpg","w":720,"h":542,"c":"","d":null},{"s":"sc-berg","f":"sc-berg-11.jpg","w":720,"h":542,"c":"","d":null},{"s":"sc-berg","f":"sc-berg-12.jpg","w":720,"h":542,"c":"","d":null},{"s":"sc-berg","f":"sc-berg-13.jpg","w":720,"h":542,"c":"","d":null},{"s":"sc-berg","f":"sc-berg-14.jpg","w":720,"h":542,"c":"Dusk over the Berg","d":null},{"s":"sc-berg","f":"sc-berg-15.jpg","w":720,"h":542,"c":"Baboons by the road","d":null},{"s":"sc-berg","f":"sc-berg-16.jpg","w":540,"h":720,"c":"A peacock at the resort","d":null},{"s":"sc-berg","f":"sc-berg-17.jpg","w":720,"h":542,"c":"","d":null},{"s":"sc-berg","f":"sc-berg-18.jpg","w":720,"h":480,"c":"Hadeda ibis in flight · K. Grunthal","d":null},{"s":"sc-berg","f":"sc-berg-19.jpg","w":720,"h":480,"c":"Mountain silhouette with moon · K. Grunthal","d":null},{"s":"sc-berg","f":"sc-berg-20.jpg","w":540,"h":720,"c":"Galactic Centre from the chalet · S. Nichols","d":null},{"s":"sc-berg","f":"sc-berg-21.jpg","w":720,"h":480,"c":"Galactic Centre from the hills · K. Grunthal","d":null},{"s":"sc-berg","f":"sc-berg-22.jpg","w":540,"h":720,"c":"Large and Small Magellanic Clouds · S. Nichols","d":null},{"s":"sc-berg","f":"sc-berg-23.jpg","w":540,"h":720,"c":"Venus · S. Nichols","d":null}];
+const PARTS = [
+  {id:"student-week", t:"Student Week", sub:"15–19 June · Potchefstroom", p:"Five days of lectures and hands-on tutorials for 60 students, postdocs and lecturers at North-West University, with 14 more joining online.",
+   ch:[["sw-lectures","Lectures","From the discovery of pulsars to timing noise, Bayesian inference and the gravitational-wave background."],
+       ["sw-handson","Hands-on sessions","Laptops open, working through the tutorials together."],
+       ["sw-panel","Career panel","An open conversation about careers and wellbeing in academia."],
+       ["sw-talks","Student talks","On the last day the students presented their own research."],
+       ["sw-group","Group photos","The Student Week cohort"],
+       ["sw-outside","Breaks and volleyball","Sun, lunch, and a volleyball court next to the lecture hall."]]},
+  {id:"science-week", t:"Science Week", sub:"22–26 June · Alpine Heath, Drakensberg", p:"109 participants from institutions in 13 countries, a week of talks, posters and discussion under the Drakensberg escarpment.",
+   ch:[["sc-group","Group photos",""],
+       ["sc-talks","Talks","The plenary hall at Alpine Heath."],
+       ["sc-discuss","Discussions","Working groups, the early-career session, and the sticker trade."],
+       ["sc-posters","Poster session","A lively evening among the posters."],
+       ["sc-people","Between sessions",""],
+       ["sc-evenings","Evenings","The amphitheatre, drummers by the water, a fiercely contested table tennis tournament and the gala dinner."],
+       ["sc-berg","The Drakensberg","Hikes, wildlife and southern skies, mostly photographed by participants."]]}
+];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const chName = {};
+PARTS.forEach(P => P.ch.forEach(c => chName[c[0]] = c[1]));
+const label = p => p.c || chName[p.s] + (p.d ? ", day " + p.d : "");
+PHOTOS.forEach((p, i) => p.i = i);
+
+document.getElementById("nav").innerHTML = PARTS.map(P =>
+  `<a class="wk" href="#${P.id}">${P.t}</a>` + P.ch.map(c => `<a href="#${c[0]}">${c[1]}</a>`).join("")).join("");
+
+const tile = p => {
+  const r = p.w / p.h, b = Math.round(r * 230);
+  return `<button style="flex:${b} 1 ${b}px;aspect-ratio:${r.toFixed(4)}" data-i="${p.i}" aria-label="${esc(label(p))}"><img src="photos/thumb/${p.f}" alt="${esc(label(p))}" loading="lazy" width="${p.w}" height="${p.h}">${p.c ? `<span class="cap">${esc(p.c)}</span>` : ""}</button>`;
+};
+document.getElementById("album").innerHTML = PARTS.map(P =>
+  `<div class="part" id="${P.id}"><div class="wrap"><h2>${P.t}<small>${P.sub}</small></h2><p>${P.p}</p></div></div>` +
+  P.ch.map(c => `<section class="ch wrap" id="${c[0]}"><h3>${c[1]}</h3>${c[2] ? `<p class="lede">${c[2]}</p>` : ""}<div class="rows">${PHOTOS.filter(p => p.s === c[0]).map(tile).join("")}</div></section>`).join("")
+).join("");
+
+const lb = document.getElementById("lb"), img = document.getElementById("lbimg");
+let cur = 0;
+const show = i => {
+  cur = (i + PHOTOS.length) % PHOTOS.length;
+  const p = PHOTOS[cur];
+  img.src = "photos/full/" + p.f; img.alt = label(p);
+  const part = p.s.startsWith("sw") ? "Student Week" : "Science Week";
+  document.getElementById("lbcap").innerHTML = `<b>${esc(label(p))}</b> · ${part}`;
+  document.getElementById("lbn").textContent = `${cur + 1} / ${PHOTOS.length}`;
+  [cur + 1, cur - 1].forEach(j => { const q = PHOTOS[(j + PHOTOS.length) % PHOTOS.length]; new Image().src = "photos/full/" + q.f; });
+};
+document.getElementById("album").addEventListener("click", e => {
+  const b = e.target.closest("button[data-i]"); if (!b) return;
+  show(+b.dataset.i); lb.showModal();
+});
+document.getElementById("prev").onclick = () => show(cur - 1);
+document.getElementById("next").onclick = () => show(cur + 1);
+document.getElementById("close").onclick = () => lb.close();
+lb.addEventListener("click", e => { if (e.target.tagName === "FIGURE" || e.target.classList.contains("lb")) lb.close(); });
+document.addEventListener("keydown", e => {
+  if (!lb.open) return;
+  if (e.key === "ArrowRight") show(cur + 1);
+  if (e.key === "ArrowLeft") show(cur - 1);
+});
+let x0 = null;
+lb.addEventListener("touchstart", e => { x0 = e.touches[0].clientX; }, {passive:true});
+lb.addEventListener("touchend", e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 50) show(cur + (dx < 0 ? 1 : -1)); x0 = null; });
+}
+</script>
+</body>
+</html>
